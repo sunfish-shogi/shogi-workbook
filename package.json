@@ -6,9 +6,11 @@
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "validate:quizzes": "node scripts/validate-quizzes.mjs"
   },
   "dependencies": {
+    "tsshogi": "^2.3.4",
     "vue": "^3.5.44"
   },
   "devDependencies": {

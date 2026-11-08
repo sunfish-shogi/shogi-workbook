@@ -1,0 +1,50 @@
+{
+  "id": "rules-and-manners",
+  "title": { "ja": "ルールとマナー", "en": "Rules and Manners" },
+  "passing": { "minCorrect": 2 },
+  "questions": [
+    {
+      "type": "choice",
+      "text": { "ja": "対局を始めるときの挨拶はどれでしょう。", "en": "What do you say at the start of a game?" },
+      "choices": [
+        { "ja": "お願いします", "en": "Onegaishimasu (Please)" },
+        { "ja": "ありがとうございました", "en": "Arigatou gozaimashita (Thank you)" },
+        { "ja": "負けました", "en": "Makemashita (I resign)" }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "対局の始めには「お願いします」、終わりには「ありがとうございました」と挨拶します。",
+        "en": "Say \"Onegaishimasu\" at the start and \"Arigatou gozaimashita\" at the end of a game."
+      }
+    },
+    {
+      "type": "choice",
+      "text": { "ja": "価値の高い駒を選びましょう。", "en": "Choose the most valuable piece." },
+      "choices": [
+        { "ja": "歩", "en": "Pawn" },
+        { "ja": "香", "en": "Lance" },
+        { "ja": "金", "en": "Gold" },
+        { "ja": "飛", "en": "Rook" }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ja": "飛車は玉を除くと角と並んで最も価値の高い駒です。",
+        "en": "Apart from the king, the rook and the bishop are the most valuable pieces."
+      }
+    },
+    {
+      "type": "choice",
+      "text": { "ja": "駒得しているのはどちらでしょう。", "en": "Which side is ahead in material?" },
+      "sfen": "4k4/9/9/9/9/9/9/9/4K4 b RP 1",
+      "choices": [
+        { "ja": "先手", "en": "Sente" },
+        { "ja": "後手", "en": "Gote" }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "先手は飛車と歩を持っています。",
+        "en": "Sente has a rook and a pawn in hand."
+      }
+    }
+  ]
+}

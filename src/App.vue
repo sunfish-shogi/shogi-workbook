@@ -1,7 +1,30 @@
 <script setup lang="ts">
-import HelloWorld from './components/HelloWorld.vue'
+import { ref } from 'vue'
+import { language, languages, t } from './i18n'
+import MainView from './components/MainView.vue'
+import QuizView from './components/QuizView.vue'
+
+/** 出題中のセクション ID (null の場合はメイン画面) */
+const currentSectionId = ref<string | null>(null)
 </script>
 
 <template>
-  <HelloWorld />
+  <header>
+    <h1>{{ t('appTitle') }}</h1>
+    <label>
+      {{ t('language') }}:
+      <select v-model="language">
+        <option v-for="l in languages" :key="l.code" :value="l.code">{{ l.name }}</option>
+      </select>
+    </label>
+  </header>
+  <main>
+    <QuizView
+      v-if="currentSectionId"
+      :key="currentSectionId"
+      :section-id="currentSectionId"
+      @back="currentSectionId = null"
+    />
+    <MainView v-else @select="(id) => (currentSectionId = id)" />
+  </main>
 </template>

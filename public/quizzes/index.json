@@ -1,0 +1,7 @@
+{
+  "sections": [
+    { "id": "rules-and-manners", "title": { "ja": "ルールとマナー", "en": "Rules and Manners" } },
+    { "id": "capture-and-mate", "title": { "ja": "駒を取る・玉を詰ます", "en": "Capturing and Checkmate" } },
+    { "id": "basic-tactics", "title": { "ja": "基本の手筋", "en": "Basic Tactics" } }
+  ]
+}
