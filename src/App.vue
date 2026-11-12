@@ -9,8 +9,8 @@ const currentSectionId = ref<string | null>(null)
 </script>
 
 <template>
-  <header>
-    <h1>{{ t('appTitle') }}</h1>
+  <header class="header">
+    <h1 class="title">{{ t('appTitle') }}</h1>
     <label>
       {{ t('language') }}:
       <select v-model="language">
@@ -18,7 +18,7 @@ const currentSectionId = ref<string | null>(null)
       </select>
     </label>
   </header>
-  <main>
+  <main class="content">
     <QuizView
       v-if="currentSectionId"
       :key="currentSectionId"
@@ -28,3 +28,18 @@ const currentSectionId = ref<string | null>(null)
     <MainView v-else @select="(id) => (currentSectionId = id)" />
   </main>
 </template>
+
+<style scoped>
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.title {
+  margin: 0;
+}
+.content {
+  max-width: 640px;
+  margin: 0 auto;
+}
+</style>
