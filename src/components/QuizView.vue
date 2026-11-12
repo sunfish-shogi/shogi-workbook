@@ -152,18 +152,18 @@ function next() {
           />
         </div>
         <div class="panel">
-          <ol v-if="question.type === 'choice'" class="choices">
-            <li v-for="(choice, i) in question.choices" :key="i">
-              <button
-                type="button"
-                :disabled="status !== 'answering'"
-                :class="{ chosen: selectedChoice === i }"
-                @click="onChoose(i)"
-              >
-                {{ lt(choice) }}
-              </button>
-            </li>
-          </ol>
+          <div v-if="question.type === 'choice'" class="choices">
+            <button
+              v-for="(choice, i) in question.choices"
+              :key="i"
+              type="button"
+              :disabled="status !== 'answering'"
+              :class="{ chosen: selectedChoice === i }"
+              @click="onChoose(i)"
+            >
+              {{ lt(choice) }}
+            </button>
+          </div>
           <div v-if="status !== 'answering'">
             <p>
               <strong>{{ status === 'correct' ? t('correct') : t('incorrect') }}</strong>
@@ -182,6 +182,7 @@ function next() {
 <style scoped>
 /* 出題画面はビューポート (App のコンテンツ領域) の高さに収める */
 .quiz-view {
+  text-align: center;
   display: flex;
   flex-direction: column;
   height: 100%;
@@ -190,6 +191,7 @@ function next() {
 }
 .heading {
   display: flex;
+  justify-content: center;
   align-items: baseline;
   flex-wrap: wrap;
   gap: 4px 16px;
@@ -213,14 +215,12 @@ function next() {
 /* 横長の画面では盤の右に出題文・選択肢・結果を並べる */
 @media (min-aspect-ratio: 1/1) and (min-width: 640px) {
   .question.with-board {
-    grid-template-columns: minmax(0, 3fr) minmax(240px, 2fr);
+    /* 盤の列幅は高さに収まる盤の幅の目安 (ヘッダーと見出しの高さを除く) とし、全体を中央に寄せる */
+    grid-template-columns: min(60%, calc((100dvh - 110px) * 878 / 1168)) minmax(240px, 320px);
+    justify-content: center;
     grid-template-rows: auto minmax(0, 1fr);
     grid-template-areas: 'board text' 'board panel';
     column-gap: 16px;
-  }
-  .question.with-board .board-area {
-    display: flex;
-    justify-content: flex-end;
   }
 }
 .text {
@@ -232,6 +232,8 @@ function next() {
   min-height: 0;
   min-width: 0;
   container-type: size;
+  display: flex;
+  justify-content: center;
 }
 .panel {
   grid-area: panel;
@@ -240,6 +242,10 @@ function next() {
   margin: 4px 0;
 }
 .choices {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
   margin: 4px 0;
 }
 .chosen {
