@@ -47,7 +47,7 @@ async function onImport(event: Event) {
 </script>
 
 <template>
-  <div>
+  <div class="main-view">
     <p v-if="loadError">{{ t('loadError') }}</p>
     <p v-else-if="!sections">{{ t('loading') }}</p>
     <div v-else class="sections">
@@ -84,6 +84,10 @@ async function onImport(event: Event) {
 </template>
 
 <style scoped>
+.main-view {
+  max-width: 640px;
+  margin: 0 auto;
+}
 .sections {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

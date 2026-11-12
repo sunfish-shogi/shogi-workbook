@@ -9,37 +9,70 @@ const currentSectionId = ref<string | null>(null)
 </script>
 
 <template>
-  <header class="header">
-    <h1 class="title">{{ t('appTitle') }}</h1>
-    <label>
-      {{ t('language') }}:
-      <select v-model="language">
-        <option v-for="l in languages" :key="l.code" :value="l.code">{{ l.name }}</option>
-      </select>
-    </label>
-  </header>
-  <main class="content">
-    <QuizView
-      v-if="currentSectionId"
-      :key="currentSectionId"
-      :section-id="currentSectionId"
-      @back="currentSectionId = null"
-    />
-    <MainView v-else @select="(id) => (currentSectionId = id)" />
-  </main>
+  <div class="app">
+    <header class="header">
+      <h1 class="title">{{ t('appTitle') }}</h1>
+      <div class="header-controls">
+        <button v-if="currentSectionId" type="button" @click="currentSectionId = null">
+          {{ t('back') }}
+        </button>
+        <label>
+          {{ t('language') }}:
+          <select v-model="language">
+            <option v-for="l in languages" :key="l.code" :value="l.code">{{ l.name }}</option>
+          </select>
+        </label>
+      </div>
+    </header>
+    <main class="content">
+      <QuizView
+        v-if="currentSectionId"
+        :key="currentSectionId"
+        :section-id="currentSectionId"
+        @back="currentSectionId = null"
+      />
+      <MainView v-else @select="(id) => (currentSectionId = id)" />
+    </main>
+  </div>
 </template>
 
+<style>
+html,
+body {
+  margin: 0;
+}
+</style>
+
 <style scoped>
+/* 画面全体をビューポートの高さに収め、スクロールはコンテンツ領域で行う */
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+}
 .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
 }
 .title {
   margin: 0;
+  font-size: clamp(1.1em, 4vw, 1.5em);
+  white-space: nowrap;
+}
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
 }
 .content {
-  max-width: 640px;
-  margin: 0 auto;
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 0 8px 8px;
 }
 </style>

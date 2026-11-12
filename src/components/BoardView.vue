@@ -432,7 +432,12 @@ function choosePromotion(move: Move) {
 .board-view {
   container-type: inline-size;
   width: 100%;
-  max-width: 480px;
+}
+/* 親がサイズコンテナ (container-type: size) の場合は、その幅と高さの両方に収める */
+@container (min-width: 0px) {
+  .board-view {
+    width: min(100cqw, 100cqh * 878 / 1168);
+  }
 }
 .frame {
   position: relative;

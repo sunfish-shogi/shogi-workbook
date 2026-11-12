@@ -118,12 +118,17 @@ function next() {
 </script>
 
 <template>
-  <div>
-    <p><button type="button" @click="emit('back')">{{ t('back') }}</button></p>
+  <div class="quiz-view">
     <p v-if="loadError">{{ t('loadError') }}</p>
     <p v-else-if="!section">{{ t('loading') }}</p>
     <template v-else>
-      <h2>{{ lt(section.title) }}</h2>
+      <div class="heading">
+        <h2>{{ lt(section.title) }}</h2>
+        <span v-if="!finished && question">
+          {{ t('questionNumber', { n: index + 1 }) }}
+          ({{ t('progress', { n: index + 1, total }) }})
+        </span>
+      </div>
       <div v-if="finished">
         <h3>{{ t('result') }}</h3>
         <p>{{ t('score', { correct: correctCount, total }) }}</p>
@@ -136,36 +141,38 @@ function next() {
           <button type="button" @click="emit('back')">{{ t('back') }}</button>
         </p>
       </div>
-      <div v-else-if="question">
-        <p>
-          {{ t('questionNumber', { n: index + 1 }) }}
-          ({{ t('progress', { n: index + 1, total }) }})
-        </p>
-        <p>{{ lt(question.text) }}</p>
-        <BoardView
-          v-if="sfen"
-          :sfen="sfen"
-          :interactive="question.type !== 'choice' && status === 'answering'"
-          @move="onMove"
-        />
-        <ol v-if="question.type === 'choice'">
-          <li v-for="(choice, i) in question.choices" :key="i">
-            <button
-              type="button"
-              :disabled="status !== 'answering'"
-              :class="{ chosen: selectedChoice === i }"
-              @click="onChoose(i)"
-            >
-              {{ lt(choice) }}
-            </button>
-          </li>
-        </ol>
-        <div v-if="status !== 'answering'">
-          <p>
-            <strong>{{ status === 'correct' ? t('correct') : t('incorrect') }}</strong>
-          </p>
-          <p v-if="question.explanation">{{ t('explanation') }}: {{ lt(question.explanation) }}</p>
-          <button type="button" @click="next">{{ isLast ? t('finish') : t('next') }}</button>
+      <div v-else-if="question" class="question" :class="{ 'with-board': !!sfen }">
+        <p class="text">{{ lt(question.text) }}</p>
+        <div v-if="sfen" class="board-area">
+          <BoardView
+            class="board"
+            :sfen="sfen"
+            :interactive="question.type !== 'choice' && status === 'answering'"
+            @move="onMove"
+          />
+        </div>
+        <div class="panel">
+          <ol v-if="question.type === 'choice'" class="choices">
+            <li v-for="(choice, i) in question.choices" :key="i">
+              <button
+                type="button"
+                :disabled="status !== 'answering'"
+                :class="{ chosen: selectedChoice === i }"
+                @click="onChoose(i)"
+              >
+                {{ lt(choice) }}
+              </button>
+            </li>
+          </ol>
+          <div v-if="status !== 'answering'">
+            <p>
+              <strong>{{ status === 'correct' ? t('correct') : t('incorrect') }}</strong>
+            </p>
+            <p v-if="question.explanation">
+              {{ t('explanation') }}: {{ lt(question.explanation) }}
+            </p>
+            <button type="button" @click="next">{{ isLast ? t('finish') : t('next') }}</button>
+          </div>
         </div>
       </div>
     </template>
@@ -173,6 +180,68 @@ function next() {
 </template>
 
 <style scoped>
+/* 出題画面はビューポート (App のコンテンツ領域) の高さに収める */
+.quiz-view {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+.heading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+.heading h2 {
+  margin: 4px 0;
+}
+.question {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-areas: 'text' 'board' 'panel';
+}
+.question:not(.with-board) {
+  grid-template-rows: auto auto;
+  grid-template-areas: 'text' 'panel';
+  align-content: start;
+}
+/* 横長の画面では盤の右に出題文・選択肢・結果を並べる */
+@media (min-aspect-ratio: 1/1) and (min-width: 640px) {
+  .question.with-board {
+    grid-template-columns: minmax(0, 3fr) minmax(240px, 2fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    grid-template-areas: 'board text' 'board panel';
+    column-gap: 16px;
+  }
+  .question.with-board .board-area {
+    display: flex;
+    justify-content: flex-end;
+  }
+}
+.text {
+  grid-area: text;
+  margin: 4px 0;
+}
+.board-area {
+  grid-area: board;
+  min-height: 0;
+  min-width: 0;
+  container-type: size;
+}
+.panel {
+  grid-area: panel;
+}
+.panel p {
+  margin: 4px 0;
+}
+.choices {
+  margin: 4px 0;
+}
 .chosen {
   font-weight: bold;
 }
