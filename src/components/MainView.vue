@@ -4,6 +4,10 @@ import { lt, t } from '../i18n'
 import { exportProgress, importProgress, progress } from '../progress'
 import { loadSectionIndex } from '../quiz/loader'
 import type { SectionSummary } from '../quiz/types'
+import NotebookCard from './NotebookCard.vue'
+
+/** ノートの表紙の色 (セクションごとに順番に使う) */
+const colors = ['#ff8fab', '#7bdff2', '#ffd166', '#95e06c', '#c3a6ff']
 
 const emit = defineEmits<{
   select: [sectionId: string]
@@ -47,28 +51,23 @@ async function onImport(event: Event) {
     <p v-if="loadError">{{ t('loadError') }}</p>
     <p v-else-if="!sections">{{ t('loading') }}</p>
     <div v-else class="sections">
-      <button
-        v-for="s in sections"
+      <NotebookCard
+        v-for="(s, i) in sections"
         :key="s.id"
-        type="button"
-        class="notebook"
+        :color="colors[i % colors.length]"
         @click="emit('select', s.id)"
       >
-        <span class="notebook-title">{{ lt(s.title) }}</span>
-        <template v-if="progress.sections[s.id]">
-          <span v-if="progress.sections[s.id].cleared" class="notebook-cleared">
-            ✅ {{ t('cleared') }}
-          </span>
-          <span>
-            {{
-              t('best', {
-                correct: progress.sections[s.id].bestCorrect,
-                total: progress.sections[s.id].total,
-              })
-            }}
-          </span>
-        </template>
-      </button>
+        <span class="title">{{ lt(s.title) }}</span>
+        <span v-if="progress.sections[s.id]" class="best">
+          {{
+            t('best', {
+              correct: progress.sections[s.id].bestCorrect,
+              total: progress.sections[s.id].total,
+            })
+          }}
+        </span>
+        <template v-if="progress.sections[s.id]?.cleared" #badge>✓ {{ t('cleared') }}</template>
+      </NotebookCard>
     </div>
     <hr />
     <p>
@@ -96,42 +95,11 @@ async function onImport(event: Event) {
     grid-template-columns: minmax(0, 1fr);
   }
 }
-/* ノートブックのイラスト風フレーム: 左端にリング、罫線入りの紙面 */
-.notebook {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
-  /* 罫線 (24px 間隔) に文字とリングを揃える */
-  min-height: 148px;
-  padding: 24px 16px 24px 44px;
-  border: 2px solid #333;
-  border-radius: 4px 12px 12px 4px;
-  background-color: #fffef6;
-  background-image:
-    radial-gradient(circle at 14px 12px, #333 0 4px, transparent 5px),
-    repeating-linear-gradient(transparent 0 23px, #c8d8f0 23px 24px);
-  background-size:
-    28px 24px,
-    100% 100%;
-  background-repeat: repeat-y, no-repeat;
-  box-shadow: 4px 4px 0 #333;
-  font: inherit;
-  line-height: 24px;
-  color: #222;
-  text-align: left;
-  cursor: pointer;
-}
-.notebook::before {
-  /* 余白線 */
-  content: '';
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 30px;
-  border-left: 2px solid #e8a0a0;
-}
-.notebook-title {
+.title {
   font-weight: bold;
+}
+.best {
+  font-size: 0.8em;
+  color: #666;
 }
 </style>
