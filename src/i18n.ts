@@ -12,7 +12,6 @@ const messages = {
   ja: {
     appTitle: '将棋ワークブック',
     language: '言語',
-    sections: 'セクション',
     cleared: '合格',
     best: '最高 {correct}/{total}',
     loading: '読み込み中...',
@@ -48,7 +47,6 @@ const messages = {
   en: {
     appTitle: 'Shogi Workbook',
     language: 'Language',
-    sections: 'Sections',
     cleared: 'Cleared',
     best: 'Best {correct}/{total}',
     loading: 'Loading...',

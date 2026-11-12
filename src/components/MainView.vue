@@ -44,23 +44,32 @@ async function onImport(event: Event) {
 
 <template>
   <div>
-    <h2>{{ t('sections') }}</h2>
     <p v-if="loadError">{{ t('loadError') }}</p>
     <p v-else-if="!sections">{{ t('loading') }}</p>
-    <ol v-else>
-      <li v-for="s in sections" :key="s.id">
-        <a href="#" @click.prevent="emit('select', s.id)">{{ lt(s.title) }}</a>
+    <div v-else class="sections">
+      <button
+        v-for="s in sections"
+        :key="s.id"
+        type="button"
+        class="notebook"
+        @click="emit('select', s.id)"
+      >
+        <span class="notebook-title">{{ lt(s.title) }}</span>
         <template v-if="progress.sections[s.id]">
-          <span v-if="progress.sections[s.id].cleared"> ✅ {{ t('cleared') }}</span>
-          ({{
-            t('best', {
-              correct: progress.sections[s.id].bestCorrect,
-              total: progress.sections[s.id].total,
-            })
-          }})
+          <span v-if="progress.sections[s.id].cleared" class="notebook-cleared">
+            ✅ {{ t('cleared') }}
+          </span>
+          <span>
+            {{
+              t('best', {
+                correct: progress.sections[s.id].bestCorrect,
+                total: progress.sections[s.id].total,
+              })
+            }}
+          </span>
         </template>
-      </li>
-    </ol>
+      </button>
+    </div>
     <hr />
     <p>
       <button type="button" @click="onExport">{{ t('exportProgress') }}</button>
@@ -74,3 +83,55 @@ async function onImport(event: Event) {
     <p v-if="message">{{ message }}</p>
   </div>
 </template>
+
+<style scoped>
+.sections {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 16px 0 24px;
+}
+@media (max-width: 480px) {
+  .sections {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* ノートブックのイラスト風フレーム: 左端にリング、罫線入りの紙面 */
+.notebook {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  /* 罫線 (24px 間隔) に文字とリングを揃える */
+  min-height: 148px;
+  padding: 24px 16px 24px 44px;
+  border: 2px solid #333;
+  border-radius: 4px 12px 12px 4px;
+  background-color: #fffef6;
+  background-image:
+    radial-gradient(circle at 14px 12px, #333 0 4px, transparent 5px),
+    repeating-linear-gradient(transparent 0 23px, #c8d8f0 23px 24px);
+  background-size:
+    28px 24px,
+    100% 100%;
+  background-repeat: repeat-y, no-repeat;
+  box-shadow: 4px 4px 0 #333;
+  font: inherit;
+  line-height: 24px;
+  color: #222;
+  text-align: left;
+  cursor: pointer;
+}
+.notebook::before {
+  /* 余白線 */
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 30px;
+  border-left: 2px solid #e8a0a0;
+}
+.notebook-title {
+  font-weight: bold;
+}
+</style>
