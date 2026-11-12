@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, onUnmounted, ref } from 'vue'
 import { lt, t } from '../i18n'
 import { recordResult } from '../progress'
 import { loadSection } from '../quiz/loader'
@@ -30,6 +30,20 @@ const step = ref(0)
 /** 選択した選択肢のインデックス */
 const selectedChoice = ref<number | null>(null)
 
+/** 複数手入力の問題で相手の応手を指すまでの待ち時間 (ms) */
+const REPLY_DELAY_MS = 500
+/** 相手の応手を待っているか */
+const waitingReply = ref(false)
+let replyTimer: ReturnType<typeof setTimeout> | undefined
+
+function cancelReply() {
+  clearTimeout(replyTimer)
+  replyTimer = undefined
+  waitingReply.value = false
+}
+
+onUnmounted(cancelReply)
+
 const question = computed<Question | undefined>(() => section.value?.questions[index.value])
 const total = computed(() => section.value?.questions.length ?? 0)
 const passed = computed(
@@ -38,6 +52,7 @@ const passed = computed(
 const isLast = computed(() => index.value + 1 >= total.value)
 
 function startQuestion() {
+  cancelReply()
   status.value = 'answering'
   step.value = 0
   selectedChoice.value = null
@@ -69,7 +84,7 @@ function judge(correct: boolean) {
 
 function onMove(usi: string) {
   const q = question.value
-  if (!q || status.value !== 'answering' || !sfen.value) {
+  if (!q || status.value !== 'answering' || waitingReply.value || !sfen.value) {
     return
   }
   const next = applyUSIMove(sfen.value, usi)
@@ -88,10 +103,21 @@ function onMove(usi: string) {
       judge(true)
       return
     }
-    if (s.reply && sfen.value) {
-      sfen.value = applyUSIMove(sfen.value, s.reply) ?? sfen.value
+    const reply = s.reply
+    if (!reply) {
+      step.value++
+      return
     }
-    step.value++
+    // 相手の応手は少し遅らせて指す
+    waitingReply.value = true
+    replyTimer = setTimeout(() => {
+      replyTimer = undefined
+      waitingReply.value = false
+      if (sfen.value) {
+        sfen.value = applyUSIMove(sfen.value, reply) ?? sfen.value
+      }
+      step.value++
+    }, REPLY_DELAY_MS)
   }
 }
 
@@ -147,7 +173,7 @@ function next() {
           <BoardView
             class="board"
             :sfen="sfen"
-            :interactive="question.type !== 'choice' && status === 'answering'"
+            :interactive="question.type !== 'choice' && status === 'answering' && !waitingReply"
             @move="onMove"
           />
         </div>
