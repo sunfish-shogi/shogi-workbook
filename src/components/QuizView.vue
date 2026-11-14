@@ -163,7 +163,7 @@ function next() {
           <strong>{{ passed ? t('passed') : t('failed') }}</strong>
         </p>
         <p>
-          <button type="button" @click="start">{{ t('retry') }}</button>
+          <button type="button" class="primary" @click="start">{{ t('retry') }}</button>
           <button type="button" @click="emit('back')">{{ t('back') }}</button>
         </p>
       </div>
@@ -197,7 +197,9 @@ function next() {
             <p v-if="question.explanation">
               {{ t('explanation') }}: {{ lt(question.explanation) }}
             </p>
-            <button type="button" @click="next">{{ isLast ? t('finish') : t('next') }}</button>
+            <button type="button" class="primary" @click="next">
+              {{ isLast ? t('finish') : t('next') }}
+            </button>
           </div>
         </div>
       </div>
@@ -271,10 +273,18 @@ function next() {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 4px;
-  margin: 4px 0;
+  gap: 8px;
+  margin: 8px 0;
 }
-.chosen {
-  font-weight: bold;
+.choices button {
+  min-width: 12em;
+}
+/* 選択した選択肢は解答後も分かるように強調する */
+.choices button.chosen {
+  background-color: var(--yamabuki);
+  opacity: 1;
+}
+.panel button {
+  margin: 4px;
 }
 </style>

@@ -39,7 +39,9 @@ const rings = Array.from({ length: 8 }, (_, i) => 38 + i * 18)
   aspect-ratio: 200 / 140;
   padding: 0;
   border: none;
+  border-radius: 0;
   background: none;
+  box-shadow: none;
   font: inherit;
   color: #3b2f2a;
   cursor: pointer;
@@ -47,6 +49,7 @@ const rings = Array.from({ length: 8 }, (_, i) => 38 + i * 18)
 }
 .notebook-card:hover,
 .notebook-card:focus-visible {
+  background: none;
   transform: translateY(-4px) rotate(-1deg);
 }
 .illustration {

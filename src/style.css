@@ -1,0 +1,61 @@
+/* アプリ全体の共通スタイル (メイン画面のノートのイラストに合わせた和風の配色) */
+:root {
+  --ink: #3b2f2a; /* 墨 */
+  --washi: #f6f1e3; /* 和紙 */
+  --yamabuki: #d4b26a; /* 山吹 */
+  --asagi: #4f7f91; /* 浅葱 (文字が読みやすい濃さ) */
+  --shu: #b7463b; /* 朱 */
+}
+
+/* :where() で詳細度を 0 にし、コンポーネント側のスタイルで上書きしやすくする */
+:where(button),
+:where(select),
+:where(input[type='file'])::file-selector-button {
+  padding: 6px 18px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background-color: var(--washi);
+  box-shadow: 2px 2px 0 var(--ink);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition:
+    transform 0.1s,
+    box-shadow 0.1s,
+    background-color 0.1s;
+}
+:where(select) {
+  padding: 4px 12px;
+}
+:where(input[type='file'])::file-selector-button {
+  margin-right: 8px;
+}
+:where(button):hover:not(:disabled),
+:where(select):hover,
+:where(input[type='file'])::file-selector-button:hover {
+  background-color: #fffaf0;
+  transform: translateY(-1px);
+}
+:where(button):active:not(:disabled) {
+  box-shadow: 0 0 0 var(--ink);
+  transform: translate(2px, 2px);
+}
+:where(button):disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+:where(button):focus-visible,
+:where(select):focus-visible {
+  outline: 3px solid var(--asagi);
+  outline-offset: 2px;
+}
+/* 主要な操作 (次へ・結果を見る など) */
+:where(button.primary) {
+  background-color: var(--asagi);
+  color: var(--washi);
+}
+:where(button.primary):hover:not(:disabled) {
+  background-color: #5f90a2;
+}
