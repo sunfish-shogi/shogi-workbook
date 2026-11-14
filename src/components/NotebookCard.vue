@@ -33,7 +33,7 @@ defineProps<{
     <span class="content">
       <slot />
     </span>
-    <span v-if="$slots.badge" class="badge"><slot name="badge" /></span>
+    <span v-if="$slots.badge" class="badge stamp"><slot name="badge" /></span>
   </button>
 </template>
 
@@ -84,16 +84,9 @@ defineProps<{
 }
 .badge {
   position: absolute;
-  right: -2%;
-  top: 4%;
-  padding: 2px 8px;
-  border: 2px solid #8e2a24;
-  border-radius: 999px;
-  /* 朱印風 */
-  background: #b7463b;
-  color: #f6f1e3;
-  font-size: 0.8em;
-  font-weight: bold;
-  transform: rotate(10deg);
+  right: 2%;
+  bottom: 2%;
+  font-size: 0.85em;
+  background-color: rgba(246, 241, 227, 0.85);
 }
 </style>

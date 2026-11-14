@@ -55,14 +55,18 @@ body {
   justify-content: space-between;
   align-items: center;
   gap: 8px;
-  padding: 4px 8px;
+  padding: 6px 12px;
+  margin-bottom: 8px;
+  border-bottom: 4px double var(--ink);
 }
 .title {
   margin: 0;
+  color: var(--ink);
   font-size: clamp(1.1em, 4vw, 1.5em);
   white-space: nowrap;
 }
 .header-controls {
+  font-size: 0.9em;
   display: flex;
   align-items: center;
   gap: 8px;

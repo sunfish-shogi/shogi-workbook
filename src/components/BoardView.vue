@@ -491,17 +491,19 @@ function choosePromotion(move: Move) {
   display: flex;
   justify-content: center;
   align-items: center;
-  border: 2px solid midnightblue;
-  color: lightyellow;
-  background-color: #2424e6;
+  border: 2px solid var(--ink);
+  color: var(--washi);
+  background-color: var(--asagi);
+  font-weight: bold;
   overflow: hidden;
 }
 .player-name {
   display: flex;
   align-items: center;
   padding-left: 0.5cqw;
-  border: 1px solid black;
-  background-color: rgba(255, 255, 255, 0.8);
+  border: 1px solid var(--ink);
+  background-color: var(--washi);
+  color: var(--ink);
   white-space: nowrap;
   overflow: hidden;
 }

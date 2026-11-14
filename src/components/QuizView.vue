@@ -150,25 +150,28 @@ function next() {
     <template v-else>
       <div class="heading">
         <h2>{{ lt(section.title) }}</h2>
-        <span v-if="!finished && question">
+        <span v-if="!finished && question" class="number">
           {{ t('questionNumber', { n: index + 1 }) }}
-          ({{ t('progress', { n: index + 1, total }) }})
+          <small>{{ t('progress', { n: index + 1, total }) }}</small>
         </span>
       </div>
-      <div v-if="finished">
+      <div v-if="finished" class="result paper">
         <h3>{{ t('result') }}</h3>
-        <p>{{ t('score', { correct: correctCount, total }) }}</p>
-        <p>{{ t('passingCriteria', { minCorrect: section.passing.minCorrect }) }}</p>
+        <p class="score">{{ t('score', { correct: correctCount, total }) }}</p>
+        <p class="criteria">{{ t('passingCriteria', { minCorrect: section.passing.minCorrect }) }}</p>
         <p>
-          <strong>{{ passed ? t('passed') : t('failed') }}</strong>
+          <span class="stamp result-stamp" :class="{ sumi: !passed }">
+            {{ passed ? t('cleared') : t('notCleared') }}
+          </span>
         </p>
-        <p>
+        <p class="result-message">{{ passed ? t('passed') : t('failed') }}</p>
+        <p class="result-buttons">
           <button type="button" class="primary" @click="start">{{ t('retry') }}</button>
           <button type="button" @click="emit('back')">{{ t('back') }}</button>
         </p>
       </div>
       <div v-else-if="question" class="question" :class="{ 'with-board': !!sfen }">
-        <p class="text">{{ lt(question.text) }}</p>
+        <p class="text paper">{{ lt(question.text) }}</p>
         <div v-if="sfen" class="board-area">
           <BoardView
             class="board"
@@ -190,13 +193,14 @@ function next() {
               {{ lt(choice) }}
             </button>
           </div>
-          <div v-if="status !== 'answering'">
-            <p>
-              <strong>{{ status === 'correct' ? t('correct') : t('incorrect') }}</strong>
-            </p>
-            <p v-if="question.explanation">
-              {{ t('explanation') }}: {{ lt(question.explanation) }}
-            </p>
+          <div v-if="status !== 'answering'" class="feedback">
+            <span class="stamp judge" :class="{ sumi: status !== 'correct' }">
+              {{ status === 'correct' ? t('correct') : t('incorrect') }}
+            </span>
+            <div v-if="question.explanation" class="explanation">
+              <span class="explanation-label">{{ t('explanation') }}</span>
+              {{ lt(question.explanation) }}
+            </div>
             <button type="button" class="primary" @click="next">
               {{ isLast ? t('finish') : t('next') }}
             </button>
@@ -226,6 +230,17 @@ function next() {
 }
 .heading h2 {
   margin: 4px 0;
+  font-size: 1.4em;
+}
+.number {
+  font-family: var(--font-mincho);
+  font-weight: bold;
+}
+.number small {
+  margin-left: 4px;
+  color: var(--sumi-light);
+  font-family: var(--font-gothic);
+  font-weight: normal;
 }
 .question {
   flex: 1;
@@ -253,7 +268,9 @@ function next() {
 }
 .text {
   grid-area: text;
-  margin: 4px 0;
+  margin: 4px auto 8px;
+  max-width: 32em;
+  font-weight: bold;
 }
 .board-area {
   grid-area: board;
@@ -286,5 +303,61 @@ function next() {
 }
 .panel button {
   margin: 4px;
+}
+.feedback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+.judge {
+  font-size: 1.1em;
+}
+.explanation {
+  max-width: 32em;
+  padding: 6px 12px;
+  border-left: 4px solid var(--yamabuki);
+  background-color: rgba(246, 241, 227, 0.8);
+  text-align: left;
+}
+.explanation-label {
+  display: block;
+  color: var(--sumi-light);
+  font-size: 0.85em;
+  font-weight: bold;
+}
+.result {
+  align-self: center;
+  width: min(100%, 420px);
+  margin: 16px 0;
+  box-sizing: border-box;
+}
+.result h3 {
+  margin: 4px 0;
+}
+.result p {
+  margin: 8px 0;
+}
+.result-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.score {
+  font-family: var(--font-mincho);
+  font-size: 1.6em;
+  font-weight: bold;
+}
+.criteria {
+  color: var(--sumi-light);
+  font-size: 0.9em;
+}
+.result-stamp {
+  font-size: 1.4em;
+}
+.result-message {
+  font-weight: bold;
 }
 </style>

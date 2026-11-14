@@ -5,6 +5,59 @@
   --yamabuki: #d4b26a; /* 山吹 */
   --asagi: #4f7f91; /* 浅葱 (文字が読みやすい濃さ) */
   --shu: #b7463b; /* 朱 */
+  --sumi-light: #7a6a5c; /* 薄墨 */
+
+  --font-mincho:
+    'Hiragino Mincho ProN', 'Yu Mincho', 'YuMincho', 'Noto Serif JP', serif;
+  --font-gothic:
+    'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Meiryo', 'Noto Sans JP',
+    sans-serif;
+
+  color: var(--ink);
+  font-family: var(--font-gothic);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-mincho);
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+/* 和紙の紙片 (題箋風の二重枠) */
+.paper {
+  padding: 8px 14px;
+  border: 2px solid var(--ink);
+  outline: 1px solid var(--ink);
+  outline-offset: -6px;
+  background-color: var(--washi);
+  box-shadow: 3px 3px 0 rgba(59, 47, 42, 0.18);
+}
+
+/* 朱印風のスタンプ */
+.stamp {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  /* 短い文言は円形、長い文言 (英語など) は角丸の長方形になる */
+  box-sizing: border-box;
+  min-width: 3.6em;
+  height: 3.6em;
+  padding: 0 0.6em;
+  border: 3px double currentColor;
+  border-radius: 999px;
+  color: var(--shu);
+  font-family: var(--font-mincho);
+  font-weight: bold;
+  line-height: 1.1;
+  text-align: center;
+  transform: rotate(-12deg);
+  white-space: nowrap;
+}
+.stamp.sumi {
+  color: var(--ink);
 }
 
 /* :where() で詳細度を 0 にし、コンポーネント側のスタイルで上書きしやすくする */
@@ -20,6 +73,7 @@
   font: inherit;
   font-size: 1rem;
   font-weight: bold;
+  line-height: 1.4;
   cursor: pointer;
   transition:
     transform 0.1s,
