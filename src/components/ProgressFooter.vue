@@ -28,7 +28,6 @@ async function onImport(event: Event) {
 
 <template>
   <footer class="footer">
-    <span class="label">{{ t('progressData') }}</span>
     <button type="button" @click="onExport">{{ t('exportProgress') }}</button>
     <!-- ファイル選択はボタン風のラベルで開く (ブラウザ標準の文言を表示しないため) -->
     <label class="file-button">
@@ -49,10 +48,6 @@ async function onImport(event: Event) {
   padding: 8px 12px;
   border-top: 4px double var(--ink);
   font-size: 0.9em;
-}
-.label {
-  font-family: var(--font-mincho);
-  font-weight: bold;
 }
 .footer button,
 .file-button {
