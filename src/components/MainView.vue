@@ -6,8 +6,8 @@ import { loadSectionIndex } from '../quiz/loader'
 import type { SectionSummary } from '../quiz/types'
 import NotebookCard from './NotebookCard.vue'
 
-/** ノートの表紙の色 (セクションごとに順番に使う) */
-const colors = ['#ff8fab', '#7bdff2', '#ffd166', '#95e06c', '#c3a6ff']
+/** ノートの表紙の色 (和の伝統色: 薄紅・浅葱・山吹・若竹・藤) をセクションごとに順番に使う */
+const colors = ['#d9a0a0', '#7fa7b5', '#d4b26a', '#8fae8b', '#a99abd']
 
 const emit = defineEmits<{
   select: [sectionId: string]
@@ -104,6 +104,6 @@ async function onImport(event: Event) {
 }
 .best {
   font-size: 0.8em;
-  color: #666;
+  color: #7a6a5c;
 }
 </style>

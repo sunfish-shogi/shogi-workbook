@@ -10,18 +10,18 @@ const rings = Array.from({ length: 8 }, (_, i) => 38 + i * 18)
 
 <template>
   <button type="button" class="notebook-card">
-    <!-- ポップなノートのイラスト (背景) -->
+    <!-- 和風の色合いのノートのイラスト (背景) -->
     <svg class="illustration" viewBox="0 0 200 140" aria-hidden="true">
-      <rect x="14" y="20" width="180" height="116" rx="12" fill="#000" opacity="0.15" />
-      <rect x="8" y="14" width="180" height="116" rx="12" :fill="color" stroke="#333" stroke-width="3" />
-      <rect x="150" y="14" width="10" height="116" fill="#fff" opacity="0.45" />
-      <circle cx="28" cy="112" r="4" fill="#fff" opacity="0.7" />
-      <circle cx="40" cy="118" r="2.5" fill="#fff" opacity="0.7" />
-      <path d="M172 104 l3 7 7 1 -5 5 1 7 -6 -3 -6 3 1 -7 -5 -5 7 -1z" fill="#fff" opacity="0.8" />
-      <rect x="36" y="42" width="112" height="62" rx="10" fill="#fff" stroke="#333" stroke-width="2.5" />
+      <rect x="14" y="20" width="180" height="116" rx="12" fill="#3b2f2a" opacity="0.18" />
+      <rect x="8" y="14" width="180" height="116" rx="12" :fill="color" stroke="#3b2f2a" stroke-width="3" />
+      <rect x="150" y="14" width="10" height="116" fill="#f6f1e3" opacity="0.35" />
+      <!-- 菱模様 -->
+      <path d="M26 106 l6 6 -6 6 -6 -6z M38 112 l4 4 -4 4 -4 -4z" fill="#f6f1e3" opacity="0.6" />
+      <path d="M175 104 l7 7 -7 7 -7 -7z" fill="none" stroke="#f6f1e3" stroke-width="2" opacity="0.7" />
+      <rect x="36" y="42" width="112" height="62" rx="6" fill="#f6f1e3" stroke="#3b2f2a" stroke-width="2.5" />
       <g v-for="x in rings" :key="x">
-        <circle :cx="x + 3" cy="24" r="3" fill="#333" />
-        <rect :x="x" y="4" width="6" height="22" rx="3" fill="#f4f4f4" stroke="#333" stroke-width="2" />
+        <circle :cx="x + 3" cy="24" r="3" fill="#3b2f2a" />
+        <rect :x="x" y="4" width="6" height="22" rx="3" fill="#e6dcc6" stroke="#3b2f2a" stroke-width="2" />
       </g>
     </svg>
     <span class="content">
@@ -41,7 +41,7 @@ const rings = Array.from({ length: 8 }, (_, i) => 38 + i * 18)
   border: none;
   background: none;
   font: inherit;
-  color: #222;
+  color: #3b2f2a;
   cursor: pointer;
   transition: transform 0.15s;
 }
@@ -77,9 +77,11 @@ const rings = Array.from({ length: 8 }, (_, i) => 38 + i * 18)
   right: -2%;
   top: 4%;
   padding: 2px 8px;
-  border: 2px solid #333;
+  border: 2px solid #8e2a24;
   border-radius: 999px;
-  background: #ffe14d;
+  /* 朱印風 */
+  background: #b7463b;
+  color: #f6f1e3;
   font-size: 0.8em;
   font-weight: bold;
   transform: rotate(10deg);
