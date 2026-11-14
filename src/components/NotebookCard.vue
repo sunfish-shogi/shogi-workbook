@@ -3,26 +3,32 @@ defineProps<{
   /** 表紙の色 */
   color: string
 }>()
-
-/** 上端のリングの x 座標 */
-const rings = Array.from({ length: 8 }, (_, i) => 38 + i * 18)
 </script>
 
 <template>
   <button type="button" class="notebook-card">
-    <!-- 和風の色合いのノートのイラスト (背景) -->
+    <!-- 昭和の学習帳風のノートのイラスト (背景) -->
     <svg class="illustration" viewBox="0 0 200 140" aria-hidden="true">
-      <rect x="14" y="20" width="180" height="116" rx="12" fill="#3b2f2a" opacity="0.18" />
-      <rect x="8" y="14" width="180" height="116" rx="12" :fill="color" stroke="#3b2f2a" stroke-width="3" />
-      <rect x="150" y="14" width="10" height="116" fill="#f6f1e3" opacity="0.35" />
-      <!-- 菱模様 -->
-      <path d="M26 106 l6 6 -6 6 -6 -6z M38 112 l4 4 -4 4 -4 -4z" fill="#f6f1e3" opacity="0.6" />
-      <path d="M175 104 l7 7 -7 7 -7 -7z" fill="none" stroke="#f6f1e3" stroke-width="2" opacity="0.7" />
-      <rect x="36" y="42" width="112" height="62" rx="6" fill="#f6f1e3" stroke="#3b2f2a" stroke-width="2.5" />
-      <g v-for="x in rings" :key="x">
-        <circle :cx="x + 3" cy="24" r="3" fill="#3b2f2a" />
-        <rect :x="x" y="4" width="6" height="22" rx="3" fill="#e6dcc6" stroke="#3b2f2a" stroke-width="2" />
+      <!-- 影 -->
+      <rect x="12" y="18" width="180" height="116" rx="3" fill="#3b2f2a" opacity="0.18" />
+      <!-- 表紙 -->
+      <rect x="8" y="14" width="180" height="116" rx="3" :fill="color" stroke="#3b2f2a" stroke-width="2.5" />
+      <!-- 表紙の飾り罫 -->
+      <g stroke="#f6f1e3" opacity="0.7">
+        <line x1="40" y1="24" x2="182" y2="24" stroke-width="2" />
+        <line x1="40" y1="28" x2="182" y2="28" stroke-width="0.8" />
+        <line x1="40" y1="116" x2="182" y2="116" stroke-width="0.8" />
+        <line x1="40" y1="120" x2="182" y2="120" stroke-width="2" />
       </g>
+      <!-- 背のクロステープとミシン目 -->
+      <rect x="8" y="14" width="26" height="116" rx="3" fill="#3b2f2a" opacity="0.55" />
+      <line x1="30" y1="18" x2="30" y2="126" stroke="#f6f1e3" stroke-width="1" stroke-dasharray="3 3" opacity="0.6" />
+      <!-- 題箋 (タイトル枠) -->
+      <rect x="50" y="38" width="120" height="64" fill="#f6f1e3" stroke="#3b2f2a" stroke-width="2" />
+      <rect x="54" y="42" width="112" height="56" fill="none" stroke="#3b2f2a" stroke-width="0.8" />
+      <!-- 番号欄 -->
+      <text x="134" y="111" font-size="6" font-family="serif" fill="#f6f1e3">No.</text>
+      <line x1="146" y1="111" x2="170" y2="111" stroke="#f6f1e3" stroke-width="0.8" />
     </svg>
     <span class="content">
       <slot />
@@ -61,10 +67,11 @@ const rings = Array.from({ length: 8 }, (_, i) => 38 + i * 18)
 /* 表紙のラベル部分 (viewBox 上の x=36..148, y=42..104) に重ねる */
 .content {
   position: absolute;
-  left: 18%;
+  /* 題箋 (viewBox 上の x=54..166, y=42..98) に重ねる */
+  left: 27%;
   top: 30%;
   width: 56%;
-  height: 44.3%;
+  height: 40%;
   display: flex;
   flex-direction: column;
   align-items: center;
