@@ -2,6 +2,7 @@
 import { ref } from 'vue'
 import { language, languages, t } from './i18n'
 import MainView from './components/MainView.vue'
+import ProgressFooter from './components/ProgressFooter.vue'
 import QuizView from './components/QuizView.vue'
 
 /** 出題中のセクション ID (null の場合はメイン画面) */
@@ -33,6 +34,8 @@ const currentSectionId = ref<string | null>(null)
       />
       <MainView v-else @select="(id) => (currentSectionId = id)" />
     </main>
+    <!-- 進捗データはメイン画面の下部に固定表示する -->
+    <ProgressFooter v-if="!currentSectionId" />
   </div>
 </template>
 

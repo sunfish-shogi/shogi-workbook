@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { lt, t } from '../i18n'
-import { exportProgress, importProgress, progress } from '../progress'
+import { progress } from '../progress'
 import { loadSectionIndex } from '../quiz/loader'
 import type { SectionSummary } from '../quiz/types'
 import NotebookCard from './NotebookCard.vue'
@@ -15,7 +15,6 @@ const emit = defineEmits<{
 
 const sections = ref<SectionSummary[] | null>(null)
 const loadError = ref(false)
-const message = ref('')
 
 loadSectionIndex()
   .then((index) => {
@@ -24,26 +23,6 @@ loadSectionIndex()
   .catch(() => {
     loadError.value = true
   })
-
-function onExport() {
-  const blob = new Blob([exportProgress()], { type: 'application/json' })
-  const url = URL.createObjectURL(blob)
-  const a = document.createElement('a')
-  a.href = url
-  a.download = 'shogi-workbook-progress.json'
-  a.click()
-  URL.revokeObjectURL(url)
-}
-
-async function onImport(event: Event) {
-  const input = event.target as HTMLInputElement
-  const file = input.files?.[0]
-  input.value = ''
-  if (!file) {
-    return
-  }
-  message.value = importProgress(await file.text()) ? t('importSucceeded') : t('importFailed')
-}
 </script>
 
 <template>
@@ -69,18 +48,6 @@ async function onImport(event: Event) {
         <template v-if="progress.sections[s.id]?.cleared" #badge>{{ t('cleared') }}</template>
       </NotebookCard>
     </div>
-    <section class="data paper">
-      <h2>{{ t('progressData') }}</h2>
-      <div class="data-buttons">
-        <button type="button" @click="onExport">{{ t('exportProgress') }}</button>
-        <!-- ファイル選択はボタン風のラベルで開く (ブラウザ標準の文言を表示しないため) -->
-        <label class="file-button">
-          {{ t('importProgress') }}
-          <input type="file" accept="application/json,.json" @change="onImport" />
-        </label>
-      </div>
-      <p v-if="message" class="message">{{ message }}</p>
-    </section>
   </div>
 </template>
 
@@ -107,47 +74,5 @@ async function onImport(event: Event) {
 .best {
   font-size: 0.8em;
   color: var(--sumi-light);
-}
-.data {
-  margin: 8px 0 16px;
-  text-align: center;
-}
-.data h2 {
-  margin: 4px 0 8px;
-  font-size: 1.1em;
-}
-.data-buttons {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-.file-button {
-  position: relative;
-  padding: 6px 18px;
-  border: 2px solid var(--ink);
-  border-radius: 999px;
-  background-color: var(--washi);
-  box-shadow: 2px 2px 0 var(--ink);
-  font-weight: bold;
-  line-height: 1.4;
-  cursor: pointer;
-}
-.file-button:hover {
-  background-color: #fffaf0;
-}
-.file-button:focus-within {
-  outline: 3px solid var(--asagi);
-  outline-offset: 2px;
-}
-.file-button input {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  opacity: 0;
-}
-.message {
-  margin: 8px 0 0;
-  font-size: 0.9em;
 }
 </style>
