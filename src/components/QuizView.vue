@@ -171,7 +171,7 @@ function next() {
         </p>
       </div>
       <div v-else-if="question" class="question" :class="{ 'with-board': !!sfen }">
-        <p class="text paper">{{ lt(question.text) }}</p>
+        <p class="text warabanshi">{{ lt(question.text) }}</p>
         <div v-if="sfen" class="board-area">
           <BoardView
             class="board"

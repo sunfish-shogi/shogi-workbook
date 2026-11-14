@@ -36,6 +36,15 @@ h3 {
   box-shadow: 3px 3px 0 rgba(59, 47, 42, 0.18);
 }
 
+/* わら半紙 (枠線なし、灰色がかった生成りの地にうっすら繊維のざらつき) */
+.warabanshi {
+  padding: 8px 16px;
+  border-radius: 2px;
+  background-color: #e8e2cf;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.3 0 0 0 0 0.2 0 0 0 0.12 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  box-shadow: 1px 2px 3px rgba(59, 47, 42, 0.25);
+}
+
 /* 朱印風のスタンプ */
 .stamp {
   display: inline-flex;
