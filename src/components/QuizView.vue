@@ -360,4 +360,46 @@ function next() {
 .result-message {
   font-weight: bold;
 }
+/* 縦長の画面では、盤ができるだけ大きく残るように選択肢と結果を詰めて並べる */
+@media not ((min-aspect-ratio: 1/1) and (min-width: 640px)) {
+  .question.with-board {
+    /* 収まらない場合は盤を縮めすぎず、スクロールさせる */
+    grid-template-rows: auto minmax(min(320px, 60dvh), 1fr) auto;
+  }
+  .with-board .text {
+    margin-bottom: 4px;
+    padding: 4px 12px;
+    font-size: 0.95em;
+    line-height: 1.45;
+  }
+  .with-board .choices {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 4px;
+    margin: 4px 0 0;
+  }
+  .with-board .choices button {
+    min-width: 0;
+    padding: 4px 14px;
+  }
+  .with-board .feedback {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 4px 10px;
+    margin: 4px 0 0;
+  }
+  .with-board .judge {
+    font-size: 0.95em;
+  }
+  .with-board .explanation {
+    padding: 4px 10px;
+    font-size: 0.9em;
+    line-height: 1.45;
+  }
+  .with-board .feedback button {
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
+}
 </style>

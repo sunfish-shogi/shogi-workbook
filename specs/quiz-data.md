@@ -10,7 +10,7 @@
 
 ```json
 {
-  "sections": [{ "id": "capture-and-mate", "title": { "ja": "...", "en": "..." } }]
+  "sections": [{ "id": "check-and-checkmate", "title": { "ja": "...", "en": "..." } }]
 }
 ```
 
@@ -66,11 +66,11 @@
 {
   "version": 1,
   "sections": {
-    "capture-and-mate": {
+    "check-and-checkmate": {
       "cleared": true,
-      "bestCorrect": 3,
-      "lastCorrect": 2,
-      "total": 3,
+      "bestCorrect": 9,
+      "lastCorrect": 8,
+      "total": 10,
       "updatedAt": "2026-11-08T00:00:00.000Z"
     }
   }

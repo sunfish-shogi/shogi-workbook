@@ -1,7 +1,25 @@
 {
   "sections": [
-    { "id": "rules-and-manners", "title": { "ja": "ルールとマナー", "en": "Rules and Manners" } },
-    { "id": "capture-and-mate", "title": { "ja": "駒を取る・玉を詰ます", "en": "Capturing and Checkmate" } },
-    { "id": "basic-tactics", "title": { "ja": "基本の手筋", "en": "Basic Tactics" } }
+    {
+      "id": "piece-moves",
+      "title": {
+        "ja": "駒の動かし方",
+        "en": "How the Pieces Move"
+      }
+    },
+    {
+      "id": "basic-rules",
+      "title": {
+        "ja": "ルールとマナー",
+        "en": "Rules and Manners"
+      }
+    },
+    {
+      "id": "check-and-checkmate",
+      "title": {
+        "ja": "王手と詰み",
+        "en": "Check and Checkmate"
+      }
+    }
   ]
 }

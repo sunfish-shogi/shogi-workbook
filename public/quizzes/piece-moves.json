@@ -1,0 +1,193 @@
+{
+  "id": "piece-moves",
+  "title": {
+    "ja": "駒の動かし方",
+    "en": "How the Pieces Move"
+  },
+  "passing": {
+    "minCorrect": 8
+  },
+  "questions": [
+    {
+      "type": "move",
+      "text": {
+        "ja": "歩（ふ）は、前に1マスだけ進めます。歩を選んでから行き先のマスを選び、1マス前に進めましょう。",
+        "en": "A pawn moves one square straight forward. Select the pawn, then select the square in front of it."
+      },
+      "sfen": "9/9/9/9/9/9/4P4/9/9 b - 1",
+      "answers": [
+        "5g5f"
+      ],
+      "explanation": {
+        "ja": "歩は、横や後ろには動けません。いちばん枚数の多い駒で、1人9枚ずつ持って対局を始めます。",
+        "en": "Pawns cannot move sideways or backward. They are the most common piece: each player starts with nine."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "香車（きょうしゃ）は、前にまっすぐ何マスでも進めます。香車で相手の歩を取りましょう。逆さ向きの駒が相手の駒です。",
+        "en": "A lance moves any number of squares straight forward. Capture the opponent's pawn with it. Upside-down pieces belong to your opponent."
+      },
+      "sfen": "9/9/9/8p/9/9/9/9/8L b - 1",
+      "answers": [
+        "1i1d"
+      ],
+      "explanation": {
+        "ja": "相手の駒があるマスまで進むと、その駒を取れます。香車は後ろに下がれず、途中の駒を飛び越えることもできません。",
+        "en": "You capture a piece by moving onto its square. A lance cannot move backward or jump over pieces."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "桂馬（けいま）は、2マス前の、左右どちらか1マス隣に跳びます。桂馬で相手の銀を取りましょう。",
+        "en": "A knight jumps two squares forward and one square to the left or right. Capture the silver with the knight."
+      },
+      "sfen": "9/9/9/9/3p1s3/4P4/4N4/9/9 b - 1",
+      "answers": [
+        "5g4e"
+      ],
+      "explanation": {
+        "ja": "正解は、右前の銀を取る手です。桂馬は、すぐ前に駒があっても飛び越えて進めます。",
+        "en": "The silver is ahead to the right. A knight can jump over a piece standing in front of it."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "銀（ぎん）は、前の3方向と、斜め後ろの2方向に1マス動けます。銀で取れる相手の駒を取りましょう。",
+        "en": "A silver moves one square in any of the three forward directions or diagonally backward. Capture the piece it can reach."
+      },
+      "sfen": "9/9/9/9/9/4Sg3/5b3/9/9 b - 1",
+      "answers": [
+        "5f4g"
+      ],
+      "explanation": {
+        "ja": "正解は、斜め後ろの角を取る手です。銀は真横と真後ろには動けないので、隣の金は取れません。",
+        "en": "The silver can take the bishop diagonally behind it. It cannot move sideways or straight back, so the gold next to it is safe."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "金（きん）は、前の3方向と、真横、真後ろに1マス動けます。金で取れる相手の駒を取りましょう。",
+        "en": "A gold moves one square in any of the three forward directions, sideways, or straight back. Capture the piece it can reach."
+      },
+      "sfen": "9/9/9/9/9/3rG4/5s3/9/9 b - 1",
+      "answers": [
+        "5f6f"
+      ],
+      "explanation": {
+        "ja": "正解は、真横の飛車を取る手です。金は斜め後ろには動けないので、右下の銀は取れません。",
+        "en": "The gold can take the rook beside it. It cannot move diagonally backward, so it cannot reach the silver."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "角（かく）は、斜めに何マスでも進めます。角で相手の金を取りましょう。",
+        "en": "A bishop moves any number of squares diagonally. Capture the gold with the bishop."
+      },
+      "sfen": "9/9/9/1s3g3/9/9/9/1B7/9 b - 1",
+      "answers": [
+        "8h4d"
+      ],
+      "explanation": {
+        "ja": "正解は、右斜め前にまっすぐ進んで金を取る手です。角は縦や横には動けません。",
+        "en": "Move diagonally up and to the right to take the gold. A bishop cannot move straight or sideways."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "飛車（ひしゃ）は、縦と横に何マスでも進めます。飛車で相手の金を取りましょう。",
+        "en": "A rook moves any number of squares straight or sideways. Capture the gold with the rook."
+      },
+      "sfen": "9/9/9/7s1/9/9/9/2g4R1/9 b - 1",
+      "answers": [
+        "2h7h"
+      ],
+      "explanation": {
+        "ja": "正解は、左にまっすぐ進んで金を取る手です。前にいるのは銀です。飛車は攻めの主役になる、とても強い駒です。",
+        "en": "Move left to take the gold; the piece straight ahead is a silver. The rook is very strong and usually leads the attack."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "玉（ぎょく）は、まわりの8マスのどこへでも1マス動けます。玉で相手の銀を取りましょう。",
+        "en": "A king moves one square in any direction. Capture the silver with the king."
+      },
+      "sfen": "9/9/9/9/5p3/4K4/4s4/9/9 b - 1",
+      "answers": [
+        "5f5g"
+      ],
+      "explanation": {
+        "ja": "正解は、真後ろの銀を取る手です。玉は、取られたら負けになるいちばん大切な駒です。「王」と書かれた駒も同じ役割です。",
+        "en": "The silver is directly behind the king. The king is the most important piece: lose it and you lose the game. The two kings are written 玉 and 王."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "ほかの駒を飛び越えて進める駒はどれでしょう。",
+        "en": "Which piece can jump over other pieces?"
+      },
+      "choices": [
+        {
+          "ja": "飛車",
+          "en": "Rook"
+        },
+        {
+          "ja": "香車",
+          "en": "Lance"
+        },
+        {
+          "ja": "桂馬",
+          "en": "Knight"
+        },
+        {
+          "ja": "角",
+          "en": "Bishop"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は桂馬です。飛車・角・香車は遠くまで進めますが、途中に駒があると、その先へは進めません。",
+        "en": "The knight. Rooks, bishops, and lances move far, but they cannot pass a piece standing in their way."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "まとめの問題です。相手の飛車を取れる駒はどれでしょう。",
+        "en": "Review: which of your pieces can capture the opponent's rook?"
+      },
+      "sfen": "9/9/9/3G5/4rS3/9/4N4/1B7/9 b - 1",
+      "choices": [
+        {
+          "ja": "金",
+          "en": "Gold"
+        },
+        {
+          "ja": "角",
+          "en": "Bishop"
+        },
+        {
+          "ja": "銀",
+          "en": "Silver"
+        },
+        {
+          "ja": "桂馬",
+          "en": "Knight"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は角です。金は斜め後ろ、銀は真横に動けません。桂馬は、2マス前のまっすぐ先には進めません。",
+        "en": "The bishop. A gold cannot move diagonally backward, a silver cannot move sideways, and a knight does not land straight ahead."
+      }
+    }
+  ]
+}
