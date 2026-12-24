@@ -1,0 +1,132 @@
+{
+  "id": "winning-material",
+  "title": {
+    "ja": "駒の損得",
+    "en": "Winning Material"
+  },
+  "passing": {
+    "minCorrect": 6
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "text": {
+        "ja": "よく働く駒ほど、価値が高いと考えます。この中で、いちばん価値の高い駒はどれでしょう。",
+        "en": "The more a piece can do, the more it is worth. Which of these is worth the most?"
+      },
+      "choices": [
+        {
+          "ja": "金",
+          "en": "Gold"
+        },
+        {
+          "ja": "歩",
+          "en": "Pawn"
+        },
+        {
+          "ja": "飛車",
+          "en": "Rook"
+        },
+        {
+          "ja": "銀",
+          "en": "Silver"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は飛車です。目安は、飛車・角がいちばん高く、次に金・銀、その次に桂馬・香車、最後が歩です。",
+        "en": "The rook. As a guide: rook and bishop first, then gold and silver, then knight and lance, and finally the pawn."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "金で取れる駒が2枚あります。価値の高いほうを取りましょう。",
+        "en": "Your gold can capture either of two pieces. Take the more valuable one."
+      },
+      "sfen": "9/9/9/4p4/4Gr3/9/9/9/9 b - 1",
+      "answers": [
+        "5e4e"
+      ],
+      "explanation": {
+        "ja": "正解は、4五の飛車を取る手です。価値の高い駒を手に入れて「駒得（こまどく）」を目指しましょう。",
+        "en": "Take the rook on 4-5. Gaining valuable pieces puts you ahead."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "相手の銀が2枚います。取り返されないほうの銀を、飛車で取りましょう。",
+        "en": "There are two enemy silvers. With your rook, take the one that cannot be recaptured."
+      },
+      "sfen": "9/9/4p4/4s4/9/9/9/1s2R4/9 b - 1",
+      "answers": [
+        "5h8h"
+      ],
+      "explanation": {
+        "ja": "正解は、8八の銀を取る手です。5四の銀を取ると、5三の歩に飛車を取られてしまいます。",
+        "en": "Take the silver on 8-8. If you take the one on 5-4, the pawn on 5-3 captures your rook."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "5五の角は、歩でも飛車でも取れます。取り返されても損が少ないほうの駒で取りましょう。",
+        "en": "Both your pawn and your rook can take the bishop on 5-5. Use the one you would lose less by if it is recaptured."
+      },
+      "sfen": "9/9/9/4p4/4b2R1/4P4/9/9/9 b - 1",
+      "answers": [
+        "5f5e"
+      ],
+      "explanation": {
+        "ja": "正解は、5六の歩で取る手です。取り返されても、失うのは歩だけです。",
+        "en": "Take it with the pawn from 5-6. Even if it is recaptured, you lose only a pawn."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "1枚の駒で2枚を同時に狙うのが「両取り（りょうどり）」です。桂馬を打って、金と飛車を両方狙いましょう。",
+        "en": "Attacking two pieces at once is called a fork. Drop the knight to attack both the gold and the rook."
+      },
+      "sfen": "9/9/3g1r3/9/9/9/9/9/9 b N 1",
+      "answers": [
+        "N*5e"
+      ],
+      "explanation": {
+        "ja": "正解は5五です。相手は片方しか逃げられないので、もう片方を取れます。",
+        "en": "Drop it on 5-5. Your opponent can save only one of them, and you capture the other."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "今度は銀で、飛車と金の両取りです。打った銀が取られない場所を選びましょう。",
+        "en": "Now fork the rook and the gold with a silver. Choose a square where your silver cannot be captured."
+      },
+      "sfen": "9/9/9/3r1g3/9/9/9/9/9 b S 1",
+      "answers": [
+        "S*5c"
+      ],
+      "explanation": {
+        "ja": "正解は5三です。銀は斜め後ろにも利くので、6四と4四を同時に狙えます。5五だと、4四の金に取られてしまいます。",
+        "en": "Drop it on 5-3. A silver also attacks diagonally backward, hitting 6-4 and 4-4. On 5-5, the gold would take it."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "最後は大技です。角を打って、王手をかけながら飛車も狙いましょう。",
+        "en": "A big one to finish: drop the bishop to give check and attack the rook at the same time."
+      },
+      "sfen": "4k4/1r7/9/9/9/9/9/9/4K4 b B 1",
+      "answers": [
+        "B*7c"
+      ],
+      "explanation": {
+        "ja": "正解は7三です。相手は王手を防ぐしかないので、次に飛車を取れます。これを「王手飛車取り（おうてびしゃとり）」といいます。",
+        "en": "Drop it on 7-3. Your opponent must deal with the check, so you can take the rook next."
+      }
+    }
+  ]
+}

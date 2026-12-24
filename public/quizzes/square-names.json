@@ -1,0 +1,165 @@
+{
+  "id": "square-names",
+  "title": {
+    "ja": "マスの読み方",
+    "en": "Naming the Squares"
+  },
+  "passing": {
+    "minCorrect": 6
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "text": {
+        "ja": "盤の上の数字は、右から1、2、3…と並び、縦の列を表します。縦の列を「筋（すじ）」といいます。歩がいるのは何筋でしょう。",
+        "en": "The numbers above the board count the columns, called files, from right to left. Which file is the pawn on?"
+      },
+      "sfen": "9/9/9/9/9/2P6/9/9/9 b - 1",
+      "choices": [
+        {
+          "ja": "3筋",
+          "en": "File 3"
+        },
+        {
+          "ja": "6筋",
+          "en": "File 6"
+        },
+        {
+          "ja": "7筋",
+          "en": "File 7"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は7筋です。左からではなく、右から数えるのがポイントです。",
+        "en": "File 7. Remember to count from the right, not from the left."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "盤の右の漢数字は、上から一、二、三…と並び、横の列を表します。横の列を「段（だん）」といいます。銀がいるのは何段目でしょう。",
+        "en": "The kanji on the right, 一 to 九 (1 to 9), count the rows, called ranks, from the top. Which rank is the silver on?"
+      },
+      "sfen": "9/9/5S3/9/9/9/9/9/9 b - 1",
+      "choices": [
+        {
+          "ja": "三段目",
+          "en": "3 (三)"
+        },
+        {
+          "ja": "四段目",
+          "en": "4 (四)"
+        },
+        {
+          "ja": "七段目",
+          "en": "7 (七)"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は三段目です。自分から見て、いちばん奥が一段目、いちばん手前が九段目です。",
+        "en": "Rank 3 (三). Rank 1 is the farthest from you, and rank 9 is the closest."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "マスの位置は「筋、段」の順に読みます。5筋の五段目なら「5五（ごご）」です。金がいるのはどこでしょう。",
+        "en": "A square is named by its file, then its rank. File 5, rank 5 is written 5五, or 5-5 in English. Where is the gold?"
+      },
+      "sfen": "9/9/9/9/9/6G2/9/9/9 b - 1",
+      "choices": [
+        {
+          "ja": "6三",
+          "en": "6-3 (6三)"
+        },
+        {
+          "ja": "3六",
+          "en": "3-6 (3六)"
+        },
+        {
+          "ja": "7六",
+          "en": "7-6 (7六)"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は3六（さんろく）です。先に筋、次に段と覚えましょう。",
+        "en": "3-6. File first, then rank."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "飛車を2四（にいよん）へ動かしましょう。",
+        "en": "Move the rook to 2-4 (2四)."
+      },
+      "sfen": "9/9/9/9/9/9/9/7R1/9 b - 1",
+      "answers": [
+        "2h2d"
+      ],
+      "explanation": {
+        "ja": "2四は、2筋の四段目です。同じ筋を、4マス前に進めば正解です。",
+        "en": "2-4 is file 2, rank 4. The rook goes straight ahead four squares."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "角を5五（ごご）へ動かしましょう。",
+        "en": "Move the bishop to 5-5 (5五)."
+      },
+      "sfen": "9/9/9/9/9/9/9/1B7/9 b - 1",
+      "answers": [
+        "8h5e"
+      ],
+      "explanation": {
+        "ja": "5五は、盤のちょうど真ん中です。どちらから数えても5番目になります。",
+        "en": "5-5 is the exact center of the board: fifth from every side."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "駒が増えても読み方は同じです。相手の玉がいるのはどこでしょう。",
+        "en": "The same rule works with more pieces. Where is the opponent's king?"
+      },
+      "sfen": "9/5k3/9/7s1/9/9/9/3P5/3K5 b - 1",
+      "choices": [
+        {
+          "ja": "2四",
+          "en": "2-4 (2四)"
+        },
+        {
+          "ja": "6八",
+          "en": "6-8 (6八)"
+        },
+        {
+          "ja": "4二",
+          "en": "4-2 (4二)"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は4二（よんに）です。2四には相手の銀、6八には自分の歩がいます。",
+        "en": "4-2. The opponent's silver is on 2-4, and your pawn is on 6-8."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "対局を始めるときの並べ方です。いちばんよく指される最初の1手「7六歩（ななろくふ）」を指しましょう。",
+        "en": "This is how every game begins. Play the most popular first move: pawn to 7-6 (7六)."
+      },
+      "sfen": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1",
+      "answers": [
+        "7g7f"
+      ],
+      "explanation": {
+        "ja": "左から3枚目の歩を、1マス進めれば正解です。角の通り道が開いて、遠くまで動けるようになりました。",
+        "en": "Push the third pawn from the left one square. This opens a long diagonal for your bishop."
+      }
+    }
+  ]
+}

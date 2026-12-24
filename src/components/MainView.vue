@@ -34,6 +34,7 @@ loadSectionIndex()
         v-for="(s, i) in sections"
         :key="s.id"
         :color="colors[i % colors.length]"
+        :number="i + 1"
         @click="emit('select', s.id)"
       >
         <span class="title">{{ lt(s.title) }}</span>
@@ -62,9 +63,12 @@ loadSectionIndex()
   gap: 24px;
   margin: 16px 0 24px;
 }
+/* 狭い画面ではカードを小さくし、多くのセクションを見渡せるようにする */
 @media (max-width: 480px) {
   .sections {
-    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    font-size: 0.78em;
+    line-height: 1.3;
   }
 }
 .title {

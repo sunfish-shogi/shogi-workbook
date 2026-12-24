@@ -1,0 +1,137 @@
+{
+  "id": "long-range-pieces",
+  "title": {
+    "ja": "遠くまで動く駒",
+    "en": "Long-Range Pieces"
+  },
+  "passing": {
+    "minCorrect": 6
+  },
+  "questions": [
+    {
+      "type": "move",
+      "text": {
+        "ja": "香車（きょうしゃ）は、前にまっすぐ何マスでも進めます。香車で相手の歩を取りましょう。",
+        "en": "A lance moves any number of squares straight forward. Capture the pawn with it."
+      },
+      "sfen": "9/9/9/8p/9/9/9/9/8L b - 1",
+      "answers": [
+        "1i1d"
+      ],
+      "explanation": {
+        "ja": "一気に進んで取れました。香車は後ろには下がれません。",
+        "en": "It covers the whole distance in one move. A lance cannot move backward."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "飛車（ひしゃ）は、縦と横に何マスでも進めます。飛車で相手の金を取りましょう。",
+        "en": "A rook moves any number of squares straight or sideways. Capture the gold (金) with it."
+      },
+      "sfen": "9/9/9/7s1/4G4/9/9/2g4R1/9 b - 1",
+      "answers": [
+        "2h7h"
+      ],
+      "explanation": {
+        "ja": "正解は、左にまっすぐ進んで金を取る手です。飛車は攻めの主役になる、とても強い駒です。",
+        "en": "Move left to take the gold. The rook is very strong and usually leads the attack."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "角（かく）は、斜めに何マスでも進めます。角で取れる相手の駒を取りましょう。",
+        "en": "A bishop moves any number of squares diagonally. Capture the piece it can reach."
+      },
+      "sfen": "9/9/9/1s3g3/9/9/9/1B7/9 b - 1",
+      "answers": [
+        "8h4d"
+      ],
+      "explanation": {
+        "ja": "正解は、右斜め前に進んで金を取る手です。角は縦や横には動けません。",
+        "en": "Move diagonally up and to the right to take the gold. A bishop cannot move straight or sideways."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "香車の前に、自分の歩がいます。香車は、その先にいる相手の銀を取れるでしょうか。",
+        "en": "Your own pawn stands in front of your lance. Can the lance capture the silver beyond it?"
+      },
+      "sfen": "9/9/s8/9/9/P8/9/9/L8 b - 1",
+      "choices": [
+        {
+          "ja": "取れる",
+          "en": "Yes"
+        },
+        {
+          "ja": "取れない",
+          "en": "No"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「取れない」です。香車・飛車・角は遠くまで動けますが、途中の駒を飛び越えることはできません。",
+        "en": "No. Lances, rooks, and bishops move far, but they cannot jump over pieces in their way."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "飛車で取れる相手の駒は1枚だけです。通り道をよく見て取りましょう。",
+        "en": "Your rook can capture only one piece. Check its path and take it."
+      },
+      "sfen": "9/9/4g4/9/9/4P4/9/1n2RG1s1/9 b - 1",
+      "answers": [
+        "5h8h"
+      ],
+      "explanation": {
+        "ja": "正解は、左にいる桂馬を取る手です。前と右は、自分の駒が通り道をふさいでいます。",
+        "en": "Take the knight on the left. Your own pieces block the way forward and to the right."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "今度は角です。取れる相手の駒を見つけて取りましょう。",
+        "en": "Now the bishop. Find the piece it can capture and take it."
+      },
+      "sfen": "9/4r2g1/9/5S3/4B4/9/9/1s7/9 b - 1",
+      "answers": [
+        "5e8h"
+      ],
+      "explanation": {
+        "ja": "正解は、左斜め後ろの銀を取る手です。角は後ろにも進めます。遠くの後ろは見落としやすいので注意しましょう。",
+        "en": "Take the silver diagonally behind, to the left. Bishops move backward too, which is easy to overlook."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "まとめの問題です。相手の金を取れる駒はどれでしょう。",
+        "en": "Review: which of your pieces can capture the opponent's gold (金)?"
+      },
+      "sfen": "9/9/9/4gsR2/9/9/1B2P4/9/4L4 b - 1",
+      "choices": [
+        {
+          "ja": "飛車",
+          "en": "Rook"
+        },
+        {
+          "ja": "香車",
+          "en": "Lance"
+        },
+        {
+          "ja": "角",
+          "en": "Bishop"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は角です。飛車は相手の銀に、香車は自分の歩に、通り道をふさがれています。",
+        "en": "The bishop. The enemy silver blocks your rook, and your own pawn blocks your lance."
+      }
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "checkmate",
+  "title": {
+    "ja": "詰みの形",
+    "en": "Checkmate"
+  },
+  "passing": {
+    "minCorrect": 6
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "text": {
+        "ja": "王手をどうやっても防げない状態を「詰み（つみ）」といい、詰ませたほうの勝ちです。相手の玉は詰んでいるでしょうか。",
+        "en": "If a check cannot be stopped, it is checkmate and the game is won. Is the opponent's king checkmated?"
+      },
+      "sfen": "4k4/4G4/4P4/9/9/9/9/9/9 w - 1",
+      "choices": [
+        {
+          "ja": "詰んでいる",
+          "en": "Checkmate"
+        },
+        {
+          "ja": "詰んでいない",
+          "en": "Not checkmate"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は「詰んでいる」です。金は歩に守られているので、玉で取れません。左右と斜めにも金が利いていて、逃げられません。",
+        "en": "Checkmate. The pawn protects the gold, so the king cannot take it, and the gold covers every escape square."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "歩の位置が1マス変わりました。相手の玉は詰んでいるでしょうか。",
+        "en": "The pawn is one square farther back. Is the opponent's king checkmated now?"
+      },
+      "sfen": "4k4/4G4/9/4P4/9/9/9/9/9 w - 1",
+      "choices": [
+        {
+          "ja": "詰んでいる",
+          "en": "Checkmate"
+        },
+        {
+          "ja": "詰んでいない",
+          "en": "Not checkmate"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「詰んでいない」です。歩が離れていて金を守れないので、金は玉に取られてしまいます。",
+        "en": "Not checkmate. The pawn no longer protects the gold, so the king can simply take it."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "今度は自分で詰ませましょう。持ち駒の金を打って、1手で詰ませてください。",
+        "en": "Your turn. Drop the gold to give checkmate in one move."
+      },
+      "sfen": "4k4/9/4P4/9/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*5b"
+      ],
+      "explanation": {
+        "ja": "正解は5二です。玉の頭に金を打つこの形を「頭金（あたまきん）」といいます。いちばん基本の詰みの形です。",
+        "en": "Drop it on 5-2. A protected gold at the head of the king is the most basic checkmate."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "金の代わりに銀だったらどうでしょう。相手の玉は詰んでいるでしょうか。",
+        "en": "What if it is a silver instead of a gold? Is the opponent's king checkmated?"
+      },
+      "sfen": "4k4/4S4/4P4/9/9/9/9/9/9 w - 1",
+      "choices": [
+        {
+          "ja": "詰んでいる",
+          "en": "Checkmate"
+        },
+        {
+          "ja": "詰んでいない",
+          "en": "Not checkmate"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「詰んでいない」です。銀は真横に利かないので、玉は4二や6二に逃げられます。とどめには金が向いています。",
+        "en": "Not checkmate. A silver does not cover the squares beside it, so the king can escape to 4-2 or 6-2. Golds are best for the final blow."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "歩がなくても、ほかの駒が守っていれば大丈夫です。持ち駒の金で、1手で詰ませましょう。",
+        "en": "Any piece can protect the gold, not just a pawn. Drop it to give checkmate in one move."
+      },
+      "sfen": "8k/9/7B1/9/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*1b"
+      ],
+      "explanation": {
+        "ja": "正解は1二です。2三の角が1二の金を守っています。2二に打つと、守りがないので玉に取られます。",
+        "en": "Drop it on 1-2, where the bishop on 2-3 protects it. On 2-2 it would be unprotected."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "相手の玉が詰みました。このあとはどうなるでしょう。",
+        "en": "You have checkmated the opponent's king. What happens next?"
+      },
+      "choices": [
+        {
+          "ja": "詰んだところで終わり",
+          "en": "The game ends right there"
+        },
+        {
+          "ja": "玉を取るまで続ける",
+          "en": "Play on until the king is captured"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は「詰んだところで終わり」です。実際に玉を取ることはしません。",
+        "en": "The game ends at checkmate. The king is never actually captured."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "まとめの問題です。飛車を使って、1手で詰ませましょう。",
+        "en": "Review: use the rook to give checkmate in one move."
+      },
+      "sfen": "6knl/9/4S4/9/9/9/9/5R3/9 b - 1",
+      "answers": [
+        "4h4b+"
+      ],
+      "explanation": {
+        "ja": "正解は、飛車を4二に進めて成る手です。5三の銀が竜を守っています。成らずに進むと、斜めの玉に届きません。",
+        "en": "Move the rook to 4-2 and promote. The silver on 5-3 protects the dragon. Unpromoted, the rook cannot attack diagonally."
+      }
+    }
+  ]
+}

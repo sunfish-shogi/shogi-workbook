@@ -1,0 +1,167 @@
+{
+  "id": "starting-a-game",
+  "title": {
+    "ja": "対局の始め方",
+    "en": "Starting a Game"
+  },
+  "passing": {
+    "minCorrect": 6
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "text": {
+        "ja": "駒を並べている途中です。自分の駒が1枚足りません。足りないのはどの駒でしょう。",
+        "en": "You are setting up the board, but one of your pieces is missing. Which one?"
+      },
+      "sfen": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B7/LNSGKGSNL b - 1",
+      "choices": [
+        {
+          "ja": "飛車",
+          "en": "Rook"
+        },
+        {
+          "ja": "角",
+          "en": "Bishop"
+        },
+        {
+          "ja": "金",
+          "en": "Gold"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は飛車です。2段目の右側、2八に置きます。",
+        "en": "The rook. It goes on the right side of your second row, on 2-8."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "今度は、自分の駒が2枚、入れ替わっています。入れ替わっているのはどれでしょう。",
+        "en": "Now two of your pieces have swapped places. Which ones?"
+      },
+      "sfen": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1R5B1/LNSGKGSNL b - 1",
+      "choices": [
+        {
+          "ja": "金と銀",
+          "en": "Gold, silver"
+        },
+        {
+          "ja": "桂馬と香車",
+          "en": "Knight, lance"
+        },
+        {
+          "ja": "飛車と角",
+          "en": "Rook, bishop"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は飛車と角です。自分から見て、右に飛車、左に角を置きます。初心者がまちがえやすいところです。",
+        "en": "The rook and bishop. The rook goes on your right and the bishop on your left. Beginners often mix them up."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "最後の1枚です。左右が同じ形になるように、駒台の金を置いて完成させましょう。",
+        "en": "One piece to go. Place the gold from the stand so that both sides match."
+      },
+      "sfen": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGK1SNL b G 1",
+      "answers": [
+        "G*4i"
+      ],
+      "explanation": {
+        "ja": "正解は4九です。中央の玉から外側へ、金、銀、桂馬、香車の順に並びます。",
+        "en": "It goes on 4-9. From the king outward: gold, silver, knight, lance."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "駒には「王」と「玉」が1枚ずつあります。ふつう、目上の人や強い人が使うのはどちらでしょう。",
+        "en": "A set has one king marked 王 and one marked 玉. Which one does the senior or stronger player normally use?"
+      },
+      "choices": [
+        {
+          "ja": "王",
+          "en": "王 (ō)"
+        },
+        {
+          "ja": "玉",
+          "en": "玉 (gyoku)"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は「王」です。並べるときは、目上の人が先に「王」を取り、相手が「玉」を使います。",
+        "en": "王. The senior player takes it first, and the other player uses 玉."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "先手は「振り駒（ふりごま）」で決めます。歩を5枚振り、「歩」が多ければ振った人が先手です。「歩」が2枚、「と」が3枚出ました。先手はどちらでしょう。",
+        "en": "To decide who goes first, one player tosses five pawns. If more land with 歩 up, the tosser goes first. The result is two 歩 and three と. Who goes first?"
+      },
+      "choices": [
+        {
+          "ja": "振った人",
+          "en": "The one who tossed"
+        },
+        {
+          "ja": "その相手",
+          "en": "The other player"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「その相手」です。「と」のほうが多いので、振った人は後手になります。ふつうは目上の人が振ります。",
+        "en": "The other player, because there are more と. The senior player usually does the tossing."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "準備ができました。対局を始めるときの挨拶はどれでしょう。",
+        "en": "Everything is ready. What do players say to each other to begin the game?"
+      },
+      "choices": [
+        {
+          "ja": "ありがとうございました",
+          "en": "Arigatō gozaimashita (Thank you very much)"
+        },
+        {
+          "ja": "お願いします",
+          "en": "Onegai shimasu (Let us have a good game)"
+        },
+        {
+          "ja": "負けました",
+          "en": "Makemashita (I have lost)"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「お願いします」です。姿勢を正して、おたがいに礼をしてから始めます。",
+        "en": "\"Onegai shimasu.\" Sit up straight and bow to each other before the first move."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "いよいよ初手です。角の道を開ける7六歩か、飛車の前を進める2六歩、好きなほうを指しましょう。",
+        "en": "Time for the first move. Play pawn to 7-6 to open the bishop's diagonal, or pawn to 2-6 to advance in front of the rook. Your choice!"
+      },
+      "sfen": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1",
+      "answers": [
+        "7g7f",
+        "2g2f"
+      ],
+      "explanation": {
+        "ja": "どちらもよく指される初手です。飛車と角を働かせることが、対局の始めの目標です。",
+        "en": "Both are popular first moves: 7-6 and 2-6. Your first goal is to get your rook and bishop working."
+      }
+    }
+  ]
+}

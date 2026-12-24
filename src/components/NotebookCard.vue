@@ -2,6 +2,8 @@
 defineProps<{
   /** 表紙の色 */
   color: string
+  /** 番号欄に表示するセクションの番号 */
+  number: number
 }>()
 </script>
 
@@ -26,9 +28,11 @@ defineProps<{
       <!-- 題箋 (タイトル枠) -->
       <rect x="50" y="38" width="120" height="64" fill="#f6f1e3" stroke="#3b2f2a" stroke-width="2" />
       <rect x="54" y="42" width="112" height="56" fill="none" stroke="#3b2f2a" stroke-width="0.8" />
-      <!-- 番号欄 -->
-      <text x="134" y="111" font-size="6" font-family="serif" fill="#f6f1e3">No.</text>
-      <line x1="146" y1="111" x2="170" y2="111" stroke="#f6f1e3" stroke-width="0.8" />
+      <!-- 番号欄 (右下は合格印と重なるため左に置く) -->
+      <text x="51" y="112.5" font-size="7" font-family="serif" fill="#f6f1e3">No.</text>
+      <text x="71" y="112.5" font-size="11" font-family="serif" font-weight="bold" text-anchor="middle" fill="#f6f1e3">
+        {{ number }}
+      </text>
     </svg>
     <span class="content">
       <slot />

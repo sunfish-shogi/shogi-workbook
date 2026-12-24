@@ -10,7 +10,7 @@
 
 ```json
 {
-  "sections": [{ "id": "check-and-checkmate", "title": { "ja": "...", "en": "..." } }]
+  "sections": [{ "id": "first-steps", "title": { "ja": "...", "en": "..." } }]
 }
 ```
 
@@ -66,11 +66,11 @@
 {
   "version": 1,
   "sections": {
-    "check-and-checkmate": {
+    "first-steps": {
       "cleared": true,
-      "bestCorrect": 9,
-      "lastCorrect": 8,
-      "total": 10,
+      "bestCorrect": 6,
+      "lastCorrect": 5,
+      "total": 6,
       "updatedAt": "2026-11-08T00:00:00.000Z"
     }
   }

@@ -1,0 +1,172 @@
+{
+  "id": "drop-fouls",
+  "title": {
+    "ja": "持ち駒の反則",
+    "en": "Illegal Drops"
+  },
+  "passing": {
+    "minCorrect": 6
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "text": {
+        "ja": "反則をすると、その場で負けです。同じ筋に自分の歩を2枚並べるのは「二歩（にふ）」という反則です。歩を打つと二歩になるのはどこでしょう。",
+        "en": "A foul loses the game at once. Having two of your own pawns on one file is a foul called nifu. Where would dropping your pawn be nifu?"
+      },
+      "sfen": "4k4/9/5p3/9/9/9/4P4/9/4K4 b P 1",
+      "choices": [
+        {
+          "ja": "4五",
+          "en": "4-5"
+        },
+        {
+          "ja": "5五",
+          "en": "5-5"
+        },
+        {
+          "ja": "6五",
+          "en": "6-5"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は5五です。5七に自分の歩がいます。4筋にいるのは相手の歩なので、4五には打てます。",
+        "en": "5-5, because your pawn is already on 5-7. The pawn on file 4 is your opponent's, so 4-5 is fine."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "6三に自分の「と金」がいます。6五に歩を打てるでしょうか。",
+        "en": "Your tokin, a promoted pawn, is on 6-3. Can you drop a pawn on 6-5?"
+      },
+      "sfen": "5k3/9/3+P5/9/9/9/9/9/4K4 b P 1",
+      "choices": [
+        {
+          "ja": "打てる",
+          "en": "Yes"
+        },
+        {
+          "ja": "二歩になる",
+          "en": "No, it is nifu"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は「打てる」です。成って「と金」になった歩は、二歩には数えません。",
+        "en": "Yes. A promoted pawn does not count for nifu."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "持ち駒の歩を、いちばん奥の一段目に打てるでしょうか。",
+        "en": "Can you drop a pawn on rank 1, the farthest rank?"
+      },
+      "choices": [
+        {
+          "ja": "打てる",
+          "en": "Yes"
+        },
+        {
+          "ja": "反則になる",
+          "en": "No, it is a foul"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「反則になる」です。もう動けない場所に駒を打ってはいけません。香車も同じ理由で、一段目には打てません。",
+        "en": "It is a foul. You may not drop a piece where it could never move. The same goes for a lance on rank 1."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "では、2マス前に跳ぶ桂馬はどうでしょう。持ち駒の桂馬を打てるのは何段目でしょう。",
+        "en": "What about the knight, which jumps two squares forward? On which of these ranks can you drop one?"
+      },
+      "choices": [
+        {
+          "ja": "一段目",
+          "en": "Rank 1"
+        },
+        {
+          "ja": "二段目",
+          "en": "Rank 2"
+        },
+        {
+          "ja": "三段目",
+          "en": "Rank 3"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は三段目です。一段目と二段目では、次に跳ぶ場所が盤の外になってしまいます。",
+        "en": "Rank 3. From rank 1 or 2, its next jump would land off the board."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "持ち駒の歩を1二に打つと、相手の玉は詰みます。この手を指すとどうなるでしょう。",
+        "en": "Dropping your pawn on 1-2 would be checkmate. What happens if you play it?"
+      },
+      "sfen": "7nk/9/7S1/9/9/9/9/9/9 b P 1",
+      "choices": [
+        {
+          "ja": "勝ちになる",
+          "en": "You win"
+        },
+        {
+          "ja": "反則で負けになる",
+          "en": "You lose by a foul"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「反則で負けになる」です。持ち駒の歩を打って詰ませるのは「打ち歩詰め（うちふづめ）」という反則です。",
+        "en": "You lose. Giving checkmate by dropping a pawn is a foul called uchifuzume."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "盤の上の歩を進めて詰ませるのは、反則ではありません。歩を進めて詰ませましょう。",
+        "en": "Moving a pawn that is already on the board to give checkmate is allowed. Do it now!"
+      },
+      "sfen": "7nk/9/7SP/9/9/9/9/9/9 b - 1",
+      "answers": [
+        "1c1b",
+        "1c1b+"
+      ],
+      "explanation": {
+        "ja": "正解は、1三の歩を1二へ進める手です。禁止されているのは、持ち駒の歩を打って詰ませることだけです。",
+        "en": "Move the pawn from 1-3 to 1-2. Only dropping a pawn for checkmate is forbidden."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "持ち駒の歩を5二に打つと王手になりますが、詰みではありません。打ってもよいでしょうか。",
+        "en": "Dropping your pawn on 5-2 gives check, but it is not checkmate. Is this allowed?"
+      },
+      "sfen": "4k4/9/9/9/9/9/9/9/4K4 b P 1",
+      "choices": [
+        {
+          "ja": "打ってよい",
+          "en": "Yes"
+        },
+        {
+          "ja": "反則になる",
+          "en": "No, it is a foul"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は「打ってよい」です。歩を打つ王手は反則ではありません。いけないのは、それで詰むときだけです。",
+        "en": "Yes. Giving check with a dropped pawn is fine. It is only a foul when it is checkmate."
+      }
+    }
+  ]
+}
