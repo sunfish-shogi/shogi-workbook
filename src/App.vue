@@ -31,6 +31,7 @@ const currentSectionId = ref<string | null>(null)
         :key="currentSectionId"
         :section-id="currentSectionId"
         @back="currentSectionId = null"
+        @select="(id) => (currentSectionId = id)"
       />
       <MainView v-else @select="(id) => (currentSectionId = id)" />
     </main>

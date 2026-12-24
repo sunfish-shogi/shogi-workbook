@@ -2,7 +2,7 @@
 import { computed, onUnmounted, ref } from 'vue'
 import { lt, t } from '../i18n'
 import { recordResult } from '../progress'
-import { loadSection } from '../quiz/loader'
+import { loadSection, loadSectionIndex } from '../quiz/loader'
 import { applyUSIMove } from '../quiz/moves'
 import type { Question, Section } from '../quiz/types'
 import BoardView from './BoardView.vue'
@@ -13,6 +13,7 @@ const props = defineProps<{
 
 const emit = defineEmits<{
   back: []
+  select: [sectionId: string]
 }>()
 
 type Status = 'answering' | 'correct' | 'incorrect'
@@ -23,6 +24,8 @@ const index = ref(0)
 const status = ref<Status>('answering')
 const correctCount = ref(0)
 const finished = ref(false)
+/** 次のセクションの ID (最後のセクションの場合は undefined) */
+const nextSectionId = ref<string | undefined>()
 /** 現在表示している局面 */
 const sfen = ref<string | undefined>()
 /** 複数手入力の問題で次に入力する手のインデックス */
@@ -73,6 +76,15 @@ loadSection(props.sectionId)
   })
   .catch(() => {
     loadError.value = true
+  })
+
+loadSectionIndex()
+  .then(({ sections }) => {
+    const i = sections.findIndex((s) => s.id === props.sectionId)
+    nextSectionId.value = i >= 0 ? sections[i + 1]?.id : undefined
+  })
+  .catch(() => {
+    // 一覧を取得できない場合は、次のセクションへのボタンを表示しない
   })
 
 function judge(correct: boolean) {
@@ -166,8 +178,18 @@ function next() {
         </p>
         <p class="result-message">{{ passed ? t('passed') : t('failed') }}</p>
         <p class="result-buttons">
-          <button type="button" class="primary" @click="start">{{ t('retry') }}</button>
-          <button type="button" @click="emit('back')">{{ t('back') }}</button>
+          <button
+            v-if="passed && nextSectionId"
+            type="button"
+            class="primary"
+            @click="emit('select', nextSectionId)"
+          >
+            {{ t('nextSection') }}
+          </button>
+          <button type="button" :class="{ primary: !passed }" @click="start">{{ t('retry') }}</button>
+          <button type="button" :class="{ primary: passed && !nextSectionId }" @click="emit('back')">
+            {{ t('back') }}
+          </button>
         </p>
       </div>
       <div v-else-if="question" class="question" :class="{ 'with-board': !!sfen }">
@@ -341,9 +363,12 @@ function next() {
 }
 .result-buttons {
   display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: center;
   gap: 8px;
+}
+.result-buttons button {
+  min-width: 12em;
 }
 .score {
   font-family: var(--font-mincho);
