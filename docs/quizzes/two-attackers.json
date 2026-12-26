@@ -63,10 +63,10 @@
       "id": "9872533e",
       "type": "choice",
       "text": {
-        "ja": "相手も受けを増やし、攻め2枚、受け2枚になりました。このまま2三で取り合うと、どうなるでしょう。",
-        "en": "White has added a defender: two against two. What happens if you go ahead and trade on 2-3?"
+        "ja": "今度は飛車と桂馬の攻めに、相手も銀を加えて受けています。攻め2枚、受け2枚。2三で取り合うと、どうなるでしょう。",
+        "en": "Now rook and knight attack, but White has added a silver: two against two. What happens if you trade on 2-3?"
       },
-      "sfen": "7nl/6gs1/7pp/6S2/6p2/9/6P1P/7R1/9 b - 1",
+      "sfen": "7nl/6gs1/7pp/9/6p1N/9/6P1P/7R1/9 b - 1",
       "choices": [
         {
           "ja": "突破できる",
@@ -79,58 +79,48 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「飛車を取られる」です。銀、飛車の順に攻めても、最後に取り返されます。同じ枚数なら、受けが間に合います。",
-        "en": "You lose your rook. After the silver and then the rook capture, White takes last. When the numbers are equal, the defense holds."
+        "ja": "正解は「飛車を取られる」です。桂馬、飛車の順に攻めても、最後に取り返されます。同じ枚数なら、受けが間に合います。",
+        "en": "You lose your rook. After the knight and then the rook capture, White takes last. When the numbers are equal, the defense holds."
       }
     },
     {
-      "id": "02ecca84",
+      "id": "0b9d7c16",
       "type": "move",
       "text": {
-        "ja": "攻め2枚、受け2枚では破れません。持ち駒の桂馬を打って、2三への攻めを3枚にしましょう。",
-        "en": "Two against two is not enough. Drop your knight to make it three attackers on 2-3."
+        "ja": "攻め2枚、受け2枚では破れません。持ち駒の銀を打って、2三への攻めを3枚にしましょう。",
+        "en": "Two against two is not enough. Drop your silver to make it three attackers on 2-3."
       },
-      "sfen": "7nl/6gs1/7pp/6S2/6p2/9/6P1P/7R1/9 b N 1",
+      "sfen": "7nl/6gs1/7pp/9/6p1N/9/6P1P/7R1/9 b S 1",
       "answers": [
-        "N*1e"
+        "S*3d"
       ],
       "explanation": {
-        "ja": "正解は1五です。桂馬は2つ前の左右に利くので、離れた場所から攻めに加われます。",
-        "en": "1-5. The knight reaches two ranks ahead, to either side, so it can join the attack from a distance."
+        "ja": "正解は3四です。1四や2四に打つと、歩に取られてしまいます。取られない場所から攻めに加えましょう。",
+        "en": "3-4. On 1-4 or 2-4 a pawn would take it. Add attackers from squares where they are safe."
       }
     },
     {
-      "id": "41e1d74c",
-      "type": "sequence",
+      "id": "d710b65f",
+      "type": "choice",
       "text": {
-        "ja": "攻め3枚、受け2枚です。桂馬、銀、飛車と、価値の低い駒から順に取って突破しましょう。",
-        "en": "Three against two. Break through by capturing in order of value: knight, silver, then rook."
+        "ja": "攻め3枚、受け2枚になりました。このまま2三で取り合うと、どうなるでしょう。",
+        "en": "Now it is three against two. What happens if you trade on 2-3?"
       },
       "sfen": "7nl/6gs1/7pp/6S2/6p1N/9/6P1P/7R1/9 b - 1",
-      "steps": [
+      "choices": [
         {
-          "answers": [
-            "1e2c+",
-            "1e2c"
-          ],
-          "reply": "3b2c"
+          "ja": "突破できる",
+          "en": "You break through"
         },
         {
-          "answers": [
-            "3d2c+",
-            "3d2c"
-          ],
-          "reply": "2b2c"
-        },
-        {
-          "answers": [
-            "2h2c+"
-          ]
+          "ja": "飛車を取られる",
+          "en": "You lose your rook"
         }
       ],
+      "answer": 0,
       "explanation": {
-        "ja": "桂馬と銀を渡して、歩・金・銀を取り、竜もできました。数で勝っていれば、取り合っても最後に自分の駒が残ります。",
-        "en": "You gave a knight and a silver for a pawn, a gold and a silver, and made a dragon. With more attackers, your piece is the last one standing."
+        "ja": "正解は「突破できる」です。2回取り返されても、最後に飛車が残って竜になれます。相手が受けを増やしたら、攻めも増やしましょう。",
+        "en": "You break through. Even if White recaptures twice, your rook is left to promote. When the defense grows, add more attackers."
       }
     },
     {

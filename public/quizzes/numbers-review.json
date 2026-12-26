@@ -37,27 +37,27 @@
       }
     },
     {
-      "id": "8f680482",
+      "id": "489c937c",
       "type": "move",
       "text": {
-        "ja": "2三を突破するには、あと1枚足りません。持ち駒の歩を打って、攻めに加えましょう。",
-        "en": "You are one attacker short on 2-3. Drop your pawn to join the attack."
+        "ja": "2三を突破するには、あと1枚足りません。持ち駒の桂馬を、歩に取られない場所に打って、攻めに加えましょう。",
+        "en": "You are one attacker short on 2-3. Drop your knight to join the attack, where no pawn can take it."
       },
-      "sfen": "6snl/6gb1/6p1p/9/9/9/6P1P/7R1/9 b P 1",
+      "sfen": "6snl/6gb1/5ppp1/8p/9/9/6P1P/7R1/9 b N 1",
       "answers": [
-        "P*2d"
+        "N*3e"
       ],
       "explanation": {
-        "ja": "正解は2四です。歩と飛車の2枚が、2三に利きました。次に歩が2三へ進んで、と金になるねらいです。",
-        "en": "2-4. Now both the pawn and the rook attack 2-3. Next, the pawn threatens to advance and promote."
+        "ja": "正解は3五です。1五からも2三に利きますが、1四の歩に取られてしまいます。",
+        "en": "3-5. A knight on 1-5 would also attack 2-3, but the pawn on 1-4 could take it."
       }
     },
     {
-      "id": "cc7047f9",
+      "id": "c4346a34",
       "type": "choice",
       "text": {
-        "ja": "攻め3枚、受け2枚です。2三の歩を最初に取るのは、どの駒がよいでしょう。",
-        "en": "Three attackers against two defenders. Which piece should take the pawn on 2-3 first?"
+        "ja": "攻め3枚、受け2枚です。2三の歩を最初に取るなら、飛車と桂馬のどちらがよいでしょう。",
+        "en": "Three attackers against two defenders. Should the rook or the knight take the pawn on 2-3 first?"
       },
       "sfen": "7nl/6gs1/7pp/6S2/6p1N/9/6P1P/7R1/9 b - 1",
       "choices": [
@@ -66,18 +66,14 @@
           "en": "Rook"
         },
         {
-          "ja": "銀",
-          "en": "Silver"
-        },
-        {
           "ja": "桂馬",
           "en": "Knight"
         }
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": {
-        "ja": "正解は桂馬です。価値の低い駒から順に使えば、取り返されても損が少なくて済みます。",
-        "en": "The knight. Using the least valuable piece first keeps your losses small."
+        "ja": "正解は桂馬です。飛車から取ると、すぐに飛車を取り返されて損をします。大事な駒は最後に使いましょう。",
+        "en": "The knight. If the rook goes first, it is recaptured at once and you lose material. Save your most valuable piece for last."
       }
     },
     {
@@ -131,7 +127,7 @@
         "ja": "最後は実戦の形です。数で勝っている場所を自分で見つけて、突破しましょう。最後は飛車を成ります。",
         "en": "Finally, a position from a real game. Find where you outnumber the defense and break through, promoting your rook at the end."
       },
-      "sfen": "lnsgk1snl/1r4gb1/pppppp1pp/6S2/6p2/9/PPPPPPP1P/1B5R1/LNSGKG1NL b P 1",
+      "sfen": "lnsgk1snl/1r4gb1/pppppp1pp/6S2/6p2/9/PPPPPPP1P/1BG4R1/LNS1KG1NL b P 1",
       "steps": [
         {
           "answers": [

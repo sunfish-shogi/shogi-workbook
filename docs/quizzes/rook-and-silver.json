@@ -15,7 +15,7 @@
         "ja": "飛車の前で銀をまっすぐ進める攻めを「棒銀（ぼうぎん）」といいます。銀を2六、2五と進めましょう。",
         "en": "Marching your silver straight up in front of the rook is called \"Bōgin\" (Climbing Silver). Advance it to 2-6, then 2-5."
       },
-      "sfen": "lnsgk1snl/1r4gb1/p1pppp1pp/1p4p2/9/9/PPPPPPPSP/1B5R1/LNSGKG1NL b P 1",
+      "sfen": "lnsgk1snl/1r4gb1/p1ppppppp/1p7/9/9/PPPPPPPSP/1BG4R1/LNS1KG1NL b P 1",
       "steps": [
         {
           "answers": [
@@ -41,7 +41,7 @@
         "ja": "銀が2五まで来ました。すぐに2四へ進むと、どうなるでしょう。",
         "en": "Your silver has reached 2-5. What happens if it goes straight on to 2-4?"
       },
-      "sfen": "6snl/6gb1/7pp/6p2/7S1/9/6P1P/7R1/9 b P 1",
+      "sfen": "6snl/6gb1/6ppp/9/7S1/9/6P1P/7R1/9 b P 1",
       "choices": [
         {
           "ja": "歩に取られる",
@@ -65,7 +65,7 @@
         "ja": "持ち駒の歩の出番です。2三の歩の目の前に歩を打って、ぶつけましょう。",
         "en": "Time to use the pawn in your hand. Drop it right in front of the pawn on 2-3."
       },
-      "sfen": "6snl/6gb1/7pp/6p2/7S1/9/6P1P/7R1/9 b P 1",
+      "sfen": "6snl/6gb1/6ppp/9/7S1/9/6P1P/7R1/9 b P 1",
       "answers": [
         "P*2d"
       ],
@@ -81,7 +81,7 @@
         "ja": "相手が歩を取りました。銀で取り返し、もう一度2三に歩を打たれても、そのまま突破しましょう。最後は飛車を成ります。",
         "en": "White took the pawn. Recapture with your silver, and even if White drops a new pawn on 2-3, break through. Finish by promoting the rook."
       },
-      "sfen": "6snl/6gb1/8p/6pp1/7S1/9/6P1P/7R1/9 b p 1",
+      "sfen": "6snl/6gb1/6p1p/7p1/7S1/9/6P1P/7R1/9 b p 1",
       "steps": [
         {
           "answers": [
@@ -114,7 +114,7 @@
         "ja": "相手が角の代わりに、銀を2二へ上がって守っています。このまま2三の歩を取っていくと、突破できるでしょうか。",
         "en": "This time White defends with a silver on 2-2 instead of the bishop. Can you break through by taking on 2-3?"
       },
-      "sfen": "7nl/6gs1/7pp/6pS1/9/9/6P1P/7R1/9 b - 1",
+      "sfen": "7nl/6gs1/6ppp/7S1/9/9/6P1P/7R1/9 b - 1",
       "choices": [
         {
           "ja": "突破できる",
@@ -138,7 +138,7 @@
         "ja": "棒銀の総仕上げです。歩を2四に打つところから、飛車が2三で竜になるまで、通して指しましょう。",
         "en": "Put it all together. Start with a pawn drop on 2-4 and play on until your rook promotes on 2-3."
       },
-      "sfen": "lnsgk1snl/1r4gb1/p1ppppppp/9/1p5S1/9/PPPPPPP1P/1B5R1/LNSGKG1NL b P 1",
+      "sfen": "lnsgk1snl/1r4gb1/p1ppppppp/9/1p5S1/9/PPPPPPP1P/1BG4R1/LNS1KG1NL b P 1",
       "steps": [
         {
           "answers": [

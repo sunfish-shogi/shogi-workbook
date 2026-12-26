@@ -144,30 +144,27 @@
       }
     },
     {
-      "id": "1124d1ff",
+      "id": "381f6dbc",
       "type": "choice",
       "text": {
-        "ja": "受けが1枚の場所を攻めます。数が足りず、突破できないのはどれでしょう。",
-        "en": "You attack a square with one defender. Which attack does not have enough pieces?"
+        "ja": "桂馬は3三と5三の、どちらの歩も取れます。角と力を合わせて、突破できるのはどちらでしょう。",
+        "en": "Your knight can take either pawn. Where does your bishop help it break through?"
       },
+      "sfen": "8l/5g3/4p1ppp/9/5N3/3B5/6P1P/9/9 b - 1",
       "choices": [
         {
-          "ja": "飛車と銀",
-          "en": "Rook and silver"
+          "ja": "3三",
+          "en": "3-3"
         },
         {
-          "ja": "角と桂馬",
-          "en": "Bishop and knight"
-        },
-        {
-          "ja": "飛車だけ",
-          "en": "Rook alone"
+          "ja": "5三",
+          "en": "5-3"
         }
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": {
-        "ja": "正解は「飛車だけ」です。強い駒でも、1枚では止められます。大駒と小駒を組にして攻めましょう。",
-        "en": "The rook alone. Even a strong piece is stopped when it attacks by itself. Pair a major piece with a minor one."
+        "ja": "正解は3三です。角も利いているので、攻め2枚、受け1枚。5三は桂馬1枚だけなので、金に取られて終わりです。",
+        "en": "3-3, with two attackers against one. On 5-3 the knight is alone, and the gold simply takes it."
       }
     }
   ]

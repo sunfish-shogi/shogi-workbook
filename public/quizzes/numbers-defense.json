@@ -49,29 +49,20 @@
       }
     },
     {
-      "id": "b6ca919d",
-      "type": "sequence",
+      "id": "2018f998",
+      "type": "move",
       "text": {
-        "ja": "相手が8七に攻めこんできました。受けは2枚あります。銀、金の順に取り返して、守りきりましょう。",
-        "en": "White has broken in on 8-7, but you have two defenders. Recapture with the silver, then the gold."
+        "ja": "相手の銀が8七に成りこんできました。受けは2枚あるので、あわてなくて大丈夫。取り返しましょう。",
+        "en": "White’s silver has captured on 8-7 and promoted. Stay calm, you have two defenders. Recapture."
       },
       "sfen": "9/1r7/9/9/9/2P6/P+s7/1SG6/LN7 b - 1",
-      "steps": [
-        {
-          "answers": [
-            "8h8g"
-          ],
-          "reply": "8b8g+"
-        },
-        {
-          "answers": [
-            "7h8g"
-          ]
-        }
+      "answers": [
+        "8h8g",
+        "7h8g"
       ],
       "explanation": {
-        "ja": "相手の攻めが止まり、銀と飛車を取れました。受けるときも、価値の低い駒から順に使います。",
-        "en": "The attack is over, and you won a silver and a rook. When defending, too, use the less valuable piece first."
+        "ja": "銀と金の、どちらで取っても正解です。飛車で取られても、残ったもう1枚で飛車を取り返せます。受けが2枚あるおかげです。",
+        "en": "Taking with either the silver or the gold is correct. If the rook captures next, your other defender takes the rook. That is why two defenders are enough."
       }
     },
     {
@@ -107,30 +98,27 @@
       }
     },
     {
-      "id": "25b61e35",
+      "id": "230f1a2b",
       "type": "choice",
       "text": {
-        "ja": "数で負けている場所を狙われました。受けの方法として、正しくないものはどれでしょう。",
-        "en": "You are outnumbered on a square under attack. Which of these is not a way to defend?"
+        "ja": "相手の銀が、3七と5七の歩を両方狙っています。先に守りを増やしたいのは、どちらでしょう。",
+        "en": "White’s silver is aimed at both 3-7 and 5-7. Which square needs another defender first?"
       },
+      "sfen": "9/4r4/9/9/9/5s3/3PP1P2/3G2S2/7NL b - 1",
       "choices": [
         {
-          "ja": "受けの駒を増やす",
-          "en": "Add a defender"
+          "ja": "3七",
+          "en": "3-7"
         },
         {
-          "ja": "攻めている駒を取る",
-          "en": "Capture an attacker"
-        },
-        {
-          "ja": "気づかないふりをする",
-          "en": "Pretend not to notice"
+          "ja": "5七",
+          "en": "5-7"
         }
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": {
-        "ja": "正解は「気づかないふりをする」です。受けを増やすか、攻めを減らして、数を合わせましょう。",
-        "en": "Pretending not to notice. Even up the numbers by adding a defender or removing an attacker."
+        "ja": "正解は5七です。飛車も利いていて、攻め2枚に受け1枚。3七は攻め1枚に受け2枚なので、足りています。",
+        "en": "5-7. With the rook’s help White has two attackers there against one defender. On 3-7 you have two defenders against one attacker, which is enough."
       }
     }
   ]

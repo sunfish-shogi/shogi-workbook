@@ -77,7 +77,6 @@
       },
       "sfen": "6snl/6gb1/6ppp/7R1/9/9/6P1P/9/9 b - 1",
       "answers": [
-        "3g3f",
         "2d9d",
         "2d8d",
         "2d7d",
@@ -88,8 +87,7 @@
         "2d2f",
         "2d2g",
         "2d2h",
-        "2d2i",
-        "1g1f"
+        "2d2i"
       ],
       "explanation": {
         "ja": "歩を取ると、金に取り返されて飛車を失います。攻めが1枚なら無理をせず、飛車を安全なマスへ動かせば正解です。ふつうは2八や2六まで引きます。",
@@ -113,30 +111,20 @@
       }
     },
     {
-      "id": "28087fb8",
-      "type": "choice",
+      "id": "6847276d",
+      "type": "move",
       "text": {
-        "ja": "ここまでのまとめです。守りがいる場所を破るには、どうするのがよいでしょう。",
-        "en": "To sum up: what is the best way to break through a defended square?"
+        "ja": "まとめです。1枚で破れないときは、攻めの駒を増やします。持ち駒の桂馬を打って、2三への攻めを2枚にしましょう。",
+        "en": "To sum up: when one attacker is not enough, add another. Drop your knight to make it two attackers on 2-3."
       },
-      "choices": [
-        {
-          "ja": "飛車だけで急いで攻める",
-          "en": "Attack quickly with just the rook"
-        },
-        {
-          "ja": "攻めの駒を増やしてから攻める",
-          "en": "Bring another attacker first"
-        },
-        {
-          "ja": "相手が間違えるまで待つ",
-          "en": "Wait for a mistake"
-        }
+      "sfen": "6snl/6gb1/5pppp/9/9/9/6P1P/7R1/9 b N 1",
+      "answers": [
+        "N*1e",
+        "N*3e"
       ],
-      "answer": 1,
       "explanation": {
-        "ja": "正解は「攻めの駒を増やしてから攻める」です。飛車に銀などを1枚加えるのが、攻めの基本です。",
-        "en": "Bring another attacker first. Adding one piece, such as a silver, to your rook is the basic way to attack."
+        "ja": "正解は1五か3五です。桂馬は2つ前の左右に利きます。次のセクションでは、2枚の攻めで突破します。",
+        "en": "1-5 or 3-5. The knight reaches two ranks ahead, to either side. In the next section, you break through with two attackers."
       }
     }
   ]
