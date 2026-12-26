@@ -90,4 +90,5 @@
 ```
 
 - `cleared` は一度でも合格すると `true` のまま維持する。
+- 最後に挑戦したセクションの ID はキー `shogi-workbook:last-section` に保存する (エクスポートの対象外)。
 - 表示言語はキー `shogi-workbook:language` に保存する。未設定の場合はブラウザの言語設定から自動選択する。

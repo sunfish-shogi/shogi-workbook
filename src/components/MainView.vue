@@ -1,10 +1,11 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { nextTick, ref } from 'vue'
 import { lt, t, volume } from '../i18n'
-import { progress } from '../progress'
+import { loadLastSection, progress } from '../progress'
 import { loadCourseIndex } from '../quiz/loader'
 import type { Course } from '../quiz/types'
 import BookCard from './BookCard.vue'
+import UpcomingBook from './UpcomingBook.vue'
 
 /** 古書の表紙の色 (褪せた藍・柿渋・鶯・海老茶・鈍色) をセクションごとに順番に使う */
 const colors = ['#41566a', '#87583a', '#66694a', '#6f4247', '#57534e']
@@ -15,10 +16,22 @@ const emit = defineEmits<{
 
 const courses = ref<Course[] | null>(null)
 const loadError = ref(false)
+const root = ref<HTMLElement | null>(null)
+
+/** 最後に挑戦したセクションが見える位置までスクロールする */
+function scrollToLastSection() {
+  const id = loadLastSection()
+  const card = [...(root.value?.querySelectorAll<HTMLElement>('[data-section-id]') ?? [])].find(
+    (e) => e.dataset.sectionId === id,
+  )
+  card?.scrollIntoView({ block: 'center' })
+}
 
 loadCourseIndex()
-  .then((index) => {
+  .then(async (index) => {
     courses.value = index.courses
+    await nextTick()
+    scrollToLastSection()
   })
   .catch(() => {
     loadError.value = true
@@ -26,11 +39,11 @@ loadCourseIndex()
 </script>
 
 <template>
-  <div class="main-view">
+  <div ref="root" class="main-view">
     <p v-if="loadError">{{ t('loadError') }}</p>
     <p v-else-if="!courses">{{ t('loading') }}</p>
     <template v-else>
-      <section v-for="course in courses" :key="course.id" class="course">
+      <section v-for="(course, courseIndex) in courses" :key="course.id" class="course">
         <h2 class="course-title">{{ lt(course.title) }}</h2>
         <div class="sections">
           <BookCard
@@ -38,6 +51,7 @@ loadCourseIndex()
             :key="s.id"
             :color="colors[i % colors.length]"
             :seed="i"
+            :data-section-id="s.id"
             @click="emit('select', s.id)"
           >
             <template #title>{{ lt(s.title) }}</template>
@@ -52,6 +66,7 @@ loadCourseIndex()
             </template>
             <template v-if="progress.sections[s.id]?.cleared" #badge>{{ t('cleared') }}</template>
           </BookCard>
+          <UpcomingBook v-if="courseIndex === courses.length - 1" />
         </div>
       </section>
     </template>

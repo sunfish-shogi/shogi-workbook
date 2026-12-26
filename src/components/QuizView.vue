@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onUnmounted, ref } from 'vue'
 import { lt, t } from '../i18n'
-import { recordResult } from '../progress'
+import { recordResult, saveLastSection } from '../progress'
 import { loadCourseIndex, loadSection } from '../quiz/loader'
 import { applyUSIMove } from '../quiz/moves'
 import type { Question, Section } from '../quiz/types'
@@ -68,6 +68,8 @@ function start() {
   finished.value = false
   startQuestion()
 }
+
+saveLastSection(props.sectionId)
 
 loadSection(props.sectionId)
   .then((s) => {

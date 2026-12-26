@@ -1,6 +1,7 @@
 import { reactive } from 'vue'
 
 const STORAGE_KEY = 'shogi-workbook:progress'
+const LAST_SECTION_KEY = 'shogi-workbook:last-section'
 
 export type SectionRecord = {
   /** 一度でも合格したか */
@@ -67,6 +68,23 @@ export function recordResult(sectionId: string, correct: number, total: number, 
     updatedAt: new Date().toISOString(),
   }
   save()
+}
+
+/** 最後に挑戦したセクションを記録する (途中でやめた場合も含む) */
+export function saveLastSection(sectionId: string): void {
+  try {
+    localStorage.setItem(LAST_SECTION_KEY, sectionId)
+  } catch {
+    // 保存できない環境では無視する
+  }
+}
+
+export function loadLastSection(): string | null {
+  try {
+    return localStorage.getItem(LAST_SECTION_KEY)
+  } catch {
+    return null
+  }
 }
 
 export function exportProgress(): string {
