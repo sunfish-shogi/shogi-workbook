@@ -12,6 +12,7 @@ const colors = ['#41566a', '#87583a', '#66694a', '#6f4247', '#57534e']
 
 const emit = defineEmits<{
   select: [sectionId: string]
+  licenses: []
 }>()
 
 const courses = ref<Course[] | null>(null)
@@ -70,6 +71,11 @@ loadCourseIndex()
       </section>
       <UpcomingCourse />
     </template>
+    <p class="licenses">
+      <button type="button" class="licenses-link" @click="emit('licenses')">
+        {{ t('licenses') }}
+      </button>
+    </p>
   </div>
 </template>
 
@@ -92,6 +98,19 @@ loadCourseIndex()
   justify-content: center;
   gap: 28px 48px;
   margin: 16px 0 24px;
+}
+.licenses {
+  text-align: center;
+}
+/* 目立たせないよう、木の板ではなく文字だけのリンクにする */
+.licenses-link {
+  border: none;
+  background: none;
+  box-shadow: none;
+  color: var(--ink);
+  font-size: 0.85em;
+  font-weight: normal;
+  text-decoration: underline;
 }
 @media (max-width: 480px) {
   .sections {

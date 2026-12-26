@@ -44,6 +44,7 @@ const messages = {
     black: '先手',
     white: '後手',
     explanation: '解説',
+    licenses: 'ライセンス',
   },
   en: {
     appTitle: 'Shogi Workbook',
@@ -80,6 +81,7 @@ const messages = {
     black: 'Sente',
     white: 'Gote',
     explanation: 'Explanation',
+    licenses: 'Licenses',
   },
 } satisfies Record<Language, Record<string, string>>
 

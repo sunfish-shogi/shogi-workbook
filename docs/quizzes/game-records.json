@@ -1,0 +1,158 @@
+{
+  "id": "game-records",
+  "title": {
+    "ja": "棋譜を読もう",
+    "en": "Reading Game Records"
+  },
+  "passing": {
+    "minCorrect": 6
+  },
+  "questions": [
+    {
+      "id": "4e6c7058",
+      "type": "choice",
+      "text": {
+        "ja": "指し手の記録を「棋譜（きふ）」といいます。先手の手には▲、後手の手には△を付けます。△3四歩を指したのはどちらでしょう。",
+        "en": "A written record of moves is called a kifu. ▲ marks the moves of sente (Black), and △ marks those of gote (White). Who played △3四歩 (pawn to 3-4)?"
+      },
+      "sfen": "lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 1",
+      "choices": [
+        {
+          "ja": "先手",
+          "en": "Sente (Black)"
+        },
+        {
+          "ja": "後手",
+          "en": "Gote (White)"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は後手です。「△3四歩」は「後手が、3四へ、歩を動かした」という意味です。",
+        "en": "White. △3四歩 means: White, to 3-4, pawn."
+      }
+    },
+    {
+      "id": "fedff235",
+      "type": "move",
+      "text": {
+        "ja": "棋譜のとおりに指してみましょう。▲4八銀",
+        "en": "Play this move from a game record: ▲4八銀 (silver to 4-8)."
+      },
+      "sfen": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1",
+      "answers": [
+        "3i4h"
+      ],
+      "explanation": {
+        "ja": "正解は、右の銀を4八へ動かす手です。金も4八へ動けますが、それは「▲4八金」と書きます。",
+        "en": "Move the silver on the right to 4-8. The gold can go there too, but that would be written ▲4八金."
+      }
+    },
+    {
+      "id": "4cb8a513",
+      "type": "sequence",
+      "text": {
+        "ja": "続けて指しましょう。▲7六歩 △3四歩 ▲2六歩。あなたは先手です。",
+        "en": "Now several moves in a row: ▲7六歩 △3四歩 ▲2六歩 (pawns to 7-6, 3-4, 2-6). You are Black."
+      },
+      "sfen": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1",
+      "steps": [
+        {
+          "answers": [
+            "7g7f"
+          ],
+          "reply": "3c3d"
+        },
+        {
+          "answers": [
+            "2g2f"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "7六へ歩、相手が3四へ歩、最後に2六へ歩を進めれば正解です。",
+        "en": "Your pawn goes to 7-6, White answers on 3-4, and then your pawn goes to 2-6."
+      }
+    },
+    {
+      "id": "124023df",
+      "type": "move",
+      "text": {
+        "ja": "相手が2四に歩を進めてきました。直前の手と同じマスへ動く手は「同（どう）」と書きます。▲同銀",
+        "en": "White has just moved a pawn to 2-4. 同 (dō) means \"to the same square as the last move\". Play ▲同銀 (silver takes on 2-4)."
+      },
+      "sfen": "4k4/9/9/7p1/6S1P/9/9/7R1/4K4 b - 1",
+      "answers": [
+        "3e2d"
+      ],
+      "explanation": {
+        "ja": "正解は、2四の歩を3五の銀で取る手です。飛車で取る手は「▲同飛」と書きます。",
+        "en": "Capture the pawn on 2-4 with the silver from 3-5. Taking with the rook would be ▲同飛."
+      }
+    },
+    {
+      "id": "07829ca1",
+      "type": "move",
+      "text": {
+        "ja": "成る手には、最後に「成（なる）」を付けます。▲2三歩成",
+        "en": "成 (naru) at the end means \"promote\". Play ▲2三歩成 (pawn to 2-3, promoting)."
+      },
+      "sfen": "4k4/9/9/7P1/9/9/9/7R1/4K4 b - 1",
+      "answers": [
+        "2d2c+"
+      ],
+      "explanation": {
+        "ja": "正解は、2四の歩を2三へ進めて成る手です。",
+        "en": "Move the pawn from 2-4 to 2-3 and promote it."
+      }
+    },
+    {
+      "id": "fbb69b7e",
+      "type": "move",
+      "text": {
+        "ja": "成れるのに成らない手には「不成（ならず）」を付けます。▲5二銀不成",
+        "en": "不成 (narazu) means \"not promoting\" when you could. Play ▲5二銀不成 (silver to 5-2, not promoting)."
+      },
+      "sfen": "6k2/9/5S3/9/9/9/9/9/4K4 b - 1",
+      "answers": [
+        "4c5b"
+      ],
+      "explanation": {
+        "ja": "正解は、4三の銀を成らずに5二へ動かす手です。銀の斜め後ろの動きを残したいときなどに、成らない手を選びます。",
+        "en": "Move the silver from 4-3 to 5-2 without promoting. You might do this to keep its diagonal backward moves."
+      }
+    },
+    {
+      "id": "9c2428a1",
+      "type": "move",
+      "text": {
+        "ja": "盤の駒も同じマスへ動けるときは、持ち駒を打つ手に「打（うつ）」を付けて区別します。▲5八金打",
+        "en": "打 (utsu) means \"drop\". It is written when a piece on the board could also move there. Play ▲5八金打 (gold dropped on 5-8)."
+      },
+      "sfen": "4k4/9/9/9/9/9/9/9/3K1G3 b G 1",
+      "answers": [
+        "G*5h"
+      ],
+      "explanation": {
+        "ja": "正解は、駒台の金を5八に打つ手です。4九の金を動かす手は、ただの「▲5八金」です。",
+        "en": "Drop the gold from your stand on 5-8. Moving the gold from 4-9 would be just ▲5八金."
+      }
+    },
+    {
+      "id": "60b1ee3f",
+      "type": "move",
+      "text": {
+        "ja": "同じマスへ動ける駒が2枚あるときは、「右」や「左」で区別します。▲5八金右",
+        "en": "When two pieces can reach the same square, 右 (right) or 左 (left) tells you which one moves. Play ▲5八金右 (the gold on the right to 5-8)."
+      },
+      "sfen": "4k4/9/9/9/9/9/9/9/3GKG3 b - 1",
+      "answers": [
+        "4i5h"
+      ],
+      "explanation": {
+        "ja": "正解は、右にいる4九の金を5八へ動かす手です。これで棋譜の基本が読めるようになりました。",
+        "en": "Move the gold on the right, from 4-9, to 5-8. You can now read a basic game record!"
+      }
+    }
+  ]
+}

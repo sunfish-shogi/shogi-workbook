@@ -1,0 +1,132 @@
+{
+  "courses": [
+    {
+      "id": "beginner",
+      "title": {
+        "ja": "入門編",
+        "en": "Beginner Course"
+      },
+      "sections": [
+        {
+          "id": "first-steps",
+          "title": {
+            "ja": "はじめの一歩",
+            "en": "First Steps"
+          }
+        },
+        {
+          "id": "long-range-pieces",
+          "title": {
+            "ja": "遠くまで動く駒",
+            "en": "Long-Range Pieces"
+          }
+        },
+        {
+          "id": "short-range-pieces",
+          "title": {
+            "ja": "近くで働く駒",
+            "en": "Short-Range Pieces"
+          }
+        },
+        {
+          "id": "square-names",
+          "title": {
+            "ja": "マスの読み方",
+            "en": "Naming the Squares"
+          }
+        },
+        {
+          "id": "promotion",
+          "title": {
+            "ja": "成って強くなる",
+            "en": "Promotion"
+          }
+        },
+        {
+          "id": "drops",
+          "title": {
+            "ja": "持ち駒を使う",
+            "en": "Dropping Pieces"
+          }
+        },
+        {
+          "id": "check-and-defense",
+          "title": {
+            "ja": "王手と受け方",
+            "en": "Check and Defense"
+          }
+        },
+        {
+          "id": "checkmate",
+          "title": {
+            "ja": "詰みの形",
+            "en": "Checkmate"
+          }
+        },
+        {
+          "id": "drop-fouls",
+          "title": {
+            "ja": "持ち駒の反則",
+            "en": "Illegal Drops"
+          }
+        },
+        {
+          "id": "winning-material",
+          "title": {
+            "ja": "駒の損得",
+            "en": "Winning Material"
+          }
+        },
+        {
+          "id": "move-fouls",
+          "title": {
+            "ja": "指し手の反則",
+            "en": "Illegal Moves"
+          }
+        },
+        {
+          "id": "mate-in-one",
+          "title": {
+            "ja": "1手詰に挑戦",
+            "en": "Mate in One"
+          }
+        },
+        {
+          "id": "starting-a-game",
+          "title": {
+            "ja": "対局の始め方",
+            "en": "Starting a Game"
+          }
+        },
+        {
+          "id": "game-records",
+          "title": {
+            "ja": "棋譜を読もう",
+            "en": "Reading Game Records"
+          }
+        },
+        {
+          "id": "manners",
+          "title": {
+            "ja": "対局のマナー",
+            "en": "Good Manners"
+          }
+        },
+        {
+          "id": "ending-a-game",
+          "title": {
+            "ja": "対局の終わり方",
+            "en": "Ending a Game"
+          }
+        },
+        {
+          "id": "graduation-test",
+          "title": {
+            "ja": "卒業テスト",
+            "en": "Graduation Test"
+          }
+        }
+      ]
+    }
+  ]
+}

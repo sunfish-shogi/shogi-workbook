@@ -1,12 +1,20 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { language, languages, t } from './i18n'
+import LicenseView from './components/LicenseView.vue'
 import MainView from './components/MainView.vue'
 import ProgressFooter from './components/ProgressFooter.vue'
 import QuizView from './components/QuizView.vue'
 
 /** 出題中のセクション ID (null の場合はメイン画面) */
 const currentSectionId = ref<string | null>(null)
+/** ライセンス画面を表示中か */
+const showLicenses = ref(false)
+
+function backToMain() {
+  currentSectionId.value = null
+  showLicenses.value = false
+}
 </script>
 
 <template>
@@ -14,7 +22,7 @@ const currentSectionId = ref<string | null>(null)
     <header class="header">
       <h1 class="title">{{ t('appTitle') }}</h1>
       <div class="header-controls">
-        <button v-if="currentSectionId" type="button" @click="currentSectionId = null">
+        <button v-if="currentSectionId || showLicenses" type="button" @click="backToMain">
           {{ t('back') }}
         </button>
         <label>
@@ -30,13 +38,18 @@ const currentSectionId = ref<string | null>(null)
         v-if="currentSectionId"
         :key="currentSectionId"
         :section-id="currentSectionId"
-        @back="currentSectionId = null"
+        @back="backToMain"
         @select="(id) => (currentSectionId = id)"
       />
-      <MainView v-else @select="(id) => (currentSectionId = id)" />
+      <LicenseView v-else-if="showLicenses" />
+      <MainView
+        v-else
+        @select="(id) => (currentSectionId = id)"
+        @licenses="showLicenses = true"
+      />
     </main>
     <!-- 進捗データはメイン画面の下部に固定表示する -->
-    <ProgressFooter v-if="!currentSectionId" />
+    <ProgressFooter v-if="!currentSectionId && !showLicenses" />
   </div>
 </template>
 
