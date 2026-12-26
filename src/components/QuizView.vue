@@ -344,6 +344,25 @@ function next() {
 .judge {
   font-size: 1.1em;
 }
+/* 正解・合格の時は、判を押すように朱印を表示する */
+@media (prefers-reduced-motion: no-preference) {
+  .stamp:not(.sumi) {
+    animation: press 0.32s ease-in;
+  }
+}
+@keyframes press {
+  from {
+    scale: 1.6;
+    opacity: 0;
+  }
+  60% {
+    scale: 0.92;
+    opacity: 1;
+  }
+  to {
+    scale: 1;
+  }
+}
 .explanation {
   max-width: 32em;
   padding: 6px 12px;
