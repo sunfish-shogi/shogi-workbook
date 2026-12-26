@@ -94,11 +94,11 @@ const holes = [26, 74, 126, 174]
   height: 92.7%;
   background-image:
     var(--old-cloth),
-    repeating-linear-gradient(0deg, rgba(255, 245, 220, 0.07) 0 1px, transparent 1px 3px),
-    repeating-linear-gradient(90deg, rgba(30, 20, 15, 0.08) 0 1px, transparent 1px 3px);
+    repeating-linear-gradient(0deg, rgba(255, 245, 220, 0.04) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(30, 20, 15, 0.05) 0 1px, transparent 1px 3px);
   box-shadow:
-    inset 0 0 14px rgba(236, 220, 180, 0.4),
-    inset 0 0 3px rgba(240, 228, 196, 0.6);
+    inset 0 0 12px rgba(236, 220, 180, 0.2),
+    inset 0 0 2px rgba(240, 228, 196, 0.4);
 }
 .slip {
   position: absolute;
@@ -116,7 +116,7 @@ const holes = [26, 74, 126, 174]
   box-shadow:
     inset 0 0 0 2px #e9dcb9,
     inset 0 0 0 3px rgba(59, 47, 42, 0.65),
-    inset 0 0 12px rgba(140, 100, 50, 0.35),
+    inset 0 0 10px rgba(140, 100, 50, 0.2),
     0 1px 2px rgba(30, 20, 15, 0.5);
   font-family: var(--font-mincho);
   font-size: 8.9cqw;
