@@ -321,6 +321,7 @@ function next() {
 }
 .choices button {
   min-width: 12em;
+  background-image: none; /* 読みやすさを優先し、木目を付けない */
 }
 /* 選択した選択肢は解答後も分かるように強調する */
 .choices button.chosen {
