@@ -5,7 +5,7 @@ An interactive app for learning shogi, from basic rules to essential tactics.
 ## Development
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
