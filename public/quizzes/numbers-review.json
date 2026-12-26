@@ -1,0 +1,155 @@
+{
+  "id": "numbers-review",
+  "title": {
+    "ja": "総まとめ",
+    "en": "Numbers Review"
+  },
+  "passing": {
+    "minCorrect": 5
+  },
+  "questions": [
+    {
+      "id": "746f3060",
+      "type": "choice",
+      "text": {
+        "ja": "総まとめです。2三への攻めと受けを数えて、比べましょう。",
+        "en": "Time to review. Count and compare the attackers and defenders on 2-3."
+      },
+      "sfen": "9/6g1s/7p1/7S1/6N2/9/9/7R1/9 b - 1",
+      "choices": [
+        {
+          "ja": "攻めが1枚多い",
+          "en": "One more attacker"
+        },
+        {
+          "ja": "同じ",
+          "en": "Equal"
+        },
+        {
+          "ja": "受けが1枚多い",
+          "en": "One more defender"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "攻めは銀・飛車・桂馬の3枚、受けは金と銀の2枚です。銀の後ろの飛車も忘れずに数えましょう。",
+        "en": "Attackers: silver, rook and knight. Defenders: gold and silver. Do not forget the rook behind the silver."
+      }
+    },
+    {
+      "id": "96da337f",
+      "type": "move",
+      "text": {
+        "ja": "2三を突破するには、あと1枚足りません。銀を動かして、攻めに加えましょう。",
+        "en": "You are one attacker short on 2-3. Move your silver to join the attack."
+      },
+      "sfen": "9/6g2/7p1/9/5S3/9/9/7R1/9 b - 1",
+      "answers": [
+        "4e3d"
+      ],
+      "explanation": {
+        "ja": "正解は3四です。飛車と銀の2枚が、2三に利きました。",
+        "en": "3-4. Now both the rook and the silver attack 2-3."
+      }
+    },
+    {
+      "id": "cc7047f9",
+      "type": "choice",
+      "text": {
+        "ja": "攻め3枚、受け2枚です。2三の歩を最初に取るのは、どの駒がよいでしょう。",
+        "en": "Three attackers against two defenders. Which piece should take the pawn on 2-3 first?"
+      },
+      "sfen": "9/6g1s/7p1/6S2/8N/9/9/7R1/9 b - 1",
+      "choices": [
+        {
+          "ja": "飛車",
+          "en": "Rook"
+        },
+        {
+          "ja": "銀",
+          "en": "Silver"
+        },
+        {
+          "ja": "桂馬",
+          "en": "Knight"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は桂馬です。価値の低い駒から順に使えば、取り返されても損が少なくて済みます。",
+        "en": "The knight. Using the least valuable piece first keeps your losses small."
+      }
+    },
+    {
+      "id": "d96b8688",
+      "type": "sequence",
+      "text": {
+        "ja": "場所が変わっても、考え方は同じです。角と銀で、7三を突破しましょう。最後は角を成ります。",
+        "en": "A different place, but the same idea. Break through on 7-3 with bishop and silver, promoting the bishop at the end."
+      },
+      "sfen": "9/3g5/2p6/1S7/9/5B3/9/9/9 b - 1",
+      "steps": [
+        {
+          "answers": [
+            "8d7c+",
+            "8d7c"
+          ],
+          "reply": "6b7c"
+        },
+        {
+          "answers": [
+            "4f7c+"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "攻め2枚、受け1枚なので突破できます。遠くの角の利きに気づけましたか。",
+        "en": "Two against one, so you break through. Did you spot the bishop’s long diagonal?"
+      }
+    },
+    {
+      "id": "4a46e215",
+      "type": "move",
+      "text": {
+        "ja": "相手が、飛車と銀で5七の歩を狙っています。4九の金を動かして、受けを2枚にしましょう。",
+        "en": "White’s rook and silver are aimed at your pawn on 5-7. Move the gold on 4-9 to make two defenders."
+      },
+      "sfen": "9/4r4/9/9/9/5s3/4P4/3G5/5G3 b - 1",
+      "answers": [
+        "4i4h",
+        "4i5h"
+      ],
+      "explanation": {
+        "ja": "正解は4八か5八です。金は前と斜め前に利くので、どちらからも5七を守れます。",
+        "en": "4-8 or 5-8. A gold covers the squares ahead and diagonally ahead, so it protects 5-7 from both."
+      }
+    },
+    {
+      "id": "c28e253e",
+      "type": "sequence",
+      "text": {
+        "ja": "最後は実戦の形です。数で勝っている場所を自分で見つけて、突破しましょう。最後は飛車を成ります。",
+        "en": "Finally, a position from a real game. Find where you outnumber the defense and break through, promoting your rook at the end."
+      },
+      "sfen": "lnsgk1snl/1r4gb1/pppppp1pp/6S2/9/9/PPPPPPP1P/1B5R1/LNSGKG1NL b 2P 1",
+      "steps": [
+        {
+          "answers": [
+            "3d2c+",
+            "3d2c"
+          ],
+          "reply": "3b2c"
+        },
+        {
+          "answers": [
+            "2h2c+"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "2三は、攻めが銀と飛車の2枚、受けは金1枚でした。盤が広くても、数えれば攻める場所が見つかります。",
+        "en": "On 2-3 you had silver and rook against one gold. Even on a full board, counting shows you where to attack."
+      }
+    }
+  ]
+}

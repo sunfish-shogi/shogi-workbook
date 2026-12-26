@@ -127,6 +127,64 @@
           }
         }
       ]
+    },
+    {
+      "id": "attacking-with-numbers",
+      "title": {
+        "ja": "数の攻め編",
+        "en": "Attacking with Numbers"
+      },
+      "sections": [
+        {
+          "id": "counting-attackers",
+          "title": {
+            "ja": "利きを数える",
+            "en": "Counting Attackers"
+          }
+        },
+        {
+          "id": "single-attacker",
+          "title": {
+            "ja": "1枚では破れない",
+            "en": "One Is Not Enough"
+          }
+        },
+        {
+          "id": "two-attackers",
+          "title": {
+            "ja": "2枚なら破れる",
+            "en": "Two Break Through"
+          }
+        },
+        {
+          "id": "rook-and-silver",
+          "title": {
+            "ja": "飛車と銀で攻める",
+            "en": "Rook and Silver"
+          }
+        },
+        {
+          "id": "other-pairs",
+          "title": {
+            "ja": "攻めの組み合わせ",
+            "en": "Other Pairs of Attackers"
+          }
+        },
+        {
+          "id": "numbers-defense",
+          "title": {
+            "ja": "数で受ける",
+            "en": "Defending by Numbers"
+          }
+        },
+        {
+          "id": "numbers-review",
+          "title": {
+            "ja": "総まとめ",
+            "en": "Numbers Review"
+          }
+        }
+      ]
     }
   ]
 }

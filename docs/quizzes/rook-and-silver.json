@@ -1,0 +1,174 @@
+{
+  "id": "rook-and-silver",
+  "title": {
+    "ja": "飛車と銀で攻める",
+    "en": "Rook and Silver"
+  },
+  "passing": {
+    "minCorrect": 5
+  },
+  "questions": [
+    {
+      "id": "7ea64f78",
+      "type": "sequence",
+      "text": {
+        "ja": "飛車の前で銀をまっすぐ進める攻めを「棒銀（ぼうぎん）」といいます。銀を2六、2五と進めましょう。",
+        "en": "Marching your silver straight up in front of the rook is called \"Bōgin\" (Climbing Silver). Advance it to 2-6, then 2-5."
+      },
+      "sfen": "lnsgk1snl/1r4gb1/p1pppp1pp/1p4p2/9/9/PPPPPPPSP/1B5R1/LNSGKG1NL b P 1",
+      "steps": [
+        {
+          "answers": [
+            "2g2f"
+          ],
+          "reply": "8d8e"
+        },
+        {
+          "answers": [
+            "2f2e"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "飛車1枚では破れないので、銀を応援に送ります。棒銀は、はじめて覚える攻めにぴったりです。",
+        "en": "The rook cannot break through alone, so the silver comes to help. Climbing Silver is an ideal first attack to learn."
+      }
+    },
+    {
+      "id": "b599d002",
+      "type": "choice",
+      "text": {
+        "ja": "銀が2五まで来ました。すぐに2四へ進むと、どうなるでしょう。",
+        "en": "Your silver has reached 2-5. What happens if it goes straight on to 2-4?"
+      },
+      "sfen": "6snl/6gb1/7p1/9/7S1/9/9/7R1/9 b P 1",
+      "choices": [
+        {
+          "ja": "歩に取られる",
+          "en": "The pawn takes it"
+        },
+        {
+          "ja": "そのまま突破できる",
+          "en": "It breaks through"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は「歩に取られる」です。2三の歩が、2四を見張っています。先に、この歩をどかす工夫が必要です。",
+        "en": "The pawn takes it, because the pawn on 2-3 guards 2-4. You need a way to remove that pawn first."
+      }
+    },
+    {
+      "id": "39f980e9",
+      "type": "move",
+      "text": {
+        "ja": "持ち駒の歩の出番です。2三の歩の目の前に歩を打って、ぶつけましょう。",
+        "en": "Time to use the pawn in your hand. Drop it right in front of the pawn on 2-3."
+      },
+      "sfen": "6snl/6gb1/7p1/9/7S1/9/9/7R1/9 b P 1",
+      "answers": [
+        "P*2d"
+      ],
+      "explanation": {
+        "ja": "正解は2四です。相手が歩で取れば、じゃまな歩がどいて、銀が2四へ進めます。",
+        "en": "2-4. If White’s pawn takes it, the obstacle is gone and your silver can advance to 2-4."
+      }
+    },
+    {
+      "id": "935f4362",
+      "type": "sequence",
+      "text": {
+        "ja": "相手が歩を取りました。銀で取り返し、もう一度2三に歩を打たれても、そのまま突破しましょう。最後は飛車を成ります。",
+        "en": "White took the pawn. Recapture with your silver, and even if White drops a new pawn on 2-3, break through. Finish by promoting the rook."
+      },
+      "sfen": "6snl/6gb1/9/7p1/7S1/9/9/7R1/9 b p 1",
+      "steps": [
+        {
+          "answers": [
+            "2e2d"
+          ],
+          "reply": "P*2c"
+        },
+        {
+          "answers": [
+            "2d2c+",
+            "2d2c"
+          ],
+          "reply": "3b2c"
+        },
+        {
+          "answers": [
+            "2h2c+"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "2三は、攻めが銀と飛車の2枚、受けは金1枚。数で勝っているので、歩を打たれても破れます。",
+        "en": "On 2-3 you have silver and rook against a lone gold. You outnumber the defense, so the new pawn cannot stop you."
+      }
+    },
+    {
+      "id": "ee81292f",
+      "type": "choice",
+      "text": {
+        "ja": "相手が角の代わりに、銀を2二へ上がって守っています。このまま2三の歩を取っていくと、突破できるでしょうか。",
+        "en": "This time White defends with a silver on 2-2 instead of the bishop. Can you break through by taking on 2-3?"
+      },
+      "sfen": "7nl/6gs1/7p1/7S1/9/9/9/7R1/9 b - 1",
+      "choices": [
+        {
+          "ja": "突破できる",
+          "en": "You break through"
+        },
+        {
+          "ja": "突破できない",
+          "en": "You do not"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「突破できない」です。金と銀で受けが2枚になり、攻めと同じ数です。相手の守り方を見て、攻める前に数えましょう。",
+        "en": "No. Gold and silver make two defenders, equal to your attackers. Always count before you attack."
+      }
+    },
+    {
+      "id": "563b0d16",
+      "type": "sequence",
+      "text": {
+        "ja": "棒銀の総仕上げです。歩を2四に打つところから、飛車が2三で竜になるまで、通して指しましょう。",
+        "en": "Put it all together. Start with a pawn drop on 2-4 and play on until your rook promotes on 2-3."
+      },
+      "sfen": "lnsgk1snl/1r4gb1/p1ppppppp/9/1p5S1/9/PPPPPPP1P/1B5R1/LNSGKG1NL b P 1",
+      "steps": [
+        {
+          "answers": [
+            "P*2d"
+          ],
+          "reply": "2c2d"
+        },
+        {
+          "answers": [
+            "2e2d"
+          ],
+          "reply": "P*2c"
+        },
+        {
+          "answers": [
+            "2d2c+",
+            "2d2c"
+          ],
+          "reply": "3b2c"
+        },
+        {
+          "answers": [
+            "2h2c+"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "見事な棒銀です。歩をぶつけ、銀を進め、数で勝って突破する。この流れは実戦でもよく使います。",
+        "en": "A perfect Climbing Silver: offer the pawn, advance the silver, and win by numbers. You will use this often in real games."
+      }
+    }
+  ]
+}

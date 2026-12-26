@@ -1,0 +1,138 @@
+{
+  "id": "numbers-defense",
+  "title": {
+    "ja": "数で受ける",
+    "en": "Defending by Numbers"
+  },
+  "passing": {
+    "minCorrect": 5
+  },
+  "questions": [
+    {
+      "id": "6e9dd600",
+      "type": "choice",
+      "text": {
+        "ja": "今度は守る番です。相手の飛車と銀が、8七の歩を狙っています。何も受けないと、どうなるでしょう。",
+        "en": "Now you defend. White’s rook and silver are aimed at your pawn on 8-7. What happens if you do nothing?"
+      },
+      "sfen": "9/1r7/9/9/9/2s6/1P7/2G6/9 b - 1",
+      "choices": [
+        {
+          "ja": "守りきれる",
+          "en": "It holds"
+        },
+        {
+          "ja": "破られる",
+          "en": "It breaks"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「破られる」です。攻め2枚に、受けは金1枚。自分が攻めるときと同じように数えましょう。",
+        "en": "It breaks: two attackers against your lone gold. Count just as you do when attacking."
+      }
+    },
+    {
+      "id": "64941361",
+      "type": "move",
+      "text": {
+        "ja": "攻めが2枚なら、受けも2枚にすれば守れます。銀を動かして、8七の守りを増やしましょう。",
+        "en": "Against two attackers, two defenders are enough. Move your silver to add protection to 8-7."
+      },
+      "sfen": "9/1r7/9/9/9/2s6/1P7/2G6/S8 b - 1",
+      "answers": [
+        "9i9h",
+        "9i8h"
+      ],
+      "explanation": {
+        "ja": "正解は8八か9八です。どちらからも8七に利きます。同じ枚数なら、受けが間に合います。",
+        "en": "8-8 or 9-8. The silver protects 8-7 from both. When the numbers are equal, the defense holds."
+      }
+    },
+    {
+      "id": "b6ca919d",
+      "type": "sequence",
+      "text": {
+        "ja": "相手が8七に攻めこんできました。受けは2枚あります。銀、金の順に取り返して、守りきりましょう。",
+        "en": "White has broken in on 8-7, but you have two defenders. Recapture with the silver, then the gold."
+      },
+      "sfen": "9/1r7/9/9/9/9/1+s7/1SG6/9 b - 1",
+      "steps": [
+        {
+          "answers": [
+            "8h8g"
+          ],
+          "reply": "8b8g+"
+        },
+        {
+          "answers": [
+            "7h8g"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "相手の攻めが止まり、銀と飛車を取れました。受けるときも、価値の低い駒から順に使います。",
+        "en": "The attack is over, and you won a silver and a rook. When defending, too, use the less valuable piece first."
+      }
+    },
+    {
+      "id": "a7833235",
+      "type": "move",
+      "text": {
+        "ja": "受けの駒を増やすだけが守りではありません。攻めてきた銀を、ただで取ってしまいましょう。",
+        "en": "Adding defenders is not the only way. Simply capture the attacking silver."
+      },
+      "sfen": "9/1r7/9/9/9/2s6/1PP6/2G6/9 b - 1",
+      "answers": [
+        "7g7f"
+      ],
+      "explanation": {
+        "ja": "7七の歩で取れました。攻めの駒を減らすのも、立派な受けです。まず「取れる駒はないか」を見ましょう。",
+        "en": "Your pawn takes it. Removing an attacker is a fine defense. Always look first for a piece you can capture."
+      }
+    },
+    {
+      "id": "881fac71",
+      "type": "move",
+      "text": {
+        "ja": "相手の飛車が8六まで来て、次に成りこもうとしています。持ち駒の歩を打って、飛車を止めましょう。",
+        "en": "White’s rook has reached 8-6 and is about to break in and promote. Drop your pawn to stop it."
+      },
+      "sfen": "9/9/9/9/9/1r7/9/2G6/9 b P 1",
+      "answers": [
+        "P*8g"
+      ],
+      "explanation": {
+        "ja": "正解は8七です。歩を金が守っているので、飛車は取れません。飛車に当たっているので、相手は逃げるしかありません。",
+        "en": "8-7. Your gold protects the pawn, so the rook cannot take it. The pawn also attacks the rook, forcing it to move."
+      }
+    },
+    {
+      "id": "25b61e35",
+      "type": "choice",
+      "text": {
+        "ja": "数で負けている場所を狙われました。受けの方法として、正しくないものはどれでしょう。",
+        "en": "You are outnumbered on a square under attack. Which of these is not a way to defend?"
+      },
+      "choices": [
+        {
+          "ja": "受けの駒を増やす",
+          "en": "Add a defender"
+        },
+        {
+          "ja": "攻めている駒を取る",
+          "en": "Capture an attacker"
+        },
+        {
+          "ja": "気づかないふりをする",
+          "en": "Pretend not to notice"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は「気づかないふりをする」です。受けを増やすか、攻めを減らして、数を合わせましょう。",
+        "en": "Pretending not to notice. Even up the numbers by adding a defender or removing an attacker."
+      }
+    }
+  ]
+}
