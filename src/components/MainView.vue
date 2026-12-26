@@ -5,7 +5,7 @@ import { loadLastSection, progress } from '../progress'
 import { loadCourseIndex } from '../quiz/loader'
 import type { Course } from '../quiz/types'
 import BookCard from './BookCard.vue'
-import UpcomingBook from './UpcomingBook.vue'
+import UpcomingCourse from './UpcomingCourse.vue'
 
 /** 古書の表紙の色 (褪せた藍・柿渋・鶯・海老茶・鈍色) をセクションごとに順番に使う */
 const colors = ['#41566a', '#87583a', '#66694a', '#6f4247', '#57534e']
@@ -43,7 +43,7 @@ loadCourseIndex()
     <p v-if="loadError">{{ t('loadError') }}</p>
     <p v-else-if="!courses">{{ t('loading') }}</p>
     <template v-else>
-      <section v-for="(course, courseIndex) in courses" :key="course.id" class="course">
+      <section v-for="course in courses" :key="course.id" class="course">
         <h2 class="course-title">{{ lt(course.title) }}</h2>
         <div class="sections">
           <BookCard
@@ -66,9 +66,9 @@ loadCourseIndex()
             </template>
             <template v-if="progress.sections[s.id]?.cleared" #badge>{{ t('cleared') }}</template>
           </BookCard>
-          <UpcomingBook v-if="courseIndex === courses.length - 1" />
         </div>
       </section>
+      <UpcomingCourse />
     </template>
   </div>
 </template>
