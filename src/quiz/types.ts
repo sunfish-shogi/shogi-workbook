@@ -60,12 +60,20 @@ export type Section = {
   questions: Question[]
 }
 
-/** セクション一覧 (index.json) の要素 */
+/** コースに含まれるセクションの概要 */
 export type SectionSummary = {
   id: string
   title: LocalizedText
 }
 
-export type SectionIndex = {
+/** コース (入門編など、セクションをまとめる単位) */
+export type Course = {
+  id: string
+  title: LocalizedText
   sections: SectionSummary[]
+}
+
+/** コース一覧 (index.json) */
+export type CourseIndex = {
+  courses: Course[]
 }

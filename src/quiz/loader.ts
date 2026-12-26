@@ -1,4 +1,4 @@
-import type { Section, SectionIndex } from './types'
+import type { Section, CourseIndex } from './types'
 
 function quizURL(name: string): string {
   return `${import.meta.env.BASE_URL}quizzes/${name}.json`
@@ -12,8 +12,8 @@ async function fetchJSON<T>(url: string): Promise<T> {
   return (await res.json()) as T
 }
 
-export function loadSectionIndex(): Promise<SectionIndex> {
-  return fetchJSON<SectionIndex>(quizURL('index'))
+export function loadCourseIndex(): Promise<CourseIndex> {
+  return fetchJSON<CourseIndex>(quizURL('index'))
 }
 
 export function loadSection(id: string): Promise<Section> {

@@ -78,7 +78,18 @@ function apply(where, position, usi) {
 }
 
 const index = readJSON('index')
-for (const summary of index.sections) {
+const courseIds = new Set()
+const sectionIds = new Set()
+for (const course of index.courses) {
+  if (!course.id || courseIds.has(course.id)) errors.push(`missing or duplicate course id: ${course.id}`)
+  courseIds.add(course.id)
+  checkText(`course ${course.id}.title`, course.title)
+  if (!course.sections?.length) errors.push(`course ${course.id}: no sections`)
+}
+for (const summary of index.courses.flatMap((c) => c.sections ?? [])) {
+  // 進捗はセクション ID ごとに保存するので、コースが違っても重複は許さない
+  if (sectionIds.has(summary.id)) errors.push(`duplicate section id: ${summary.id}`)
+  sectionIds.add(summary.id)
   const section = readJSON(summary.id)
   const s = `${summary.id}`
   if (section.id !== summary.id) {

@@ -2,7 +2,7 @@
 import { computed, onUnmounted, ref } from 'vue'
 import { lt, t } from '../i18n'
 import { recordResult } from '../progress'
-import { loadSection, loadSectionIndex } from '../quiz/loader'
+import { loadCourseIndex, loadSection } from '../quiz/loader'
 import { applyUSIMove } from '../quiz/moves'
 import type { Question, Section } from '../quiz/types'
 import BoardView from './BoardView.vue'
@@ -78,8 +78,10 @@ loadSection(props.sectionId)
     loadError.value = true
   })
 
-loadSectionIndex()
-  .then(({ sections }) => {
+loadCourseIndex()
+  .then(({ courses }) => {
+    // コースの最後のセクションの次は、次のコースの最初のセクションとする
+    const sections = courses.flatMap((c) => c.sections)
     const i = sections.findIndex((s) => s.id === props.sectionId)
     nextSectionId.value = i >= 0 ? sections[i + 1]?.id : undefined
   })
