@@ -2,8 +2,8 @@
 import { ref } from 'vue'
 import { language, languages, t } from './i18n'
 import LicenseView from './components/LicenseView.vue'
+import MainFooter from './components/MainFooter.vue'
 import MainView from './components/MainView.vue'
-import ProgressFooter from './components/ProgressFooter.vue'
 import QuizView from './components/QuizView.vue'
 
 /** 出題中のセクション ID (null の場合はメイン画面) */
@@ -42,14 +42,10 @@ function backToMain() {
         @select="(id) => (currentSectionId = id)"
       />
       <LicenseView v-else-if="showLicenses" />
-      <MainView
-        v-else
-        @select="(id) => (currentSectionId = id)"
-        @licenses="showLicenses = true"
-      />
+      <MainView v-else @select="(id) => (currentSectionId = id)" />
     </main>
-    <!-- 進捗データはメイン画面の下部に固定表示する -->
-    <ProgressFooter v-if="!currentSectionId && !showLicenses" />
+    <!-- 進捗データの操作とライセンスはメイン画面の下部に固定表示する -->
+    <MainFooter v-if="!currentSectionId && !showLicenses" @licenses="showLicenses = true" />
   </div>
 </template>
 

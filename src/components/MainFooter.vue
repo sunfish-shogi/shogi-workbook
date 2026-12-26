@@ -3,6 +3,10 @@ import { ref } from 'vue'
 import { t } from '../i18n'
 import { exportProgress, importProgress } from '../progress'
 
+const emit = defineEmits<{
+  licenses: []
+}>()
+
 const message = ref('')
 
 function onExport() {
@@ -34,6 +38,9 @@ async function onImport(event: Event) {
       {{ t('importProgress') }}
       <input type="file" accept="application/json,.json" @change="onImport" />
     </label>
+    <button type="button" class="licenses-link" @click="emit('licenses')">
+      {{ t('licenses') }}
+    </button>
     <span v-if="message" class="message" role="status">{{ message }}</span>
   </footer>
 </template>
@@ -63,7 +70,31 @@ async function onImport(event: Event) {
   height: 1px;
   opacity: 0;
 }
+/* 目立たせないよう、木の板ではなく文字だけのリンクにする */
+.footer .licenses-link {
+  padding: 4px;
+  border: none;
+  background: none;
+  box-shadow: none;
+  color: var(--ink);
+  font-weight: normal;
+  text-decoration: underline;
+}
 .message {
+  flex-basis: 100%;
   color: var(--sumi-light);
+  text-align: center;
+}
+/* スマートフォンでも 1 段に収める */
+@media (max-width: 480px) {
+  .footer {
+    gap: 6px 8px;
+    padding: 8px 4px;
+  }
+  .footer button,
+  .file-button {
+    padding: 4px 8px;
+    font-size: 0.8rem;
+  }
 }
 </style>
