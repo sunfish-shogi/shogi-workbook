@@ -15,7 +15,7 @@
         "ja": "駒が動けるマスには「利き（きき）」があるといいます。相手の歩がいる2三に、自分の駒は何枚利いているでしょう。",
         "en": "A piece \"attacks\" every square it can move to. How many of your pieces attack 2-3, where White’s pawn is?"
       },
-      "sfen": "9/9/7p1/6S2/9/9/9/7R1/9 b - 1",
+      "sfen": "6snl/6gb1/7pp/6S2/6p2/9/6P1P/7R1/9 b - 1",
       "choices": [
         {
           "ja": "1枚",
@@ -43,7 +43,7 @@
         "ja": "今度は相手の守りを見ます。2三の歩を守っている（2三に利いている）のは、どの駒でしょう。",
         "en": "Now look at White’s defense. Which piece protects the pawn on 2-3?"
       },
-      "sfen": "7nl/6gb1/7p1/9/9/9/9/7R1/9 b - 1",
+      "sfen": "6snl/6gb1/6ppp/9/9/9/6P1P/7R1/9 b - 1",
       "choices": [
         {
           "ja": "金",
@@ -71,7 +71,7 @@
         "ja": "銀の後ろに飛車がいます。2三を攻めている自分の駒は、何枚と数えるでしょう。",
         "en": "Your rook stands behind your silver. How many attackers do you have on 2-3?"
       },
-      "sfen": "9/6g2/7p1/7S1/9/9/9/7R1/9 b - 1",
+      "sfen": "6snl/6gb1/6ppp/7S1/9/9/6P1P/7R1/9 b - 1",
       "choices": [
         {
           "ja": "1枚",
@@ -99,7 +99,7 @@
         "ja": "駒が増えました。2三への攻めと受けは、それぞれ何枚でしょう。狙われている歩は数えません。",
         "en": "More pieces now. How many attackers and defenders does 2-3 have? Do not count the pawn under attack."
       },
-      "sfen": "9/6g1s/7p1/6S2/8N/9/9/7R1/9 b - 1",
+      "sfen": "7nl/6gs1/6ppp/7S1/6N2/9/6P1P/7R1/9 b - 1",
       "choices": [
         {
           "ja": "攻め2・受け2",
@@ -127,7 +127,7 @@
         "ja": "攻めと受けの枚数を比べましょう。2三では、どちらが多いでしょう。",
         "en": "Compare the numbers. Which side has more pieces aimed at 2-3?"
       },
-      "sfen": "9/6g2/7p1/9/9/9/9/7R1/9 b - 1",
+      "sfen": "6snl/6gb1/6ppp/9/9/9/6P1P/7R1/9 b - 1",
       "choices": [
         {
           "ja": "攻めが多い",
@@ -155,7 +155,7 @@
         "ja": "銀が加わりました。2三では、どちらが多いでしょう。",
         "en": "A silver has joined. Which side has more pieces aimed at 2-3 now?"
       },
-      "sfen": "9/6g2/7p1/6S2/9/9/9/7R1/9 b - 1",
+      "sfen": "6snl/6gb1/7p1/6pSp/9/9/6P1P/7R1/9 b - 1",
       "choices": [
         {
           "ja": "攻めが多い",

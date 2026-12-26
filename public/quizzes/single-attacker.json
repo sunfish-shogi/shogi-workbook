@@ -15,7 +15,7 @@
         "ja": "攻めは飛車1枚、受けは金1枚です。飛車で2三の歩を取ると、どうなるでしょう。",
         "en": "One rook against one gold. What happens if your rook takes the pawn on 2-3?"
       },
-      "sfen": "9/6g2/7p1/9/9/9/9/7R1/9 b - 1",
+      "sfen": "6snl/6gb1/6ppp/9/9/9/6P1P/7R1/9 b - 1",
       "choices": [
         {
           "ja": "飛車を取られる",
@@ -43,13 +43,13 @@
         "ja": "飛車で取れる歩が2枚あります。取り返されないほうの歩を取りましょう。",
         "en": "Your rook can capture either of two pawns. Take the one that cannot be recaptured."
       },
-      "sfen": "9/6g2/7p1/4p2R1/9/9/9/9/9 b - 1",
+      "sfen": "6snl/6gb1/7pp/6pR1/9/9/6P1P/9/9 b - 1",
       "answers": [
-        "2d5d"
+        "2d3d"
       ],
       "explanation": {
-        "ja": "正解は5四の歩です。守っている駒がいません。2三の歩は金が守っているので、取ると飛車を失います。",
-        "en": "The pawn on 5-4, which nothing protects. The gold guards the pawn on 2-3, so taking that one loses the rook."
+        "ja": "正解は3四の歩です。守っている駒がいません。2三の歩は金が守っているので、取ると飛車を失います。",
+        "en": "The pawn on 3-4, which nothing protects. The gold guards the pawn on 2-3, so taking that one loses the rook."
       }
     },
     {
@@ -59,7 +59,7 @@
         "ja": "相手の金が4二へ離れました。2三を守る駒がいません。飛車で歩を取り、竜を作りましょう。",
         "en": "White’s gold has moved away to 4-2, and nothing protects 2-3. Take the pawn and promote your rook."
       },
-      "sfen": "9/5g3/7p1/9/9/9/9/7R1/9 b - 1",
+      "sfen": "6snl/5g1b1/6ppp/9/9/9/6P1P/7R1/9 b - 1",
       "answers": [
         "2h2c+"
       ],
@@ -75,21 +75,21 @@
         "ja": "2四の飛車の前に、相手が歩を打ってきました。このままでは飛車が取られます。どうしますか。",
         "en": "White has dropped a pawn in front of your rook on 2-4, and it is about to be captured. What do you do?"
       },
-      "sfen": "9/6g2/7p1/7R1/9/9/9/9/9 b - 1",
+      "sfen": "6snl/6gb1/6ppp/7R1/9/9/6P1P/9/9 b - 1",
       "answers": [
+        "3g3f",
         "2d9d",
         "2d8d",
         "2d7d",
         "2d6d",
         "2d5d",
         "2d4d",
-        "2d3d",
         "2d2e",
         "2d2f",
         "2d2g",
         "2d2h",
         "2d2i",
-        "2d1d"
+        "1g1f"
       ],
       "explanation": {
         "ja": "歩を取ると、金に取り返されて飛車を失います。攻めが1枚なら無理をせず、飛車を安全なマスへ動かせば正解です。ふつうは2八や2六まで引きます。",
@@ -100,16 +100,16 @@
       "id": "836cf99c",
       "type": "move",
       "text": {
-        "ja": "飛車1枚では破れません。銀を動かして、2三への攻めを1枚増やしましょう。相手の歩に取られない場所を選んでください。",
-        "en": "The rook alone cannot break through. Move your silver to add a second attacker on 2-3, but not where the pawn can take it."
+        "ja": "飛車1枚では破れません。銀を動かして、2三への攻めを1枚増やしましょう。",
+        "en": "The rook alone cannot break through. Move your silver to add a second attacker on 2-3."
       },
-      "sfen": "9/6g2/7p1/9/8S/9/9/7R1/9 b - 1",
+      "sfen": "6snl/6gb1/7pp/9/5Sp2/9/6P1P/7R1/9 b - 1",
       "answers": [
-        "1e1d"
+        "4e3d"
       ],
       "explanation": {
-        "ja": "正解は1四です。銀が斜め前の2三に利きます。2四に出ると、2三の歩に取られてしまいます。",
-        "en": "1-4, where the silver attacks 2-3 diagonally. On 2-4 the pawn would take it."
+        "ja": "正解は3四です。銀が斜め前の2三に利いて、飛車と合わせて攻めが2枚になりました。",
+        "en": "3-4, where the silver attacks 2-3 diagonally. Together with the rook, that makes two attackers."
       }
     },
     {

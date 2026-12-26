@@ -15,7 +15,7 @@
         "ja": "攻め2枚、受け1枚で、攻めが多くなりました。2三の歩は、どちらの駒で先に取るのがよいでしょう。",
         "en": "Two attackers against one defender. Which piece should take the pawn on 2-3 first?"
       },
-      "sfen": "9/6g2/7p1/6S2/9/9/9/7R1/9 b - 1",
+      "sfen": "6snl/6gb1/7pp/6S2/6p2/9/6P1P/7R1/9 b - 1",
       "choices": [
         {
           "ja": "飛車",
@@ -39,7 +39,7 @@
         "ja": "では実際に攻めてみましょう。銀から取り、最後は飛車を成って、2三を突破してください。",
         "en": "Now try it. Take with the silver first, then break through on 2-3 by promoting your rook."
       },
-      "sfen": "9/6g2/7p1/6S2/9/9/9/7R1/9 b - 1",
+      "sfen": "6snl/6gb1/7pp/6S2/6p2/9/6P1P/7R1/9 b - 1",
       "steps": [
         {
           "answers": [
@@ -66,7 +66,7 @@
         "ja": "相手も受けを増やし、攻め2枚、受け2枚になりました。このまま2三で取り合うと、どうなるでしょう。",
         "en": "White has added a defender: two against two. What happens if you go ahead and trade on 2-3?"
       },
-      "sfen": "9/6g1s/7p1/6S2/9/9/9/7R1/9 b - 1",
+      "sfen": "7nl/6gs1/7pp/6S2/6p2/9/6P1P/7R1/9 b - 1",
       "choices": [
         {
           "ja": "突破できる",
@@ -90,14 +90,13 @@
         "ja": "攻め2枚、受け2枚では破れません。持ち駒の桂馬を打って、2三への攻めを3枚にしましょう。",
         "en": "Two against two is not enough. Drop your knight to make it three attackers on 2-3."
       },
-      "sfen": "9/6g1s/7p1/6S2/9/9/9/7R1/9 b N 1",
+      "sfen": "7nl/6gs1/7pp/6S2/6p2/9/6P1P/7R1/9 b N 1",
       "answers": [
-        "N*1e",
-        "N*3e"
+        "N*1e"
       ],
       "explanation": {
-        "ja": "正解は1五か3五です。桂馬は2つ前の左右に利くので、離れた場所から攻めに加われます。",
-        "en": "1-5 or 3-5. The knight reaches two ranks ahead, to either side, so it can join the attack from a distance."
+        "ja": "正解は1五です。桂馬は2つ前の左右に利くので、離れた場所から攻めに加われます。",
+        "en": "1-5. The knight reaches two ranks ahead, to either side, so it can join the attack from a distance."
       }
     },
     {
@@ -107,7 +106,7 @@
         "ja": "攻め3枚、受け2枚です。桂馬、銀、飛車と、価値の低い駒から順に取って突破しましょう。",
         "en": "Three against two. Break through by capturing in order of value: knight, silver, then rook."
       },
-      "sfen": "9/6g1s/7p1/6S2/8N/9/9/7R1/9 b - 1",
+      "sfen": "7nl/6gs1/7pp/6S2/6p1N/9/6P1P/7R1/9 b - 1",
       "steps": [
         {
           "answers": [
@@ -121,7 +120,7 @@
             "3d2c+",
             "3d2c"
           ],
-          "reply": "1b2c"
+          "reply": "2b2c"
         },
         {
           "answers": [
@@ -141,7 +140,7 @@
         "ja": "銀は2三と4三の、どちらの歩も取れます。数で勝っていて、突破できるのはどちらでしょう。",
         "en": "Your silver can take either pawn. On which square do you outnumber the defense?"
       },
-      "sfen": "9/6g2/5p1p1/6S2/9/9/9/7R1/9 b - 1",
+      "sfen": "6snl/6gb1/5p1pp/6S2/6p2/9/6P1P/7R1/9 b - 1",
       "choices": [
         {
           "ja": "2三",

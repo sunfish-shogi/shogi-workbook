@@ -15,7 +15,7 @@
         "ja": "総まとめです。2三への攻めと受けを数えて、比べましょう。",
         "en": "Time to review. Count and compare the attackers and defenders on 2-3."
       },
-      "sfen": "9/6g1s/7p1/7S1/6N2/9/9/7R1/9 b - 1",
+      "sfen": "7nl/6gs1/7pp/6pS1/8N/9/6P1P/7R1/9 b - 1",
       "choices": [
         {
           "ja": "攻めが1枚多い",
@@ -37,19 +37,19 @@
       }
     },
     {
-      "id": "96da337f",
+      "id": "8f680482",
       "type": "move",
       "text": {
-        "ja": "2三を突破するには、あと1枚足りません。銀を動かして、攻めに加えましょう。",
-        "en": "You are one attacker short on 2-3. Move your silver to join the attack."
+        "ja": "2三を突破するには、あと1枚足りません。持ち駒の歩を打って、攻めに加えましょう。",
+        "en": "You are one attacker short on 2-3. Drop your pawn to join the attack."
       },
-      "sfen": "9/6g2/7p1/9/5S3/9/9/7R1/9 b - 1",
+      "sfen": "6snl/6gb1/6p1p/9/9/9/6P1P/7R1/9 b P 1",
       "answers": [
-        "4e3d"
+        "P*2d"
       ],
       "explanation": {
-        "ja": "正解は3四です。飛車と銀の2枚が、2三に利きました。",
-        "en": "3-4. Now both the rook and the silver attack 2-3."
+        "ja": "正解は2四です。歩と飛車の2枚が、2三に利きました。次に歩が2三へ進んで、と金になるねらいです。",
+        "en": "2-4. Now both the pawn and the rook attack 2-3. Next, the pawn threatens to advance and promote."
       }
     },
     {
@@ -59,7 +59,7 @@
         "ja": "攻め3枚、受け2枚です。2三の歩を最初に取るのは、どの駒がよいでしょう。",
         "en": "Three attackers against two defenders. Which piece should take the pawn on 2-3 first?"
       },
-      "sfen": "9/6g1s/7p1/6S2/8N/9/9/7R1/9 b - 1",
+      "sfen": "7nl/6gs1/7pp/6S2/6p1N/9/6P1P/7R1/9 b - 1",
       "choices": [
         {
           "ja": "飛車",
@@ -87,7 +87,7 @@
         "ja": "場所が変わっても、考え方は同じです。角と銀で、7三を突破しましょう。最後は角を成ります。",
         "en": "A different place, but the same idea. Break through on 7-3 with bishop and silver, promoting the bishop at the end."
       },
-      "sfen": "9/3g5/2p6/1S7/9/5B3/9/9/9 b - 1",
+      "sfen": "l8/3g5/p1p6/1S7/9/5B3/P1P6/9/9 b - 1",
       "steps": [
         {
           "answers": [
@@ -114,7 +114,7 @@
         "ja": "相手が、飛車と銀で5七の歩を狙っています。4九の金を動かして、受けを2枚にしましょう。",
         "en": "White’s rook and silver are aimed at your pawn on 5-7. Move the gold on 4-9 to make two defenders."
       },
-      "sfen": "9/4r4/9/9/9/5s3/4P4/3G5/5G3 b - 1",
+      "sfen": "9/4r4/9/9/9/5s3/3PP1P2/3G5/5G3 b - 1",
       "answers": [
         "4i4h",
         "4i5h"
@@ -131,7 +131,7 @@
         "ja": "最後は実戦の形です。数で勝っている場所を自分で見つけて、突破しましょう。最後は飛車を成ります。",
         "en": "Finally, a position from a real game. Find where you outnumber the defense and break through, promoting your rook at the end."
       },
-      "sfen": "lnsgk1snl/1r4gb1/pppppp1pp/6S2/9/9/PPPPPPP1P/1B5R1/LNSGKG1NL b 2P 1",
+      "sfen": "lnsgk1snl/1r4gb1/pppppp1pp/6S2/6p2/9/PPPPPPP1P/1B5R1/LNSGKG1NL b P 1",
       "steps": [
         {
           "answers": [

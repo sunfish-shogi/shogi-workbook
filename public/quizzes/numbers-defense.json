@@ -15,7 +15,7 @@
         "ja": "今度は守る番です。相手の飛車と銀が、8七の歩を狙っています。何も受けないと、どうなるでしょう。",
         "en": "Now you defend. White’s rook and silver are aimed at your pawn on 8-7. What happens if you do nothing?"
       },
-      "sfen": "9/1r7/9/9/9/2s6/1P7/2G6/9 b - 1",
+      "sfen": "9/1r7/9/9/2P6/2s6/PP7/1BG6/LNS6 b - 1",
       "choices": [
         {
           "ja": "守りきれる",
@@ -39,14 +39,13 @@
         "ja": "攻めが2枚なら、受けも2枚にすれば守れます。銀を動かして、8七の守りを増やしましょう。",
         "en": "Against two attackers, two defenders are enough. Move your silver to add protection to 8-7."
       },
-      "sfen": "9/1r7/9/9/9/2s6/1P7/2G6/S8 b - 1",
+      "sfen": "9/1r7/9/9/2P6/2s6/PP7/2G6/LNS6 b - 1",
       "answers": [
-        "9i9h",
-        "9i8h"
+        "7i8h"
       ],
       "explanation": {
-        "ja": "正解は8八か9八です。どちらからも8七に利きます。同じ枚数なら、受けが間に合います。",
-        "en": "8-8 or 9-8. The silver protects 8-7 from both. When the numbers are equal, the defense holds."
+        "ja": "正解は8八です。銀がすぐ前の8七に利きます。同じ枚数なら、受けが間に合います。",
+        "en": "8-8, where the silver protects 8-7 right in front of it. When the numbers are equal, the defense holds."
       }
     },
     {
@@ -56,7 +55,7 @@
         "ja": "相手が8七に攻めこんできました。受けは2枚あります。銀、金の順に取り返して、守りきりましょう。",
         "en": "White has broken in on 8-7, but you have two defenders. Recapture with the silver, then the gold."
       },
-      "sfen": "9/1r7/9/9/9/9/1+s7/1SG6/9 b - 1",
+      "sfen": "9/1r7/9/9/9/2P6/P+s7/1SG6/LN7 b - 1",
       "steps": [
         {
           "answers": [
@@ -82,7 +81,7 @@
         "ja": "受けの駒を増やすだけが守りではありません。攻めてきた銀を、ただで取ってしまいましょう。",
         "en": "Adding defenders is not the only way. Simply capture the attacking silver."
       },
-      "sfen": "9/1r7/9/9/9/2s6/1PP6/2G6/9 b - 1",
+      "sfen": "9/1r7/9/9/9/2s6/PPP6/2G6/LN7 b - 1",
       "answers": [
         "7g7f"
       ],
@@ -98,7 +97,7 @@
         "ja": "相手の飛車が8六まで来て、次に成りこもうとしています。持ち駒の歩を打って、飛車を止めましょう。",
         "en": "White’s rook has reached 8-6 and is about to break in and promote. Drop your pawn to stop it."
       },
-      "sfen": "9/9/9/9/9/1r7/9/2G6/9 b P 1",
+      "sfen": "9/9/9/9/9/1r7/P1P6/1BG6/LNS6 b P 1",
       "answers": [
         "P*8g"
       ],
