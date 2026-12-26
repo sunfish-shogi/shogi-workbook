@@ -1,0 +1,218 @@
+{
+  "id": "ending-a-game",
+  "title": {
+    "ja": "対局の終わり方",
+    "en": "Ending a Game"
+  },
+  "passing": {
+    "minCorrect": 6
+  },
+  "questions": [
+    {
+      "id": "14bfb6c7",
+      "type": "move",
+      "text": {
+        "ja": "対局は大詰めです。竜を動かして、相手の玉を詰ませましょう。",
+        "en": "The game is almost over. Move your dragon to checkmate the opponent's king."
+      },
+      "sfen": "7nl/8k/6S2/9/9/9/9/7+R1/9 b - 1",
+      "answers": [
+        "2h2b"
+      ],
+      "explanation": {
+        "ja": "正解は2二です。3三の銀が竜を守っています。",
+        "en": "Move it to 2-2, where the silver on 3-3 protects it."
+      }
+    },
+    {
+      "id": "53e97829",
+      "type": "choice",
+      "text": {
+        "ja": "相手が「負けました」と言って頭を下げました。どうするのがよいでしょう。",
+        "en": "Your opponent bows and says \"Makemashita\" (I have lost). What should you do?"
+      },
+      "choices": [
+        {
+          "ja": "大きな声で喜ぶ",
+          "en": "Celebrate loudly"
+        },
+        {
+          "ja": "だまって駒を片付ける",
+          "en": "Silently put the pieces away"
+        },
+        {
+          "ja": "「ありがとうございました」と礼をする",
+          "en": "Bow and say \"Arigatō gozaimashita\""
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は「ありがとうございました」と礼をすることです。勝ってもまず礼。相手への敬意を忘れないようにしましょう。",
+        "en": "Bow and say \"Arigatō gozaimashita\" (thank you very much). Even when you win, respect for your opponent comes first."
+      }
+    },
+    {
+      "id": "8d822773",
+      "type": "choice",
+      "text": {
+        "ja": "今度は自分が負けそうです。もう勝てないと思ったら、どうするのがよいでしょう。",
+        "en": "This time you are losing and see no way to win. What should you do?"
+      },
+      "choices": [
+        {
+          "ja": "「負けました」と伝える",
+          "en": "Say \"Makemashita\" (I have lost)"
+        },
+        {
+          "ja": "だまって席を立つ",
+          "en": "Leave without a word"
+        },
+        {
+          "ja": "駒をくずす",
+          "en": "Mix up the pieces"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は「負けました」と伝えることです。自分から負けを認めることを「投了（とうりょう）」といい、詰まされる前でもできます。",
+        "en": "Say \"Makemashita.\" This is called resigning, and you may do it before you are checkmated."
+      }
+    },
+    {
+      "id": "f95f6a18",
+      "type": "choice",
+      "text": {
+        "ja": "時計を使う対局で、決められた時間を使い切ってしまいました。どうなるでしょう。",
+        "en": "In a timed game, you have run out of time. What happens?"
+      },
+      "choices": [
+        {
+          "ja": "引き分けになる",
+          "en": "It is a draw"
+        },
+        {
+          "ja": "負けになる",
+          "en": "You lose"
+        },
+        {
+          "ja": "相手の番になる",
+          "en": "It becomes your opponent's turn"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「負けになる」です。「時間切れ負け」といいます。どんなに優勢でも負けになるので、残り時間に気をつけましょう。",
+        "en": "You lose on time, no matter how good your position is. Keep an eye on the clock."
+      }
+    },
+    {
+      "id": "78202167",
+      "type": "choice",
+      "text": {
+        "ja": "おたがいに同じ手をくり返して、まったく同じ局面が4回現れました。どうなるでしょう。",
+        "en": "Both players keep repeating moves, and exactly the same position appears for the fourth time. What happens?"
+      },
+      "choices": [
+        {
+          "ja": "引き分けになる",
+          "en": "It is a draw"
+        },
+        {
+          "ja": "先手の勝ちになる",
+          "en": "Black wins"
+        },
+        {
+          "ja": "どちらかが勝つまで続ける",
+          "en": "Play on until someone wins"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "「千日手（せんにちて）」といい、引き分けになります。先手と後手を入れ替えて、はじめから指し直すのが一般的です。",
+        "en": "This is called sennichite, and it is a draw. Usually the players switch sides and start over."
+      }
+    },
+    {
+      "id": "5c234358",
+      "type": "choice",
+      "text": {
+        "ja": "同じ局面が4回現れましたが、その間、片方がずっと王手をかけ続けていました。負けになるのはどちらでしょう。",
+        "en": "The same position appears four times, but one player was giving check on every move. Who loses?"
+      },
+      "choices": [
+        {
+          "ja": "王手をかけられた側",
+          "en": "The player being checked"
+        },
+        {
+          "ja": "どちらでもなく引き分け",
+          "en": "Neither, it is a draw"
+        },
+        {
+          "ja": "王手をかけ続けた側",
+          "en": "The player giving check"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は「王手をかけ続けた側」です。「連続王手の千日手」という反則です。王手をしている側が、別の手に変えなければいけません。",
+        "en": "The player giving check. Repeating with constant checks is a foul, so that player must choose a different move."
+      }
+    },
+    {
+      "id": "8ea769eb",
+      "type": "choice",
+      "text": {
+        "ja": "おたがいの玉が敵陣に入り、どちらも詰ませる見込みがなくなりました。どうなるでしょう。",
+        "en": "Both kings have reached the opponent's side, and neither can be checkmated. What happens?"
+      },
+      "sfen": "7+R1/3K5/2G2+B3/9/9/9/3+b2g2/5k3/1+r7 b - 1",
+      "choices": [
+        {
+          "ja": "反則",
+          "en": "A foul"
+        },
+        {
+          "ja": "引き分けもある",
+          "en": "Possibly a draw"
+        },
+        {
+          "ja": "先手の勝ち",
+          "en": "Black wins"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "「持将棋（じしょうぎ）」という引き分けになることがあります。駒を点数にして勝敗を決めることもあるので、大会ではルールを確かめましょう。",
+        "en": "It can be a draw called jishōgi. Some events count points for pieces to decide a winner, so check the rules at tournaments."
+      }
+    },
+    {
+      "id": "eb84a4a0",
+      "type": "choice",
+      "text": {
+        "ja": "対局が終わったあと、二人で一局を振り返り、よかった手や別の手を話し合うことを何というでしょう。",
+        "en": "After a game, both players often look back over it together and discuss their moves. What is this called?"
+      },
+      "choices": [
+        {
+          "ja": "延長戦",
+          "en": "Enchōsen (overtime)"
+        },
+        {
+          "ja": "感想戦",
+          "en": "Kansōsen (post-game review)"
+        },
+        {
+          "ja": "早指し",
+          "en": "Hayazashi (fast play)"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「感想戦（かんそうせん）」です。最後に、駒が40枚そろっているかを確かめて片付け、礼をして終わります。",
+        "en": "Kansōsen. When you are done, check that all 40 pieces are there, put them away, and bow."
+      }
+    }
+  ]
+}

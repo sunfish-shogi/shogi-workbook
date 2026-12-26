@@ -1,0 +1,142 @@
+{
+  "id": "first-steps",
+  "title": {
+    "ja": "はじめの一歩",
+    "en": "First Steps"
+  },
+  "passing": {
+    "minCorrect": 5
+  },
+  "questions": [
+    {
+      "id": "8c3ac724",
+      "type": "choice",
+      "text": {
+        "ja": "将棋は、どうすれば勝ちになるゲームでしょう。",
+        "en": "How do you win a game of shogi?"
+      },
+      "choices": [
+        {
+          "ja": "相手の駒を全部取る",
+          "en": "Capture all of the opponent's pieces"
+        },
+        {
+          "ja": "相手の玉を追い詰める",
+          "en": "Trap the opponent's king"
+        },
+        {
+          "ja": "自分の駒を奥まで進める",
+          "en": "Reach the far side of the board"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「相手の玉を追い詰める」です。玉（ぎょく）は王様のことです。逃げられない状態にすれば勝ちで、ほかの駒を全部取る必要はありません。",
+        "en": "Trap the king so that it cannot escape, and you win. There is no need to capture everything else."
+      }
+    },
+    {
+      "id": "bef75c44",
+      "type": "choice",
+      "text": {
+        "ja": "駒は、とがったほうが前です。上を向いているのが自分の駒、下を向いているのが相手の駒です。自分の駒は何枚あるでしょう。",
+        "en": "The pointed end of a piece is its front. Your pieces point up and your opponent's point down. How many pieces are yours?"
+      },
+      "sfen": "4k4/9/4p4/9/9/9/4P4/5G3/4K4 b - 1",
+      "choices": [
+        {
+          "ja": "2枚",
+          "en": "2"
+        },
+        {
+          "ja": "3枚",
+          "en": "3"
+        },
+        {
+          "ja": "5枚",
+          "en": "5"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は3枚です。将棋の駒は色が同じなので、向きで敵と味方を見分けます。",
+        "en": "Three. All shogi pieces are the same color, so the direction tells you whose they are."
+      }
+    },
+    {
+      "id": "87f0fba2",
+      "type": "move",
+      "text": {
+        "ja": "歩（ふ）は、前に1マスだけ進めます。歩を選んでから、すぐ前のマスを選びましょう。",
+        "en": "A pawn moves one square straight forward. Select the pawn, then select the square in front of it."
+      },
+      "sfen": "9/9/9/9/9/9/4P4/9/9 b - 1",
+      "answers": [
+        "5g5f"
+      ],
+      "explanation": {
+        "ja": "これで1手です。歩は横や後ろには動けません。",
+        "en": "That was one move. Pawns cannot move sideways or backward."
+      }
+    },
+    {
+      "id": "446022e4",
+      "type": "move",
+      "text": {
+        "ja": "相手の駒があるマスに進むと、その駒を取れます。相手の歩を取れる歩はどれでしょう。取ってみましょう。",
+        "en": "You capture a piece by moving onto its square. One of your pawns can capture an enemy pawn. Do it!"
+      },
+      "sfen": "9/9/6p2/2p6/4p4/2P1P1P2/9/9/9 b - 1",
+      "answers": [
+        "5f5e"
+      ],
+      "explanation": {
+        "ja": "正解は真ん中の歩です。歩は1マスしか進めないので、すぐ前にいる駒だけを取れます。",
+        "en": "The pawn in the middle. A pawn can only capture a piece directly in front of it."
+      }
+    },
+    {
+      "id": "0538b34c",
+      "type": "move",
+      "text": {
+        "ja": "玉は、まわりの8マスのどこへでも1マス動けます。玉で相手の歩を取りましょう。",
+        "en": "A king moves one square in any direction. Capture a pawn with your king."
+      },
+      "sfen": "9/9/9/3s5/5p3/2p1K4/9/9/9 b - 1",
+      "answers": [
+        "5f4e"
+      ],
+      "explanation": {
+        "ja": "正解は、右斜め前の歩を取る手です。取られると負けになる、いちばん大切な駒です。「王」と書かれた駒も同じ役割です。",
+        "en": "The pawn is diagonally ahead to the right. The king is your most important piece. The two kings are written 玉 and 王."
+      }
+    },
+    {
+      "id": "0eb7fe6b",
+      "type": "choice",
+      "text": {
+        "ja": "自分が1手指しました。次はどうなるでしょう。",
+        "en": "You have made a move. What happens next?"
+      },
+      "choices": [
+        {
+          "ja": "相手の番になる",
+          "en": "It is your opponent's turn"
+        },
+        {
+          "ja": "続けてもう1手指せる",
+          "en": "You may move again"
+        },
+        {
+          "ja": "どちらが指すか相談する",
+          "en": "You decide together who moves"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は「相手の番になる」です。1手ずつ交互に指します。パスはできないので、自分の番には必ず何か1手指します。",
+        "en": "Players take turns, one move at a time. You cannot pass, so you must make a move on every turn."
+      }
+    }
+  ]
+}

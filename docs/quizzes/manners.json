@@ -1,0 +1,201 @@
+{
+  "id": "manners",
+  "title": {
+    "ja": "対局のマナー",
+    "en": "Good Manners"
+  },
+  "passing": {
+    "minCorrect": 6
+  },
+  "questions": [
+    {
+      "id": "0db9a33f",
+      "type": "choice",
+      "text": {
+        "ja": "どの手を指すか迷っています。どうするのがよいでしょう。",
+        "en": "You cannot decide which move to play. What should you do?"
+      },
+      "choices": [
+        {
+          "ja": "駒を持ったまま考える",
+          "en": "Think while holding a piece"
+        },
+        {
+          "ja": "いろいろ動かして試す",
+          "en": "Try out some moves on the board"
+        },
+        {
+          "ja": "決めてから駒に触る",
+          "en": "Decide first, then touch the piece"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は「決めてから駒に触る」です。盤の上で試さず、頭の中で考えましょう。",
+        "en": "Decide first, then touch the piece. Think in your head, not on the board."
+      }
+    },
+    {
+      "id": "e7ba5ed0",
+      "type": "choice",
+      "text": {
+        "ja": "決めた手を指します。駒はどのように置くとよいでしょう。",
+        "en": "Now you play your move. How should you place the piece?"
+      },
+      "choices": [
+        {
+          "ja": "マスの中にきちんと置く",
+          "en": "Neatly inside the square"
+        },
+        {
+          "ja": "できるだけ強く打ちつける",
+          "en": "As hard as possible"
+        },
+        {
+          "ja": "線の上に置く",
+          "en": "On the line"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は「マスの中にきちんと置く」です。どのマスにいるのか、相手にもはっきり分かるようにします。",
+        "en": "Neatly inside the square, so that your opponent can clearly see where it is."
+      }
+    },
+    {
+      "id": "20f2795f",
+      "type": "choice",
+      "text": {
+        "ja": "相手の駒を取りました。取った駒はどうするのがよいでしょう。",
+        "en": "You captured a piece. Where should you keep it?"
+      },
+      "choices": [
+        {
+          "ja": "手の中に握っておく",
+          "en": "Hold it in your hand"
+        },
+        {
+          "ja": "駒台に並べる",
+          "en": "Put it on your piece stand"
+        },
+        {
+          "ja": "盤の下に置く",
+          "en": "Put it under the board"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「駒台に並べる」です。持ち駒は、相手からもよく見えるようにします。隠してはいけません。",
+        "en": "On your piece stand. Your opponent must always be able to see your captured pieces. Never hide them."
+      }
+    },
+    {
+      "id": "a3ac4139",
+      "type": "choice",
+      "text": {
+        "ja": "相手が長く考えています。その間、どうするのがよいでしょう。",
+        "en": "Your opponent is thinking for a long time. What should you do?"
+      },
+      "choices": [
+        {
+          "ja": "静かに待つ",
+          "en": "Wait quietly"
+        },
+        {
+          "ja": "世間話をする",
+          "en": "Make small talk"
+        },
+        {
+          "ja": "持ち駒を鳴らして待つ",
+          "en": "Click your captured pieces"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は「静かに待つ」です。相手の番も、次の手を考える大切な時間です。",
+        "en": "Wait quietly. Your opponent's turn is also a good time to think about your next move."
+      }
+    },
+    {
+      "id": "7a120c26",
+      "type": "choice",
+      "text": {
+        "ja": "難しい局面になりました。対局中に、次の手を本やスマートフォンで調べてもよいでしょうか。",
+        "en": "The game has become difficult. May you look up your next move in a book or on your phone?"
+      },
+      "choices": [
+        {
+          "ja": "自分の番ならよい",
+          "en": "Yes, on your own turn"
+        },
+        {
+          "ja": "相手に見せればよい",
+          "en": "Yes, if you show your opponent"
+        },
+        {
+          "ja": "調べてはいけない",
+          "en": "No, never"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は「調べてはいけない」です。対局は、自分の力だけで指します。調べるのは終わってからにしましょう。",
+        "en": "Never. You must play with your own ability. Look things up after the game."
+      }
+    },
+    {
+      "id": "8c50a8c3",
+      "type": "choice",
+      "text": {
+        "ja": "友だちの対局を見ていて、よい手を見つけました。どうするのがよいでしょう。",
+        "en": "You are watching a friend's game and spot a great move. What should you do?"
+      },
+      "choices": [
+        {
+          "ja": "小さな声で教える",
+          "en": "Whisper it to them"
+        },
+        {
+          "ja": "終わるまでだまっている",
+          "en": "Stay silent until the game ends"
+        },
+        {
+          "ja": "目で合図する",
+          "en": "Signal with your eyes"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「終わるまでだまっている」です。まわりの人が手を教えることを「助言（じょげん）」といい、してはいけません。",
+        "en": "Stay silent until the game ends. Giving advice to a player is not allowed."
+      }
+    },
+    {
+      "id": "3762df70",
+      "type": "choice",
+      "text": {
+        "ja": "時計を使う対局では、1手指すたびにボタンを押します。どの手で押すのがよいでしょう。",
+        "en": "In a timed game, you press a clock button after every move. Which hand should you use?"
+      },
+      "choices": [
+        {
+          "ja": "駒を動かした手",
+          "en": "The hand that moved the piece"
+        },
+        {
+          "ja": "反対の手",
+          "en": "The other hand"
+        },
+        {
+          "ja": "両手",
+          "en": "Both hands"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は「駒を動かした手」です。指し終えてから押すためのマナーで、大会のルールになっていることもあります。",
+        "en": "The hand that moved the piece, so that you finish your move before pressing. Many tournaments require it."
+      }
+    }
+  ]
+}

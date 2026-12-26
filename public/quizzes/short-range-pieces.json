@@ -1,0 +1,163 @@
+{
+  "id": "short-range-pieces",
+  "title": {
+    "ja": "近くで働く駒",
+    "en": "Short-Range Pieces"
+  },
+  "passing": {
+    "minCorrect": 6
+  },
+  "questions": [
+    {
+      "id": "8f8f993b",
+      "type": "move",
+      "text": {
+        "ja": "金（きん）は、前の3方向と、真横、真後ろに1マス動けます。金で取れる相手の駒を取りましょう。",
+        "en": "A gold moves one square in any of the three forward directions, sideways, or straight back. Capture the piece it can reach."
+      },
+      "sfen": "9/9/9/9/9/3rG4/5s3/9/9 b - 1",
+      "answers": [
+        "5f6f"
+      ],
+      "explanation": {
+        "ja": "正解は、真横の飛車を取る手です。金は斜め後ろには動けません。",
+        "en": "Take the rook beside it. A gold cannot move diagonally backward."
+      }
+    },
+    {
+      "id": "376f105b",
+      "type": "choice",
+      "text": {
+        "ja": "相手の駒が3枚あります。金で取れないのはどれでしょう。",
+        "en": "There are three enemy pieces. Which one can your gold NOT capture?"
+      },
+      "sfen": "9/9/9/4r4/4Gp3/3s5/9/9/9 b - 1",
+      "choices": [
+        {
+          "ja": "飛車",
+          "en": "Rook"
+        },
+        {
+          "ja": "銀",
+          "en": "Silver"
+        },
+        {
+          "ja": "歩",
+          "en": "Pawn"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は、左斜め後ろの銀です。金の弱点は斜め後ろ、と覚えましょう。",
+        "en": "The silver, diagonally behind. The two squares diagonally behind are a gold's weak points."
+      }
+    },
+    {
+      "id": "a9513b22",
+      "type": "move",
+      "text": {
+        "ja": "銀（ぎん）は、前の3方向と、斜め後ろの2方向に1マス動けます。銀で取れる相手の駒を取りましょう。",
+        "en": "A silver moves one square in any of the three forward directions or diagonally backward. Capture the piece it can reach."
+      },
+      "sfen": "9/9/9/9/9/4Sg3/5b3/9/9 b - 1",
+      "answers": [
+        "5f4g"
+      ],
+      "explanation": {
+        "ja": "正解は、斜め後ろの角を取る手です。銀は、真横と真後ろには動けません。",
+        "en": "Take the bishop diagonally behind it. A silver cannot move sideways or straight back."
+      }
+    },
+    {
+      "id": "efdd3f04",
+      "type": "move",
+      "text": {
+        "ja": "金と銀の違いを確かめましょう。真ん中の角を取れるのはどちらでしょう。取ってみましょう。",
+        "en": "Gold or silver? Only one of them can capture the bishop in the middle. Take it!"
+      },
+      "sfen": "9/9/9/3G1S3/4b4/9/9/9/9 b - 1",
+      "answers": [
+        "4d5e"
+      ],
+      "explanation": {
+        "ja": "正解は銀です。角は、金と銀のどちらから見ても斜め後ろにいます。そこへ動けるのは銀だけです。",
+        "en": "The silver. The bishop is diagonally behind both pieces, and only a silver can move there."
+      }
+    },
+    {
+      "id": "1ffbe376",
+      "type": "move",
+      "text": {
+        "ja": "桂馬（けいま）は、2マス前の、左右どちらか1マス隣に跳びます。桂馬で相手の銀を取りましょう。",
+        "en": "A knight jumps two squares forward and one square to the left or right. Capture the silver (銀) with it."
+      },
+      "sfen": "9/9/9/9/3p1s3/4P4/4N4/9/9 b - 1",
+      "answers": [
+        "5g4e"
+      ],
+      "explanation": {
+        "ja": "正解は、右前に跳んで銀を取る手です。すぐ前に歩がいますが、桂馬は飛び越えて進めます。",
+        "en": "Jump ahead to the right. The knight simply hops over the pawn in front of it."
+      }
+    },
+    {
+      "id": "8cd4d4d9",
+      "type": "choice",
+      "text": {
+        "ja": "ほかの駒を飛び越えて進める駒はどれでしょう。",
+        "en": "Which piece can jump over other pieces?"
+      },
+      "choices": [
+        {
+          "ja": "飛車",
+          "en": "Rook"
+        },
+        {
+          "ja": "香車",
+          "en": "Lance"
+        },
+        {
+          "ja": "桂馬",
+          "en": "Knight"
+        },
+        {
+          "ja": "角",
+          "en": "Bishop"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は桂馬です。飛び越えられるのは桂馬だけです。ただし、前にしか進めません。",
+        "en": "The knight, and only the knight. However, it can only move forward."
+      }
+    },
+    {
+      "id": "4f49c154",
+      "type": "choice",
+      "text": {
+        "ja": "まとめの問題です。相手の飛車を取れる駒はどれでしょう。",
+        "en": "Review: which of your pieces can capture the opponent's rook?"
+      },
+      "sfen": "9/9/9/3G5/4rS3/9/5N3/9/9 b - 1",
+      "choices": [
+        {
+          "ja": "金",
+          "en": "Gold"
+        },
+        {
+          "ja": "銀",
+          "en": "Silver"
+        },
+        {
+          "ja": "桂馬",
+          "en": "Knight"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は桂馬です。飛車は、金から見て斜め後ろ、銀から見て真横にいるので、どちらも取れません。",
+        "en": "The knight. The rook is diagonally behind the gold and right beside the silver, so neither can take it."
+      }
+    }
+  ]
+}

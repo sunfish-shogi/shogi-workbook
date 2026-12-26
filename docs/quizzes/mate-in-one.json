@@ -1,0 +1,140 @@
+{
+  "id": "mate-in-one",
+  "title": {
+    "ja": "1手詰に挑戦",
+    "en": "Mate in One"
+  },
+  "passing": {
+    "minCorrect": 6
+  },
+  "questions": [
+    {
+      "id": "8041a7c1",
+      "type": "move",
+      "text": {
+        "ja": "1手で詰ませる問題を「1手詰（いってづめ）」といいます。まずは復習です。金を打って詰ませましょう。",
+        "en": "Eight puzzles, one move each. A warm-up first: drop the gold for checkmate."
+      },
+      "sfen": "7kl/9/6S2/9/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*2b"
+      ],
+      "explanation": {
+        "ja": "正解は2二です。3三の銀が守っている場所へ、頭金を打ちます。",
+        "en": "Drop it on 2-2, protected by the silver on 3-3: a gold at the head of the king."
+      }
+    },
+    {
+      "id": "14deab4c",
+      "type": "move",
+      "text": {
+        "ja": "持ち駒の銀で詰ませましょう。",
+        "en": "Give checkmate with the silver in your hand."
+      },
+      "sfen": "4k4/9/4G4/9/9/9/9/9/9 b S 1",
+      "answers": [
+        "S*5b"
+      ],
+      "explanation": {
+        "ja": "正解は5二です。銀の苦手な真横のマスは、5三の金がふさいでいます。",
+        "en": "Drop it on 5-2. The gold on 5-3 covers the squares beside the silver."
+      }
+    },
+    {
+      "id": "625ef255",
+      "type": "move",
+      "text": {
+        "ja": "飛車で詰ませましょう。桂馬が守っているのはどこでしょう。",
+        "en": "Give checkmate with the rook. Which square does your knight protect?"
+      },
+      "sfen": "8k/9/6N2/9/9/9/9/7R1/9 b - 1",
+      "answers": [
+        "2h2a+"
+      ],
+      "explanation": {
+        "ja": "正解は、飛車を2一に進めて成る手です。3三の桂馬が2一の竜を守っています。",
+        "en": "Move the rook to 2-1 and promote. The knight on 3-3 protects the dragon."
+      }
+    },
+    {
+      "id": "5bd713e0",
+      "type": "move",
+      "text": {
+        "ja": "角で詰ませましょう。",
+        "en": "Give checkmate with the bishop."
+      },
+      "sfen": "9/8k/7L1/9/4B4/9/9/9/9 b - 1",
+      "answers": [
+        "5e2b+"
+      ],
+      "explanation": {
+        "ja": "正解は、角を2二に進めて成る手です。2三の香車が守っていて、馬が玉の逃げ道をすべてふさぎます。",
+        "en": "Move the bishop to 2-2 and promote. The lance on 2-3 protects the horse, which covers every escape square."
+      }
+    },
+    {
+      "id": "779578cc",
+      "type": "move",
+      "text": {
+        "ja": "持ち駒は金と銀。どちらをどこに打てば詰むでしょう。",
+        "en": "You have a gold and a silver in hand. Which one, and where?"
+      },
+      "sfen": "4kS2l/9/9/9/9/9/9/9/9 b GS 1",
+      "answers": [
+        "G*5b"
+      ],
+      "explanation": {
+        "ja": "正解は、5二に金を打つ手です。4一の銀が、斜め後ろの5二を守っています。銀を打つと、玉は6二へ逃げられます。",
+        "en": "Drop the gold on 5-2. The silver on 4-1 protects it from behind. If you drop the silver instead, the king escapes to 6-2."
+      }
+    },
+    {
+      "id": "3e4fa00e",
+      "type": "move",
+      "text": {
+        "ja": "盤の上の銀と角だけで詰ませましょう。成るかどうかも考えてください。",
+        "en": "Use only the silver and bishop on the board. Think about whether to promote."
+      },
+      "sfen": "6k2/9/5S3/4B4/9/9/9/9/9 b - 1",
+      "answers": [
+        "4c3b+"
+      ],
+      "explanation": {
+        "ja": "正解は、銀を3二に進めて成る手です。銀が動くと角の道が開き、5四の角が3二を守ります。成ると金の動きになり、逃げ道をふさげます。",
+        "en": "Move the silver to 3-2 and promote. This opens the line for the bishop on 5-4, which protects it. Promoted, it covers the escape squares like a gold."
+      }
+    },
+    {
+      "id": "1540398f",
+      "type": "move",
+      "text": {
+        "ja": "相手の守りの金がじゃまをしています。竜で詰ませましょう。",
+        "en": "The gold is defending the king. Give checkmate with your dragon."
+      },
+      "sfen": "7nl/1+R4gk1/5S2p/9/9/9/9/9/9 b - 1",
+      "answers": [
+        "8b3b"
+      ],
+      "explanation": {
+        "ja": "正解は、3二の金を竜で取る手です。4三の銀が竜を守っているので、玉は竜を取れません。",
+        "en": "Take the gold on 3-2 with the dragon. The silver on 4-3 protects it, so the king cannot capture it."
+      }
+    },
+    {
+      "id": "f9d8cee1",
+      "type": "move",
+      "text": {
+        "ja": "最後は桂馬の出番です。合駒ができない王手で詰ませましょう。",
+        "en": "Finally, the knight. Use a check that cannot be blocked to give checkmate."
+      },
+      "sfen": "7nl/7sk/6G1p/9/9/9/9/9/9 b N 1",
+      "answers": [
+        "N*2d"
+      ],
+      "explanation": {
+        "ja": "正解は2四です。桂馬の王手は間に駒を入れて防げません。まわりは、相手自身の駒と3三の金でふさがれています。",
+        "en": "Drop it on 2-4. A knight's check cannot be blocked, and the king is hemmed in by its own pieces and your gold."
+      }
+    }
+  ]
+}

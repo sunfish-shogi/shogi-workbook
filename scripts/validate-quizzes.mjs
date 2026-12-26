@@ -1,0 +1,154 @@
+// public/quizzes 以下のクイズデータを検証する
+import { randomBytes } from 'node:crypto'
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { Position } from 'tsshogi'
+
+const dir = join(import.meta.dirname, '..', 'public', 'quizzes')
+const errors = []
+
+function readJSON(name) {
+  return JSON.parse(readFileSync(join(dir, `${name}.json`), 'utf-8'))
+}
+
+function checkText(where, text) {
+  if (!text || typeof text.ja !== 'string') {
+    errors.push(`${where}: missing ja text`)
+  }
+}
+
+const pieceLimits = { p: 18, l: 4, n: 4, s: 4, g: 4, b: 2, r: 2 }
+
+/** 規則上あり得ない配置 (行き所のない駒・二歩・駒数超過・手番でない側への王手) を検出する */
+function checkPlacement(where, position) {
+  const [board, turn, hand] = position.sfen.split(' ')
+  const counts = {}
+  const add = (c, n = 1) => (counts[c] = (counts[c] ?? 0) + n)
+  const pawnFiles = new Set()
+  board.split('/').forEach((row, y) => {
+    let file = 9
+    for (const [token] of row.matchAll(/\+?[a-z]|\d/gi)) {
+      if (/\d/.test(token)) {
+        file -= Number(token)
+        continue
+      }
+      const black = token === token.toUpperCase()
+      const kind = token.toLowerCase()
+      const square = `${file}${'abcdefghi'[y]}`
+      // 自分から見た段 (1 が最も奥)
+      const rank = black ? y + 1 : 9 - y
+      if (((kind === 'p' || kind === 'l') && rank === 1) || (kind === 'n' && rank <= 2)) {
+        errors.push(`${where}: immovable piece: ${token} on ${square}`)
+      }
+      if (kind === 'p') {
+        const key = `${black}${file}`
+        if (pawnFiles.has(key)) errors.push(`${where}: two pawns on file ${file}`)
+        pawnFiles.add(key)
+      }
+      add(kind === 'k' ? token : kind.replace('+', ''))
+      file--
+    }
+  })
+  for (const [, n, c] of hand.matchAll(/(\d*)([a-z])/gi)) add(c.toLowerCase(), Number(n || 1))
+  for (const c in counts) {
+    if (counts[c] > (pieceLimits[c] ?? 1)) errors.push(`${where}: too many pieces: ${c}`)
+  }
+  const opposite = Position.newBySFEN(`${board} ${turn === 'b' ? 'w' : 'b'} ${hand} 1`)
+  if (opposite?.checked) errors.push(`${where}: king of the side not to move is in check`)
+}
+
+function parse(where, sfen) {
+  const position = Position.newBySFEN(sfen)
+  if (!position) {
+    errors.push(`${where}: invalid sfen: ${sfen}`)
+  } else {
+    checkPlacement(where, position)
+  }
+  return position
+}
+
+function apply(where, position, usi) {
+  const move = position.createMoveByUSI(usi)
+  if (!move || !position.isValidMove(move)) {
+    errors.push(`${where}: illegal move: ${usi}`)
+    return false
+  }
+  position.doMove(move)
+  checkPlacement(`${where} after ${usi}`, position)
+  return true
+}
+
+const index = readJSON('index')
+const courseIds = new Set()
+const sectionIds = new Set()
+const questionIds = new Set()
+for (const course of index.courses) {
+  if (!course.id || courseIds.has(course.id)) errors.push(`missing or duplicate course id: ${course.id}`)
+  courseIds.add(course.id)
+  checkText(`course ${course.id}.title`, course.title)
+  if (!course.sections?.length) errors.push(`course ${course.id}: no sections`)
+}
+for (const summary of index.courses.flatMap((c) => c.sections ?? [])) {
+  // 進捗はセクション ID ごとに保存するので、コースが違っても重複は許さない
+  if (sectionIds.has(summary.id)) errors.push(`duplicate section id: ${summary.id}`)
+  sectionIds.add(summary.id)
+  const section = readJSON(summary.id)
+  const s = `${summary.id}`
+  if (section.id !== summary.id) {
+    errors.push(`${s}: id mismatch`)
+  }
+  checkText(`${s}.title`, section.title)
+  const n = section.questions.length
+  if (!(section.passing?.minCorrect >= 0 && section.passing.minCorrect <= n)) {
+    errors.push(`${s}: invalid passing.minCorrect`)
+  }
+  section.questions.forEach((q, i) => {
+    const w = `${s}[${i}]`
+    if (typeof q.id !== 'string' || !/^[0-9a-f]{8}$/.test(q.id)) {
+      errors.push(`${w}: missing or invalid id (unused id: ${randomBytes(4).toString('hex')})`)
+    } else if (questionIds.has(q.id)) {
+      errors.push(`${w}: duplicate id: ${q.id} (unused id: ${randomBytes(4).toString('hex')})`)
+    }
+    questionIds.add(q.id)
+    checkText(`${w}.text`, q.text)
+    switch (q.type) {
+      case 'move': {
+        const position = parse(w, q.sfen)
+        if (!position) break
+        if (!q.answers?.length) errors.push(`${w}: no answers`)
+        for (const usi of q.answers ?? []) apply(w, position.clone(), usi)
+        break
+      }
+      case 'sequence': {
+        const position = parse(w, q.sfen)
+        if (!position) break
+        if (!q.steps?.length) errors.push(`${w}: no steps`)
+        q.steps.forEach((step, j) => {
+          if (!step.answers?.length) errors.push(`${w}.steps[${j}]: no answers`)
+          for (const usi of step.answers.slice(1)) apply(`${w}.steps[${j}]`, position.clone(), usi)
+          if (!apply(`${w}.steps[${j}]`, position, step.answers[0])) return
+          if (step.reply && j + 1 < q.steps.length) apply(`${w}.steps[${j}].reply`, position, step.reply)
+          if (step.reply && j + 1 === q.steps.length) errors.push(`${w}: reply on last step`)
+          if (!step.reply && j + 1 < q.steps.length) errors.push(`${w}.steps[${j}]: missing reply`)
+        })
+        break
+      }
+      case 'choice': {
+        if (q.sfen) parse(w, q.sfen)
+        q.choices.forEach((c, j) => checkText(`${w}.choices[${j}]`, c))
+        if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.choices.length) {
+          errors.push(`${w}: invalid answer index`)
+        }
+        break
+      }
+      default:
+        errors.push(`${w}: unknown type: ${q.type}`)
+    }
+  })
+}
+
+if (errors.length) {
+  for (const e of errors) console.error(e)
+  process.exit(1)
+}
+console.log('all quizzes are valid')

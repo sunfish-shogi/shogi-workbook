@@ -1,0 +1,198 @@
+{
+  "id": "move-fouls",
+  "title": {
+    "ja": "指し手の反則",
+    "en": "Illegal Moves"
+  },
+  "passing": {
+    "minCorrect": 6
+  },
+  "questions": [
+    {
+      "id": "2c930e24",
+      "type": "choice",
+      "text": {
+        "ja": "王手をかけられたのに気づかず、別の手を指してしまいました。どうなるでしょう。",
+        "en": "You did not notice that you were in check and played some other move. What happens?"
+      },
+      "choices": [
+        {
+          "ja": "1手だけ指し直せる",
+          "en": "You may redo the move"
+        },
+        {
+          "ja": "反則で負けになる",
+          "en": "You lose by a foul"
+        },
+        {
+          "ja": "そのまま対局を続ける",
+          "en": "The game simply continues"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "「王手放置（おうてほうち）」という反則で負けになります。初心者にいちばん多い反則の1つです。",
+        "en": "Ignoring a check is a foul, and you lose. It is one of the most common beginner mistakes."
+      }
+    },
+    {
+      "id": "3cb00499",
+      "type": "choice",
+      "text": {
+        "ja": "5七の銀を4六へ動かすと、どうなるでしょう。",
+        "en": "What happens if you move your silver from 5-7 to 4-6?"
+      },
+      "sfen": "7k1/9/4r4/9/9/9/4S4/9/4K4 b - 1",
+      "choices": [
+        {
+          "ja": "問題なく指せる",
+          "en": "Nothing, it is fine"
+        },
+        {
+          "ja": "反則で負けになる",
+          "en": "You lose by a foul"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "反則で負けになります。銀がどくと、5三の飛車が玉に届きます。自分から玉を取られる状態にしてはいけません。",
+        "en": "You lose by a foul. Once the silver leaves, the rook on 5-3 attacks your king. You may not expose your own king to capture."
+      }
+    },
+    {
+      "id": "a9adcc38",
+      "type": "choice",
+      "text": {
+        "ja": "相手がまだ指していないのに、うっかり続けてもう1手指してしまいました。どうなるでしょう。",
+        "en": "You accidentally made a second move before your opponent replied. What happens?"
+      },
+      "choices": [
+        {
+          "ja": "反則で負けになる",
+          "en": "You lose by a foul"
+        },
+        {
+          "ja": "1手戻せばよい",
+          "en": "You take one move back"
+        },
+        {
+          "ja": "相手も2手指せる",
+          "en": "Your opponent also gets two moves"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "「二手指し（にてざし）」という反則で負けになります。相手が指したことを確かめてから指しましょう。",
+        "en": "Moving twice in a row is a foul, and you lose. Make sure your opponent has moved first."
+      }
+    },
+    {
+      "id": "33b075c0",
+      "type": "choice",
+      "text": {
+        "ja": "駒を動かして手を離したあとで、もっとよい手に気づきました。どうなるでしょう。",
+        "en": "You moved a piece and let go of it, then noticed a better move. What happens?"
+      },
+      "choices": [
+        {
+          "ja": "相手が指す前ならやり直せる",
+          "en": "You can change it until the opponent moves"
+        },
+        {
+          "ja": "1回だけならやり直せる",
+          "en": "You can change it once per game"
+        },
+        {
+          "ja": "やり直せない",
+          "en": "You cannot change it"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は「やり直せない」です。手を離したら、その手は決まりです。戻すと「待った（まった）」という反則になります。",
+        "en": "Once you let go, the move is final. Taking it back is a foul called matta."
+      }
+    },
+    {
+      "id": "028863e8",
+      "type": "choice",
+      "text": {
+        "ja": "先に指す人を「先手（せんて）」、あとに指す人を「後手（ごて）」といいます。反則になるのはどれでしょう。",
+        "en": "The player who moves first is called sente (Black), and the other is gote (White). Which of these is a foul?"
+      },
+      "choices": [
+        {
+          "ja": "後手が最初の1手を指す",
+          "en": "White makes the first move"
+        },
+        {
+          "ja": "「王手」と言わずに王手をかける",
+          "en": "Giving check without saying so"
+        },
+        {
+          "ja": "玉で相手の駒を取る",
+          "en": "Capturing a piece with the king"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は「後手が最初の1手を指す」です。始める前に、どちらが先手かを確かめましょう。",
+        "en": "White moving first is a foul. Always confirm who is Black before you start."
+      }
+    },
+    {
+      "id": "0630d468",
+      "type": "choice",
+      "text": {
+        "ja": "今度は逆に、反則にならないのはどれでしょう。",
+        "en": "Now the opposite: which of these is NOT a foul?"
+      },
+      "choices": [
+        {
+          "ja": "動けないマスへ動かす",
+          "en": "Moving a piece where it cannot go"
+        },
+        {
+          "ja": "金を裏返して使う",
+          "en": "Flipping a gold over to promote it"
+        },
+        {
+          "ja": "成れるのに成らない",
+          "en": "Not promoting when you could"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は「成れるのに成らない」です。成るかどうかは自分で選べます。ただし、動けなくなる場所では必ず成ります。",
+        "en": "Not promoting. Promotion is your choice, except where the piece could never move again."
+      }
+    },
+    {
+      "id": "269e06d5",
+      "type": "choice",
+      "text": {
+        "ja": "対局中に、相手が二歩をしたことに気づきました。どうするのがよいでしょう。",
+        "en": "During the game, you notice that your opponent has played nifu. What should you do?"
+      },
+      "choices": [
+        {
+          "ja": "気づかないふりをする",
+          "en": "Pretend you did not notice"
+        },
+        {
+          "ja": "その場で相手に伝える",
+          "en": "Point it out right away"
+        },
+        {
+          "ja": "二歩の歩を取り除いて続ける",
+          "en": "Remove the pawn and play on"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「その場で相手に伝える」です。反則をした側の負けになります。大会では、審判や係の人を呼んで確かめてもらいましょう。",
+        "en": "Point it out right away. The player who fouled loses. At a tournament, call an official to confirm."
+      }
+    }
+  ]
+}

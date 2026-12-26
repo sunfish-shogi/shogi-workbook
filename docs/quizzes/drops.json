@@ -1,0 +1,143 @@
+{
+  "id": "drops",
+  "title": {
+    "ja": "持ち駒を使う",
+    "en": "Dropping Pieces"
+  },
+  "passing": {
+    "minCorrect": 5
+  },
+  "questions": [
+    {
+      "id": "02d96486",
+      "type": "move",
+      "text": {
+        "ja": "取った駒は「持ち駒（もちごま）」になり、自分の駒として使えます。まず、飛車で相手の金を取りましょう。",
+        "en": "Captured pieces become yours to use. First, capture the gold (金) with your rook."
+      },
+      "sfen": "9/9/9/2p6/7g1/9/9/7R1/9 b - 1",
+      "answers": [
+        "2h2e"
+      ],
+      "explanation": {
+        "ja": "2五の金を取ると、盤の下の駒台に金が加わります。",
+        "en": "Take the gold on 2-5. It now appears on your piece stand below the board."
+      }
+    },
+    {
+      "id": "b159956e",
+      "type": "move",
+      "text": {
+        "ja": "持ち駒は、自分の番に、空いているマスへ置けます。これを「打つ（うつ）」といいます。駒台の金を選んで、5五に打ちましょう。",
+        "en": "On your turn, you can place a captured piece on an empty square. This is called a drop. Select the gold on your stand and drop it on 5-5."
+      },
+      "sfen": "4k4/9/9/9/9/9/9/9/4K4 b G 1",
+      "answers": [
+        "G*5e"
+      ],
+      "explanation": {
+        "ja": "5五は、盤の真ん中です。取った駒を味方にして使えるのが、将棋の大きな特徴です。",
+        "en": "5-5 is the center. Using captured pieces as your own is what makes shogi special."
+      }
+    },
+    {
+      "id": "304658f3",
+      "type": "choice",
+      "text": {
+        "ja": "持ち駒を1枚打ちました。次はどうなるでしょう。",
+        "en": "You have dropped a piece. What happens next?"
+      },
+      "choices": [
+        {
+          "ja": "続けて駒を動かせる",
+          "en": "You may also move a piece"
+        },
+        {
+          "ja": "相手の番になる",
+          "en": "It is your opponent's turn"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「相手の番になる」です。盤の駒を動かすか、持ち駒を打つか、1回の番にどちらか1つだけです。",
+        "en": "A drop counts as your move. On each turn you either move a piece or drop one, never both."
+      }
+    },
+    {
+      "id": "c29dac65",
+      "type": "choice",
+      "text": {
+        "ja": "相手の「と金」を取りました。持ち駒になると、どの駒になるでしょう。",
+        "en": "You captured the opponent's tokin, a promoted pawn. What is it in your hand?"
+      },
+      "choices": [
+        {
+          "ja": "と金",
+          "en": "Tokin (と)"
+        },
+        {
+          "ja": "金",
+          "en": "Gold"
+        },
+        {
+          "ja": "歩",
+          "en": "Pawn"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は歩です。成った駒は、取られると元の駒に戻ります。竜は飛車に、馬は角に戻ります。",
+        "en": "A pawn. Promoted pieces turn back when captured: a dragon becomes a rook, and a horse becomes a bishop."
+      }
+    },
+    {
+      "id": "45b74f21",
+      "type": "choice",
+      "text": {
+        "ja": "持ち駒の飛車を、はじめから竜にして打てるでしょうか。",
+        "en": "You have a rook in hand. Can you drop it already promoted, as a dragon?"
+      },
+      "choices": [
+        {
+          "ja": "打てる",
+          "en": "Yes"
+        },
+        {
+          "ja": "打てない",
+          "en": "No"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「打てない」です。持ち駒は、必ず成る前の姿で打ちます。敵陣に打った駒は、次に動くときから成れます。",
+        "en": "No. Pieces are always dropped unpromoted. A piece dropped in the opponent's territory can promote when it next moves."
+      }
+    },
+    {
+      "id": "68bf07f3",
+      "type": "sequence",
+      "text": {
+        "ja": "まとめに、2手続けて指しましょう。飛車で相手の銀を取り、次の番に、その銀を5五に打ちましょう。",
+        "en": "Review: plan two moves. Capture the silver (銀) with your rook, then drop that silver on 5-5 on your next turn."
+      },
+      "sfen": "4k4/9/9/7s1/9/9/9/7R1/4K4 b - 1",
+      "steps": [
+        {
+          "answers": [
+            "2h2d"
+          ],
+          "reply": "5a4b"
+        },
+        {
+          "answers": [
+            "S*5e"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "飛車で2四の銀を取り、次に5五へ銀を打つのが正解です。",
+        "en": "Take the silver on 2-4, then drop it on 5-5."
+      }
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": "graduation-test",
+  "title": {
+    "ja": "卒業テスト",
+    "en": "Graduation Test"
+  },
+  "passing": {
+    "minCorrect": 8
+  },
+  "questions": [
+    {
+      "id": "1495d333",
+      "type": "move",
+      "text": {
+        "ja": "いよいよ総まとめ、全部で10問です。まずは棋譜のとおりに指しましょう。▲2二角成",
+        "en": "Ten final questions covering everything. First, play this move: ▲2二角成 (bishop to 2-2, promoting)."
+      },
+      "sfen": "lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 1",
+      "answers": [
+        "8h2b+"
+      ],
+      "explanation": {
+        "ja": "正解は、8八の角を2二まで進め、相手の角を取って成る手です。",
+        "en": "Move your bishop from 8-8 to 2-2, capture the opponent's bishop, and promote."
+      }
+    },
+    {
+      "id": "568863e9",
+      "type": "choice",
+      "text": {
+        "ja": "持ち駒の歩を打ちます。二歩にならないのはどこでしょう。",
+        "en": "You want to drop your pawn. Where is it NOT nifu?"
+      },
+      "sfen": "4k4/9/3p1+P1p1/9/9/4P4/2P3P2/9/4K4 b P 1",
+      "choices": [
+        {
+          "ja": "3五",
+          "en": "3-5"
+        },
+        {
+          "ja": "4五",
+          "en": "4-5"
+        },
+        {
+          "ja": "5五",
+          "en": "5-5"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は4五です。4三にいるのは「と金」なので、二歩になりません。3七と5六には自分の歩がいます。",
+        "en": "4-5. The piece on 4-3 is a tokin, which does not count. You already have pawns on 3-7 and 5-6."
+      }
+    },
+    {
+      "id": "656cf08d",
+      "type": "move",
+      "text": {
+        "ja": "相手の桂馬に王手をかけられました。この桂馬を取って防ぎましょう。",
+        "en": "Your king is in check from a knight. Stop the check by capturing it."
+      },
+      "sfen": "2k6/4g4/9/9/9/6n2/6PPP/6SK1/5G1NL b - 1",
+      "answers": [
+        "3g3f"
+      ],
+      "explanation": {
+        "ja": "正解は、3七の歩を3六に進めて桂馬を取る手です。",
+        "en": "Move the pawn from 3-7 to 3-6 and take the knight."
+      }
+    },
+    {
+      "id": "73a94486",
+      "type": "choice",
+      "text": {
+        "ja": "指して手を離した直後に、悪い手だったと気づきました。どうするのがよいでしょう。",
+        "en": "Right after letting go of a piece, you realize it was a bad move. What should you do?"
+      },
+      "choices": [
+        {
+          "ja": "急いで元に戻す",
+          "en": "Quickly put it back"
+        },
+        {
+          "ja": "相手に頼んで戻してもらう",
+          "en": "Ask your opponent to let you redo it"
+        },
+        {
+          "ja": "そのまま相手の番を待つ",
+          "en": "Leave it and wait for your opponent's move"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は「そのまま相手の番を待つ」です。戻すと「待った」の反則です。気持ちを切り替えて、次の手を考えましょう。",
+        "en": "Leave it and wait. Taking a move back is a foul. Stay calm and think about your next move."
+      }
+    },
+    {
+      "id": "01eb02db",
+      "type": "move",
+      "text": {
+        "ja": "桂馬を打って、王手をかけながら飛車も狙いましょう。",
+        "en": "Drop the knight to give check and attack the rook at the same time."
+      },
+      "sfen": "9/3k1r3/9/9/9/9/9/9/4K4 b N 1",
+      "answers": [
+        "N*5d"
+      ],
+      "explanation": {
+        "ja": "正解は5四です。桂馬は6二の玉と4二の飛車を同時に狙っています。桂馬の王手は合駒でも防げません。",
+        "en": "Drop it on 5-4. It attacks the king on 6-2 and the rook on 4-2 at once, and a knight's check cannot be blocked."
+      }
+    },
+    {
+      "id": "c3a69793",
+      "type": "choice",
+      "text": {
+        "ja": "反則になるのはどれでしょう。",
+        "en": "Which of these is a foul?"
+      },
+      "choices": [
+        {
+          "ja": "盤の上の歩を進めて詰ませる",
+          "en": "Checkmate by moving a pawn on the board"
+        },
+        {
+          "ja": "持ち駒の歩を打って詰ませる",
+          "en": "Checkmate by dropping a pawn"
+        },
+        {
+          "ja": "持ち駒の歩を打って王手をかける",
+          "en": "Check by dropping a pawn"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「持ち駒の歩を打って詰ませる」です。「打ち歩詰め」という反則です。",
+        "en": "Checkmate by dropping a pawn. This foul is called uchifuzume."
+      }
+    },
+    {
+      "id": "a221569c",
+      "type": "move",
+      "text": {
+        "ja": "角で取れる駒が2枚あります。取り返されないほうの駒を取りましょう。",
+        "en": "Your bishop can capture either of two pieces. Take the one that cannot be recaptured."
+      },
+      "sfen": "9/1rg6/9/9/4B4/8p/9/7s1/9 b - 1",
+      "answers": [
+        "5e2h"
+      ],
+      "explanation": {
+        "ja": "正解は、2八の銀を取る手です。8二の飛車は、7二の金に守られています。",
+        "en": "Take the silver on 2-8. The rook on 8-2 is protected by the gold on 7-2."
+      }
+    },
+    {
+      "id": "66b695ab",
+      "type": "choice",
+      "text": {
+        "ja": "王手ではない手のくり返しで、同じ局面が4回現れました。どうなるでしょう。",
+        "en": "Without any checks, the same position has appeared four times. What is the result?"
+      },
+      "choices": [
+        {
+          "ja": "千日手で引き分け",
+          "en": "A draw by repetition"
+        },
+        {
+          "ja": "後手の勝ち",
+          "en": "White wins"
+        },
+        {
+          "ja": "反則で両方の負け",
+          "en": "Both players lose by a foul"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は「千日手で引き分け」です。王手をかけ続けていたときだけ、かけた側の負けになります。",
+        "en": "A draw by repetition, called sennichite. Only constant checks would make it a loss for the checking player."
+      }
+    },
+    {
+      "id": "27ced1c8",
+      "type": "move",
+      "text": {
+        "ja": "1手詰です。持ち駒の金か銀を打って、詰ませましょう。",
+        "en": "Mate in one: drop either your gold or your silver to give checkmate."
+      },
+      "sfen": "6kgl/7s1/8p/5L3/9/9/9/9/9 b GS 1",
+      "answers": [
+        "G*4b"
+      ],
+      "explanation": {
+        "ja": "正解は、4二に金を打つ手です。4四の香車が金を守っています。右側は、相手自身の駒がふさいでいます。",
+        "en": "Drop the gold on 4-2. The lance on 4-4 protects it, and the king's own pieces block the other side."
+      }
+    },
+    {
+      "id": "f04a321c",
+      "type": "sequence",
+      "text": {
+        "ja": "最後の問題です。金を2枚続けて打って、相手の玉を詰ませましょう。",
+        "en": "The final question! Drop your two golds, one after the other, to checkmate the king."
+      },
+      "sfen": "7nl/7k1/6Ppp/9/9/9/9/9/9 b 2G 1",
+      "steps": [
+        {
+          "answers": [
+            "G*3b"
+          ],
+          "reply": "2b1b"
+        },
+        {
+          "answers": [
+            "G*2b"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "正解は、3二に金を打ち、1二に逃げた玉に対して2二に金を打つ手順です。先に打った金が、次の金を守ります。",
+        "en": "Drop a gold on 3-2. After the king escapes to 1-2, drop the other on 2-2. The first gold protects the second."
+      }
+    }
+  ]
+}
