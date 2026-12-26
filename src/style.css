@@ -96,7 +96,8 @@ h3 {
     0 5px 5px rgba(59, 47, 42, 0.35);
   color: #2e1d12;
   font: inherit;
-  font-family: var(--font-mincho);
+  /* 明朝体は横線が細く木目に紛れるため、ゴシック体にする */
+  font-family: var(--font-gothic);
   font-size: 1rem;
   font-weight: bold;
   line-height: 1.4;
