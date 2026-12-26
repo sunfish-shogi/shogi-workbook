@@ -16,10 +16,52 @@ function checkText(where, text) {
   }
 }
 
+const pieceLimits = { p: 18, l: 4, n: 4, s: 4, g: 4, b: 2, r: 2 }
+
+/** 規則上あり得ない配置 (行き所のない駒・二歩・駒数超過・手番でない側への王手) を検出する */
+function checkPlacement(where, position) {
+  const [board, turn, hand] = position.sfen.split(' ')
+  const counts = {}
+  const add = (c, n = 1) => (counts[c] = (counts[c] ?? 0) + n)
+  const pawnFiles = new Set()
+  board.split('/').forEach((row, y) => {
+    let file = 9
+    for (const [token] of row.matchAll(/\+?[a-z]|\d/gi)) {
+      if (/\d/.test(token)) {
+        file -= Number(token)
+        continue
+      }
+      const black = token === token.toUpperCase()
+      const kind = token.toLowerCase()
+      const square = `${file}${'abcdefghi'[y]}`
+      // 自分から見た段 (1 が最も奥)
+      const rank = black ? y + 1 : 9 - y
+      if (((kind === 'p' || kind === 'l') && rank === 1) || (kind === 'n' && rank <= 2)) {
+        errors.push(`${where}: immovable piece: ${token} on ${square}`)
+      }
+      if (kind === 'p') {
+        const key = `${black}${file}`
+        if (pawnFiles.has(key)) errors.push(`${where}: two pawns on file ${file}`)
+        pawnFiles.add(key)
+      }
+      add(kind === 'k' ? token : kind.replace('+', ''))
+      file--
+    }
+  })
+  for (const [, n, c] of hand.matchAll(/(\d*)([a-z])/gi)) add(c.toLowerCase(), Number(n || 1))
+  for (const c in counts) {
+    if (counts[c] > (pieceLimits[c] ?? 1)) errors.push(`${where}: too many pieces: ${c}`)
+  }
+  const opposite = Position.newBySFEN(`${board} ${turn === 'b' ? 'w' : 'b'} ${hand} 1`)
+  if (opposite?.checked) errors.push(`${where}: king of the side not to move is in check`)
+}
+
 function parse(where, sfen) {
   const position = Position.newBySFEN(sfen)
   if (!position) {
     errors.push(`${where}: invalid sfen: ${sfen}`)
+  } else {
+    checkPlacement(where, position)
   }
   return position
 }
@@ -31,6 +73,7 @@ function apply(where, position, usi) {
     return false
   }
   position.doMove(move)
+  checkPlacement(`${where} after ${usi}`, position)
   return true
 }
 

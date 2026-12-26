@@ -3,6 +3,7 @@
 クイズデータは `public/quizzes/` 以下に JSON ファイルとして配置する。
 型定義は `src/quiz/types.ts` を参照。
 `npm run validate:quizzes` でデータの整合性 (SFEN・指し手の合法性など) を検証できる。
+行き所のない駒・二歩・駒数超過・手番でない側の玉への王手など、規則に反する配置もエラーになる。
 
 ## セクション一覧 (`index.json`)
 

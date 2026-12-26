@@ -82,13 +82,13 @@
         "ja": "飛車で取れる相手の駒は1枚だけです。通り道をよく見て取りましょう。",
         "en": "Your rook can capture only one piece. Check its path and take it."
       },
-      "sfen": "9/9/4g4/9/9/4P4/9/1n2RG1s1/9 b - 1",
+      "sfen": "9/9/4g4/9/9/4P4/9/1l2RG1s1/9 b - 1",
       "answers": [
         "5h8h"
       ],
       "explanation": {
-        "ja": "正解は、左にいる桂馬を取る手です。前と右は、自分の駒が通り道をふさいでいます。",
-        "en": "Take the knight on the left. Your own pieces block the way forward and to the right."
+        "ja": "正解は、左にいる香車を取る手です。前と右は、自分の駒が通り道をふさいでいます。",
+        "en": "Take the lance on the left. Your own pieces block the way forward and to the right."
       }
     },
     {
