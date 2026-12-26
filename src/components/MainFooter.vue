@@ -38,9 +38,17 @@ async function onImport(event: Event) {
       {{ t('importProgress') }}
       <input type="file" accept="application/json,.json" @change="onImport" />
     </label>
-    <button type="button" class="licenses-link" @click="emit('licenses')">
-      {{ t('licenses') }}
-    </button>
+    <!-- 幅が足りない時は、リンクをまとめて次の段に送る -->
+    <span class="links">
+      <button type="button" class="link" @click="emit('licenses')">{{ t('licenses') }}</button>
+      <a
+        class="link"
+        href="https://github.com/sunfish-shogi/shogi-workbook"
+        target="_blank"
+        rel="noopener noreferrer"
+        >GitHub</a
+      >
+    </span>
     <span v-if="message" class="message" role="status">{{ message }}</span>
   </footer>
 </template>
@@ -71,13 +79,20 @@ async function onImport(event: Event) {
   opacity: 0;
 }
 /* 目立たせないよう、木の板ではなく文字だけのリンクにする */
-.footer .licenses-link {
+.links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.footer .link {
   padding: 4px;
   border: none;
   background: none;
   box-shadow: none;
   color: var(--ink);
+  font-size: 0.9rem;
   font-weight: normal;
+  line-height: inherit;
   text-decoration: underline;
 }
 .message {
@@ -85,16 +100,10 @@ async function onImport(event: Event) {
   color: var(--sumi-light);
   text-align: center;
 }
-/* スマートフォンでも 1 段に収める */
 @media (max-width: 480px) {
   .footer {
-    gap: 6px 8px;
-    padding: 8px 4px;
-  }
-  .footer button,
-  .file-button {
-    padding: 4px 8px;
-    font-size: 0.8rem;
+    gap: 2px 12px;
+    padding: 8px 8px 4px;
   }
 }
 </style>
