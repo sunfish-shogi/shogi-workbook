@@ -11,70 +11,27 @@
     {
       "type": "choice",
       "text": {
-        "ja": "駒を並べている途中です。自分の駒が1枚足りません。足りないのはどの駒でしょう。",
-        "en": "You are setting up the board, but one of your pieces is missing. Which one?"
+        "ja": "対局の準備は、駒を箱から盤の上に出すことから始まります。ふつう、駒を出すのは誰でしょう。",
+        "en": "Preparation begins by taking the pieces out of their box and onto the board. Who normally does this?"
       },
-      "sfen": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B7/LNSGKGSNL b - 1",
       "choices": [
         {
-          "ja": "飛車",
-          "en": "Rook"
+          "ja": "目上の人",
+          "en": "The senior player"
         },
         {
-          "ja": "角",
-          "en": "Bishop"
+          "ja": "目下の人",
+          "en": "The junior player"
         },
         {
-          "ja": "金",
-          "en": "Gold"
+          "ja": "早く着いた人",
+          "en": "Whoever arrived first"
         }
       ],
       "answer": 0,
       "explanation": {
-        "ja": "正解は飛車です。2段目の右側、2八に置きます。",
-        "en": "The rook. It goes on the right side of your second row, on 2-8."
-      }
-    },
-    {
-      "type": "choice",
-      "text": {
-        "ja": "今度は、自分の駒が2枚、入れ替わっています。入れ替わっているのはどれでしょう。",
-        "en": "Now two of your pieces have swapped places. Which ones?"
-      },
-      "sfen": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1R5B1/LNSGKGSNL b - 1",
-      "choices": [
-        {
-          "ja": "金と銀",
-          "en": "Gold, silver"
-        },
-        {
-          "ja": "桂馬と香車",
-          "en": "Knight, lance"
-        },
-        {
-          "ja": "飛車と角",
-          "en": "Rook, bishop"
-        }
-      ],
-      "answer": 2,
-      "explanation": {
-        "ja": "正解は飛車と角です。自分から見て、右に飛車、左に角を置きます。初心者がまちがえやすいところです。",
-        "en": "The rook and bishop. The rook goes on your right and the bishop on your left. Beginners often mix them up."
-      }
-    },
-    {
-      "type": "move",
-      "text": {
-        "ja": "最後の1枚です。左右が同じ形になるように、駒台の金を置いて完成させましょう。",
-        "en": "One piece to go. Place the gold from the stand so that both sides match."
-      },
-      "sfen": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGK1SNL b G 1",
-      "answers": [
-        "G*4i"
-      ],
-      "explanation": {
-        "ja": "正解は4九です。中央の玉から外側へ、金、銀、桂馬、香車の順に並びます。",
-        "en": "It goes on 4-9. From the king outward: gold, silver, knight, lance."
+        "ja": "正解は「目上の人」です。相手は、駒が出されるのを静かに待ちます。友だちどうしなら、あまり気にしなくてもかまいません。",
+        "en": "The senior player, while the other waits quietly. Between friends, you need not worry about it."
       }
     },
     {
@@ -85,25 +42,81 @@
       },
       "choices": [
         {
-          "ja": "王",
-          "en": "王 (ō)"
-        },
-        {
           "ja": "玉",
           "en": "玉 (gyoku)"
+        },
+        {
+          "ja": "王",
+          "en": "王 (ō)"
         }
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": {
-        "ja": "正解は「王」です。並べるときは、目上の人が先に「王」を取り、相手が「玉」を使います。",
+        "ja": "正解は「王」です。目上の人が先に「王」を取り、相手が「玉」を使います。",
         "en": "王. The senior player takes it first, and the other player uses 玉."
       }
     },
     {
       "type": "choice",
       "text": {
-        "ja": "先手は「振り駒（ふりごま）」で決めます。歩を5枚振り、「歩」が多ければ振った人が先手です。「歩」が2枚、「と」が3枚出ました。先手はどちらでしょう。",
-        "en": "To decide who goes first, one player tosses five pawns. If more land with 歩 up, the tosser goes first. The result is two 歩 and three と. Who goes first?"
+        "ja": "おたがいに、駒を1枚ずつ並べていきます。伝統的な並べ方で、最初に置く駒はどれでしょう。",
+        "en": "Both players now set up their pieces one by one. In the traditional order, which piece is placed first?"
+      },
+      "choices": [
+        {
+          "ja": "歩",
+          "en": "Pawn"
+        },
+        {
+          "ja": "飛車",
+          "en": "Rook"
+        },
+        {
+          "ja": "玉（王）",
+          "en": "King"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は玉（王）です。いちばん大切な駒を、手前の段の真ん中に置きます。並べる順番は自由ですが、伝統的な順番も知っておきましょう。",
+        "en": "The king, in the middle of the row closest to you. You may use any order, but the traditional one is good to know."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "玉の次は金です。左、右の順に、玉の両隣へ置きます。左は置いたので、右の金を置きましょう。",
+        "en": "Next come the golds, on both sides of the king: left first, then right. The left one is in place, so put down the right one."
+      },
+      "sfen": "4kg3/9/9/9/9/9/9/9/3GK4 b G 1",
+      "answers": [
+        "G*4i"
+      ],
+      "explanation": {
+        "ja": "正解は、玉のすぐ右の4九です。このあとも、銀、桂馬、香車の順に、左右1枚ずつ外側へ並べます。",
+        "en": "It goes on 4-9, just to the right of the king. Silvers, knights, and lances follow, working outward in pairs."
+      }
+    },
+    {
+      "type": "move",
+      "text": {
+        "ja": "手前の段が並んだら、次の段に角と飛車を置きます。角は左側に置きました。右側の2八に、飛車を置きましょう。",
+        "en": "With the first row done, the bishop and rook go in the second row. The bishop is on the left. Put the rook on the right, on 2-8."
+      },
+      "sfen": "lnsgkgsnl/7b1/9/9/9/9/9/1B7/LNSGKGSNL b R 1",
+      "answers": [
+        "R*2h"
+      ],
+      "explanation": {
+        "ja": "飛車は右、角は左と覚えましょう。最後に、その前の段へ歩を9枚並べれば完成です。",
+        "en": "Remember: rook on the right, bishop on the left. Nine pawns in the row in front complete the setup."
+      }
+    },
+    {
+      "type": "choice",
+      "text": {
+        "ja": "先手は「振り駒（ふりごま）」で決めます。目上の人が歩を5枚振り、「歩」が多ければ振った人が先手です。「歩」が2枚、「と」が3枚出ました。先手はどちらでしょう。",
+        "en": "To decide who goes first, the senior player tosses five pawns. If more land with 歩 up, the tosser goes first. The result is two 歩 and three と. Who goes first?"
       },
       "choices": [
         {
@@ -117,31 +130,31 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「その相手」です。「と」のほうが多いので、振った人は後手になります。ふつうは目上の人が振ります。",
-        "en": "The other player, because there are more と. The senior player usually does the tossing."
+        "ja": "正解は「その相手」です。「と」のほうが多いので、振った人は後手になります。使った歩は、元の場所に戻しましょう。",
+        "en": "The other player, because there are more と. Put the pawns back in place afterward."
       }
     },
     {
       "type": "choice",
       "text": {
-        "ja": "準備ができました。対局を始めるときの挨拶はどれでしょう。",
-        "en": "Everything is ready. What do players say to each other to begin the game?"
+        "ja": "駒が並び、先手も決まりました。対局を始めるときの挨拶はどれでしょう。",
+        "en": "The board is set and the first player is decided. What do players say to each other to begin the game?"
       },
       "choices": [
         {
-          "ja": "ありがとうございました",
-          "en": "Arigatō gozaimashita (Thank you very much)"
-        },
-        {
           "ja": "お願いします",
           "en": "Onegai shimasu (Let us have a good game)"
+        },
+        {
+          "ja": "ありがとうございました",
+          "en": "Arigatō gozaimashita (Thank you very much)"
         },
         {
           "ja": "負けました",
           "en": "Makemashita (I have lost)"
         }
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": {
         "ja": "正解は「お願いします」です。姿勢を正して、おたがいに礼をしてから始めます。",
         "en": "\"Onegai shimasu.\" Sit up straight and bow to each other before the first move."
