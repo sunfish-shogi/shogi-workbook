@@ -16,21 +16,34 @@ export type SectionRecord = {
   updatedAt: string
 }
 
+/** 問題ごとの記録 */
+export type QuestionRecord = {
+  /** 直近の解答が正解だったか */
+  correct: boolean
+  /** 最終解答日時 (ISO 8601) */
+  answeredAt: string
+}
+
 export type ProgressData = {
-  version: 1
+  version: 2
+  /** セクション ID ごとの記録 */
   sections: Record<string, SectionRecord>
+  /** 問題 ID ごとの記録 */
+  questions: Record<string, QuestionRecord>
 }
 
 function emptyProgress(): ProgressData {
-  return { version: 1, sections: {} }
+  return { version: 2, sections: {}, questions: {} }
+}
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value)
 }
 
 function isProgressData(data: unknown): data is ProgressData {
-  if (typeof data !== 'object' || data === null) {
-    return false
-  }
-  const d = data as Record<string, unknown>
-  return d.version === 1 && typeof d.sections === 'object' && d.sections !== null
+  return (
+    isRecord(data) && data.version === 2 && isRecord(data.sections) && isRecord(data.questions)
+  )
 }
 
 function load(): ProgressData {
@@ -56,6 +69,12 @@ function save(): void {
   } catch {
     // 保存できない環境では無視する
   }
+}
+
+/** 1 問解答するごとに呼び出す (セクションを途中でやめても記録は残る) */
+export function recordAnswer(questionId: string, correct: boolean) {
+  progress.questions[questionId] = { correct, answeredAt: new Date().toISOString() }
+  save()
 }
 
 export function recordResult(sectionId: string, correct: number, total: number, passed: boolean) {
@@ -103,6 +122,7 @@ export function importProgress(json: string): boolean {
     return false
   }
   progress.sections = data.sections
+  progress.questions = data.questions
   save()
   return true
 }

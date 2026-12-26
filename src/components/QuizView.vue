@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onUnmounted, ref } from 'vue'
 import { lt, t } from '../i18n'
-import { recordResult, saveLastSection } from '../progress'
+import { recordAnswer, recordResult, saveLastSection } from '../progress'
 import { loadCourseIndex, loadSection } from '../quiz/loader'
 import { applyUSIMove } from '../quiz/moves'
 import type { Question, Section } from '../quiz/types'
@@ -95,6 +95,9 @@ function judge(correct: boolean) {
   status.value = correct ? 'correct' : 'incorrect'
   if (correct) {
     correctCount.value++
+  }
+  if (question.value) {
+    recordAnswer(question.value.id, correct)
   }
 }
 

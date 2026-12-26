@@ -1,4 +1,5 @@
 // public/quizzes 以下のクイズデータを検証する
+import { randomBytes } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Position } from 'tsshogi'
@@ -80,6 +81,7 @@ function apply(where, position, usi) {
 const index = readJSON('index')
 const courseIds = new Set()
 const sectionIds = new Set()
+const questionIds = new Set()
 for (const course of index.courses) {
   if (!course.id || courseIds.has(course.id)) errors.push(`missing or duplicate course id: ${course.id}`)
   courseIds.add(course.id)
@@ -102,6 +104,12 @@ for (const summary of index.courses.flatMap((c) => c.sections ?? [])) {
   }
   section.questions.forEach((q, i) => {
     const w = `${s}[${i}]`
+    if (typeof q.id !== 'string' || !/^[0-9a-f]{8}$/.test(q.id)) {
+      errors.push(`${w}: missing or invalid id (unused id: ${randomBytes(4).toString('hex')})`)
+    } else if (questionIds.has(q.id)) {
+      errors.push(`${w}: duplicate id: ${q.id} (unused id: ${randomBytes(4).toString('hex')})`)
+    }
+    questionIds.add(q.id)
     checkText(`${w}.text`, q.text)
     switch (q.type) {
       case 'move': {
