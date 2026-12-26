@@ -311,9 +311,9 @@ function next() {
   margin: 4px 0;
 }
 .choices {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  /* 板の幅をいちばん長い選択肢に揃える */
+  display: grid;
+  justify-content: center;
   gap: 8px;
   margin: 8px 0;
 }
@@ -322,7 +322,7 @@ function next() {
 }
 /* 選択した選択肢は解答後も分かるように強調する */
 .choices button.chosen {
-  background-color: var(--yamabuki);
+  background-color: var(--keyaki);
   opacity: 1;
 }
 .panel button {
@@ -400,7 +400,7 @@ function next() {
     line-height: 1.45;
   }
   .with-board .choices {
-    flex-direction: row;
+    display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 0 4px;

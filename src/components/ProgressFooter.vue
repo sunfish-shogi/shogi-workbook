@@ -56,20 +56,6 @@ async function onImport(event: Event) {
 }
 .file-button {
   position: relative;
-  border: 2px solid var(--ink);
-  border-radius: 999px;
-  background-color: var(--washi);
-  box-shadow: 2px 2px 0 var(--ink);
-  font-weight: bold;
-  line-height: 1.4;
-  cursor: pointer;
-}
-.file-button:hover {
-  background-color: #fffaf0;
-}
-.file-button:focus-within {
-  outline: 3px solid var(--asagi);
-  outline-offset: 2px;
 }
 .file-button input {
   position: absolute;

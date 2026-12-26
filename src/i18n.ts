@@ -15,6 +15,7 @@ const messages = {
     cleared: '合格',
     notCleared: '不合格',
     best: '最高 {correct}/{total}',
+    volume: '巻{n}',
     loading: '読み込み中...',
     loadError: '読み込みに失敗しました',
     exportProgress: '進捗をエクスポート',
@@ -48,6 +49,7 @@ const messages = {
     cleared: 'Cleared',
     notCleared: 'Not cleared',
     best: 'Best {correct}/{total}',
+    volume: 'Vol. {n}',
     loading: 'Loading...',
     loadError: 'Failed to load',
     exportProgress: 'Export progress',
@@ -128,6 +130,18 @@ function format(template: string, params?: Record<string, string | number>): str
 /** UI 文言を取得する */
 export function t(key: MessageKey, params?: Record<string, string | number>): string {
   return format(messages[language.value][key], params)
+}
+
+/** 1〜99 を漢数字にする */
+function kanjiNumber(n: number): string {
+  const digits = '〇一二三四五六七八九'
+  const tens = Math.floor(n / 10)
+  return (tens > 1 ? digits[tens] : '') + (tens > 0 ? '十' : '') + (n % 10 ? digits[n % 10] : '')
+}
+
+/** セクションの巻数 (日本語では「巻十七」のように漢数字で表す) */
+export function volume(n: number): string {
+  return t('volume', { n: language.value === 'ja' ? kanjiNumber(n) : n })
 }
 
 /** クイズデータなどの多言語テキストから現在の言語の文言を取得する */

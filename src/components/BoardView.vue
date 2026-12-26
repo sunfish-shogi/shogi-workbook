@@ -260,7 +260,6 @@ const turnStyle = computed(() => {
   return {
     ...rect(p.x, p.y, turnLabel.width, turnLabel.height),
     'font-size': fontSize(turnLabel.fontSize),
-    'border-radius': fontSize(turnLabel.height * 0.4),
   }
 })
 
@@ -491,9 +490,10 @@ function choosePromotion(move: Move) {
   display: flex;
   justify-content: center;
   align-items: center;
-  border: 2px solid var(--ink);
+  border: 1px solid var(--ink);
   color: var(--washi);
-  background-color: var(--asagi);
+  background-color: var(--kurumi);
+  background-image: var(--wood-grain);
   font-weight: bold;
   overflow: hidden;
 }
