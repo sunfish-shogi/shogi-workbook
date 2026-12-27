@@ -1,0 +1,92 @@
+{
+  "id": "dragon-one-gap",
+  "title": {
+    "ja": "一間竜",
+    "en": "Dragon One Square Away"
+  },
+  "passing": {
+    "minCorrect": 4
+  },
+  "questions": [
+    {
+      "id": "5479332a",
+      "type": "move",
+      "text": {
+        "ja": "竜が玉から1マス空けて迫る形を「一間竜（いっけんりゅう）」といいます。竜の利きを生かして、金で詰ましましょう。",
+        "en": "A dragon bearing down on the king from one square away is called \"ikken-ryū\". Use its reach and checkmate with your gold."
+      },
+      "sfen": "6+Rnk/9/5pp1p/7p1/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*2b"
+      ],
+      "explanation": {
+        "ja": "正解は2二です。竜は斜めにも1マス利くので、3一の竜が2二の金を支えています。一間竜は、この斜めの利きが強力です。",
+        "en": "2-2. A dragon also reaches one square diagonally, so the dragon on 3-1 supports the gold. That diagonal reach is what makes this shape so strong."
+      }
+    },
+    {
+      "id": "82d020a3",
+      "type": "move",
+      "text": {
+        "ja": "相手の銀が、竜の王手を防いでいます。金で詰ましましょう。",
+        "en": "White’s silver is blocking the dragon’s check. Checkmate with your gold."
+      },
+      "sfen": "5+Rskl/9/4pp1pP/6p2/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*3b"
+      ],
+      "explanation": {
+        "ja": "正解は3二です。3一の銀は、動くと玉が竜に取られるので、金を取れません。間の駒が動けないのも、一間竜の強みです。",
+        "en": "3-2. The silver on 3-1 cannot take the gold, because moving it would expose the king to the dragon. This pin is another strength of the shape."
+      }
+    },
+    {
+      "id": "7deef912",
+      "type": "move",
+      "text": {
+        "ja": "今度は、持ち駒が銀です。1手で詰ましましょう。",
+        "en": "This time you have a silver in hand. Checkmate in one move."
+      },
+      "sfen": "6+Rgk/8l/5pppp/9/9/9/9/9/9 b S 1",
+      "answers": [
+        "S*2b"
+      ],
+      "explanation": {
+        "ja": "正解は2二です。竜が銀を支えています。2一の金は、動くと玉が竜に取られるので、銀を取れません。",
+        "en": "2-2, supported by the dragon. The gold on 2-1 cannot take the silver, because moving it would expose the king to the dragon."
+      }
+    },
+    {
+      "id": "39aebdb1",
+      "type": "move",
+      "text": {
+        "ja": "持ち駒がなくても詰ますことができます。盤の上の駒を動かして、1手で詰ましましょう。",
+        "en": "You can checkmate even with nothing in hand. Move a piece on the board and checkmate in one move."
+      },
+      "sfen": "6+Rsk/9/5pnPp/9/9/9/9/9/9 b - 1",
+      "answers": [
+        "2c2b+"
+      ],
+      "explanation": {
+        "ja": "正解は、2三の歩を2二へ進めて成る手です。「と金」は金と同じ動きなので、2二に金を打つのと同じ詰みになります。",
+        "en": "Push the pawn from 2-3 to 2-2 and promote. A promoted pawn moves like a gold, so this is the same mate as dropping a gold on 2-2."
+      }
+    },
+    {
+      "id": "46da2fac",
+      "type": "move",
+      "text": {
+        "ja": "竜が縦から迫る一間竜です。盤の上の駒を動かして、1手で詰ましましょう。",
+        "en": "Here the dragon bears down along the file. Move a piece on the board and checkmate in one move."
+      },
+      "sfen": "5gsnl/8k/5pp1g/8+R/6N2/9/9/9/9 b - 1",
+      "answers": [
+        "3e2c+"
+      ],
+      "explanation": {
+        "ja": "正解は、桂馬を2三へ跳ねて成る手です。1四の竜が支えています。1三の金は、動くと玉が竜に取られるので、取り返せません。",
+        "en": "Jump the knight to 2-3 and promote. The dragon on 1-4 supports it, and the gold on 1-3 cannot take it without exposing the king."
+      }
+    }
+  ]
+}

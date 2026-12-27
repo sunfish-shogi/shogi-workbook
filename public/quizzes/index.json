@@ -257,6 +257,20 @@
             "ja": "金の打ち場所",
             "en": "Where to Drop the Gold"
           }
+        },
+        {
+          "id": "silver-mates",
+          "title": {
+            "ja": "銀で詰ます",
+            "en": "Checkmating with a Silver"
+          }
+        },
+        {
+          "id": "dragon-one-gap",
+          "title": {
+            "ja": "一間竜",
+            "en": "Dragon One Square Away"
+          }
         }
       ]
     }
