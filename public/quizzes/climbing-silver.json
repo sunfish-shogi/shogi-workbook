@@ -12,8 +12,8 @@
       "id": "af44f964",
       "type": "sequence",
       "text": {
-        "ja": "歩の交換が終わりました。次は銀の出番です。3八、2七と上がり、さらに2手で2五まで進めて、飛車の応援に送りましょう。",
-        "en": "The pawn trade is over. Now send your silver to help the rook: up to 3-8 and 2-7, then on to 2-5 in two more moves."
+        "ja": "歩の交換が終わりました。次は銀の出番です。3八、2七、2六、2五と進めて、飛車の応援に送りましょう。",
+        "en": "The pawn trade is over. Now send your silver to help the rook: 3-8, 2-7, 2-6, then 2-5."
       },
       "sfen": "ln1gk1snl/1r1s2gb1/p1ppppppp/9/1p7/9/PPPPPPP1P/1BG4R1/LNS1KGSNL b P 1",
       "steps": [
@@ -31,23 +31,23 @@
         },
         {
           "answers": [
-            "2g3f",
             "2g2f",
+            "2g3f",
             "2g1f"
           ],
           "reply": "6b6c"
         },
         {
           "answers": [
-            "3f2e",
             "2f2e",
+            "3f2e",
             "1f2e"
           ]
         }
       ],
       "explanation": {
-        "ja": "銀を飛車の前まで進める攻めが「棒銀」です。2七からは、3六、2六、1六のどこを通っても2五へ進めます。",
-        "en": "Bringing the silver up in front of the rook is called Climbing Silver. From 2-7 it can reach 2-5 through 3-6, 2-6 or 1-6."
+        "ja": "銀を飛車の前まで進める攻めが「棒銀」です。攻めの駒が、飛車と銀の2枚になりました。",
+        "en": "Bringing the silver up in front of the rook is called Climbing Silver. You now have two attackers, the rook and the silver."
       }
     },
     {
