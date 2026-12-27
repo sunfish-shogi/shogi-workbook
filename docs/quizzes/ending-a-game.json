@@ -12,7 +12,7 @@
       "id": "14bfb6c7",
       "type": "move",
       "text": {
-        "ja": "対局は大詰めです。竜を動かして、相手の玉を詰ませましょう。",
+        "ja": "対局は大詰めです。竜を動かして、相手の玉を詰ましましょう。",
         "en": "The game is almost over. Move your dragon to checkmate the opponent's king."
       },
       "sfen": "7nl/8k/6S2/9/9/9/9/7+R1/9 b - 1",
@@ -163,7 +163,7 @@
       "id": "8ea769eb",
       "type": "choice",
       "text": {
-        "ja": "おたがいの玉が敵陣に入り、どちらも詰ませる見込みがなくなりました。どうなるでしょう。",
+        "ja": "おたがいの玉が敵陣に入り、どちらも詰ます見込みがなくなりました。どうなるでしょう。",
         "en": "Both kings have reached the opponent's side, and neither can be checkmated. What happens?"
       },
       "sfen": "7+R1/3K5/2G2+B3/9/9/9/3+b2g2/5k3/1+r7 b - 1",

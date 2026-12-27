@@ -12,7 +12,7 @@
       "id": "002353f6",
       "type": "move",
       "text": {
-        "ja": "玉の頭には相手の歩がいて、金を打てません。ほかの場所に打って、1手で詰ませましょう。",
+        "ja": "玉の頭には相手の歩がいて、金を打てません。ほかの場所に打って、1手で詰ましましょう。",
         "en": "White’s own pawn stands in front of the king, so you cannot drop a gold there. Find another square and checkmate in one move."
       },
       "sfen": "5g1nl/8k/5pS1p/9/9/9/9/9/9 b G 1",
@@ -28,7 +28,7 @@
       "id": "1a5e8880",
       "type": "move",
       "text": {
-        "ja": "玉がすみに囲われています。桂馬の利きを生かして、1手で詰ませましょう。",
+        "ja": "玉がすみに囲われています。桂馬の利きを生かして、1手で詰ましましょう。",
         "en": "The king is tucked into the corner. Use your knight’s reach to checkmate in one move."
       },
       "sfen": "8k/5g1sl/4p1Npp/9/9/9/9/9/9 b G 1",
@@ -44,7 +44,7 @@
       "id": "04a3e39a",
       "type": "move",
       "text": {
-        "ja": "玉の頭の4二は、相手の金と銀が守っています。竜の利きを生かして、1手で詰ませましょう。",
+        "ja": "玉の頭の4二は、相手の金と銀が守っています。竜の利きを生かして、1手で詰ましましょう。",
         "en": "The square in front of the king, 4-2, is guarded by a gold and a silver. Use your dragon’s reach to checkmate in one move."
       },
       "sfen": "3s1ksnl/6g2/2pp+R1ppp/9/9/9/9/9/9 b G 1",
@@ -60,7 +60,7 @@
       "id": "5773ddc4",
       "type": "move",
       "text": {
-        "ja": "玉の頭の1三は空いていますが、打つと取られてしまいます。取られない場所に打って、1手で詰ませましょう。",
+        "ja": "玉の頭の1三は空いていますが、打つと取られてしまいます。取られない場所に打って、1手で詰ましましょう。",
         "en": "The square in front of the king, 1-3, is empty, but a gold there would be taken. Find a safe square and checkmate in one move."
       },
       "sfen": "5gsnl/8k/5pp2/7Pp/9/9/9/9/9 b G 1",
@@ -68,7 +68,7 @@
         "G*2c"
       ],
       "explanation": {
-        "ja": "正解は2三です。1三は2一の桂馬が守っています。金は斜め前にも利くので、玉の斜めからでも詰ませられます。",
+        "ja": "正解は2三です。1三は2一の桂馬が守っています。金は斜め前にも利くので、玉の斜めからでも詰ますことができます。",
         "en": "2-3. The knight on 2-1 guards 1-3. A gold also attacks diagonally forward, so it can checkmate from an angle."
       }
     },
@@ -76,7 +76,7 @@
       "id": "eba33811",
       "type": "move",
       "text": {
-        "ja": "今度は、玉が三段目まで出てきています。竜の利きを生かして、1手で詰ませましょう。",
+        "ja": "今度は、玉が三段目まで出てきています。竜の利きを生かして、1手で詰ましましょう。",
         "en": "This time the king has come out to the third rank. Use your dragon’s reach to checkmate in one move."
       },
       "sfen": "7n1/4+R4/5p1pk/6p1p/7P1/9/9/9/9 b G 1",

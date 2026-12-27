@@ -12,7 +12,7 @@
       "id": "c59a5cba",
       "type": "move",
       "text": {
-        "ja": "玉の頭に打つ金が「頭金」です。歩に支えてもらって、1手で詰ませましょう。",
+        "ja": "玉の頭に打つ金が「頭金」です。歩に支えてもらって、1手で詰ましましょう。",
         "en": "A gold dropped right in front of the king is called \"atama-kin\". Use the pawn’s support to checkmate in one move."
       },
       "sfen": "5g1kl/9/5pnPp/9/9/9/9/9/9 b G 1",
@@ -28,7 +28,7 @@
       "id": "c5796b22",
       "type": "move",
       "text": {
-        "ja": "今度は銀が支えになります。1手で詰ませましょう。",
+        "ja": "今度は銀が支えになります。1手で詰ましましょう。",
         "en": "This time a silver gives support. Checkmate in one move."
       },
       "sfen": "6knl/4g4/5pSpp/4p4/9/9/9/9/9 b G 1",
@@ -44,7 +44,7 @@
       "id": "683db0a1",
       "type": "move",
       "text": {
-        "ja": "支えになる駒は、少し離れたところにいます。どこに利いているかを見て、1手で詰ませましょう。",
+        "ja": "支えになる駒は、少し離れたところにいます。どこに利いているかを見て、1手で詰ましましょう。",
         "en": "The supporting piece is a little farther away. See which squares it reaches, and checkmate in one move."
       },
       "sfen": "5gsnl/7k1/5p3/6p1p/6N2/9/9/9/9 b G 1",
@@ -60,7 +60,7 @@
       "id": "6b4ea96b",
       "type": "move",
       "text": {
-        "ja": "さらに遠くから支えている駒があります。1手で詰ませましょう。",
+        "ja": "さらに遠くから支えている駒があります。1手で詰ましましょう。",
         "en": "Now the support comes from even farther away. Checkmate in one move."
       },
       "sfen": "3g1k1nl/7s1/2pp3pp/4p1p2/2B6/9/9/9/9 b G 1",
@@ -76,7 +76,7 @@
       "id": "f03cfe46",
       "type": "move",
       "text": {
-        "ja": "棒銀で攻めこんだあとのような形です。仕上げの一手で詰ませましょう。",
+        "ja": "棒銀で攻めこんだあとのような形です。仕上げの一手で詰ましましょう。",
         "en": "This looks like the end of a Climbing Silver attack. Finish it with checkmate in one move."
       },
       "sfen": "6snl/4g2k1/8p/5ppS1/9/9/9/9/9 b G 1",
