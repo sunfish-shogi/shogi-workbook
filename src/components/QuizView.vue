@@ -306,6 +306,7 @@ function next() {
   min-height: 0;
   min-width: 0;
   container-type: size;
+  isolation: isolate; /* 盤の中の z-index が、重ねて表示する結果より手前に出ないようにする */
   display: flex;
   justify-content: center;
 }
@@ -435,23 +436,45 @@ function next() {
     min-width: 0;
     padding: 4px 14px;
   }
+  /* 解答の前後で盤の大きさが変わらないように、結果は画面の下部に重ねて表示する */
   .with-board .feedback {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 10;
     display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
+    /* 盤をなるべく隠さないように、解説の右に朱印とボタンを縦に並べて高さを抑える */
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: 1fr auto;
     gap: 4px 10px;
-    margin: 4px 0 0;
+    margin: 0;
+    padding: 8px max(10px, calc(50% - 320px)) calc(8px + env(safe-area-inset-bottom));
+    border-top: 4px double var(--ink);
+    background-color: var(--washi);
+    box-shadow: 0 -3px 8px rgba(59, 47, 42, 0.25);
   }
   .with-board .judge {
-    font-size: 0.95em;
+    grid-column: 2;
+    grid-row: 1;
+    place-self: center;
+    font-size: 0.9em;
   }
   .with-board .explanation {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    align-self: center;
+    max-width: none;
     padding: 4px 10px;
     font-size: 0.9em;
     line-height: 1.45;
   }
   .with-board .feedback button {
-    grid-column: 1 / -1;
+    grid-column: 2;
+    grid-row: 2;
     justify-self: center;
+    margin: 0 0 4px;
+    padding: 4px 14px;
   }
 }
 </style>
