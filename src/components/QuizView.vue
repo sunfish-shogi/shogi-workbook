@@ -300,6 +300,7 @@ function next() {
   margin: 4px auto 8px;
   max-width: 32em;
   font-weight: bold;
+  text-align: left;
 }
 .board-area {
   grid-area: board;
@@ -420,7 +421,7 @@ function next() {
     grid-template-rows: auto minmax(min(320px, 60dvh), 1fr) auto;
   }
   .with-board .text {
-    margin-bottom: 4px;
+    margin-bottom: 12px;
     padding: 4px 12px;
     font-size: 0.95em;
     line-height: 1.45;

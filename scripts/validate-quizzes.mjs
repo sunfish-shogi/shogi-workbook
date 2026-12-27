@@ -78,6 +78,11 @@ function apply(where, position, usi) {
   return true
 }
 
+function isPlayable(position, usi) {
+  const move = position.createMoveByUSI(usi)
+  return !!move && position.isValidMove(move)
+}
+
 const index = readJSON('index')
 const courseIds = new Set()
 const sectionIds = new Set()
@@ -123,13 +128,32 @@ for (const summary of index.courses.flatMap((c) => c.sections ?? [])) {
         const position = parse(w, q.sfen)
         if (!position) break
         if (!q.steps?.length) errors.push(`${w}: no steps`)
+        // 正解が複数ある手番では局面が枝分かれするため、到達しうる全ての局面をたどる
+        let positions = [position]
         q.steps.forEach((step, j) => {
-          if (!step.answers?.length) errors.push(`${w}.steps[${j}]: no answers`)
-          for (const usi of step.answers.slice(1)) apply(`${w}.steps[${j}]`, position.clone(), usi)
-          if (!apply(`${w}.steps[${j}]`, position, step.answers[0])) return
-          if (step.reply && j + 1 < q.steps.length) apply(`${w}.steps[${j}].reply`, position, step.reply)
-          if (step.reply && j + 1 === q.steps.length) errors.push(`${w}: reply on last step`)
-          if (!step.reply && j + 1 < q.steps.length) errors.push(`${w}.steps[${j}]: missing reply`)
+          const sw = `${w}.steps[${j}]`
+          const last = j + 1 === q.steps.length
+          if (!positions.length) return
+          if (!step.answers?.length) {
+            errors.push(`${sw}: no answers`)
+            positions = []
+            return
+          }
+          const usable = new Set()
+          const nexts = []
+          for (const pos of positions) {
+            const answers = step.answers.filter((usi) => isPlayable(pos, usi))
+            if (!answers.length) errors.push(`${sw}: no legal answer: ${pos.sfen}`)
+            for (const usi of answers) {
+              usable.add(usi)
+              const next = pos.clone()
+              if (apply(sw, next, usi)) nexts.push(next)
+            }
+          }
+          for (const usi of step.answers) if (!usable.has(usi)) errors.push(`${sw}: illegal move: ${usi}`)
+          if (last && step.reply) errors.push(`${w}: reply on last step`)
+          if (!last && !step.reply) errors.push(`${sw}: missing reply`)
+          positions = !last && step.reply ? nexts.filter((pos) => apply(`${sw}.reply`, pos, step.reply)) : nexts
         })
         break
       }

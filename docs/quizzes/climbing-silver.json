@@ -1,0 +1,137 @@
+{
+  "id": "climbing-silver",
+  "title": {
+    "ja": "棒銀で攻める",
+    "en": "Attacking with the Silver"
+  },
+  "passing": {
+    "minCorrect": 4
+  },
+  "questions": [
+    {
+      "id": "af44f964",
+      "type": "sequence",
+      "text": {
+        "ja": "歩の交換が終わりました。次は銀の出番です。3八、2七、2六、2五と進めて、飛車の応援に送りましょう。",
+        "en": "The pawn trade is over. Now send your silver to help the rook: 3-8, 2-7, 2-6, then 2-5."
+      },
+      "sfen": "ln1gk1snl/1r1s2gb1/p1ppppppp/9/1p7/9/PPPPPPP1P/1BG4R1/LNS1KGSNL b P 1",
+      "steps": [
+        {
+          "answers": [
+            "3i3h"
+          ],
+          "reply": "6a5b"
+        },
+        {
+          "answers": [
+            "3h2g"
+          ],
+          "reply": "6c6d"
+        },
+        {
+          "answers": [
+            "2g2f",
+            "2g3f",
+            "2g1f"
+          ],
+          "reply": "6b6c"
+        },
+        {
+          "answers": [
+            "2f2e",
+            "3f2e",
+            "1f2e"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "銀を飛車の前まで進める攻めが「棒銀」です。攻めの駒が、飛車と銀の2枚になりました。",
+        "en": "Bringing the silver up in front of the rook is called Climbing Silver. You now have two attackers, the rook and the silver."
+      }
+    },
+    {
+      "id": "13030252",
+      "type": "choice",
+      "text": {
+        "ja": "銀が2五まで来ました。2筋を攻める次の一手は、どちらがよいでしょう。",
+        "en": "Your silver is on 2-5. Which move is the better way to attack on the 2-file?"
+      },
+      "sfen": "ln2k1snl/1r2g1gb1/p1p1ppppp/3ps4/1p5S1/9/PPPPPPP1P/1BG4R1/LNS1KG1NL b P 1",
+      "choices": [
+        {
+          "ja": "銀を2四へ進める",
+          "en": "Move the silver to 2-4"
+        },
+        {
+          "ja": "歩を2四へ打つ",
+          "en": "Drop a pawn on 2-4"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「歩を2四へ打つ」です。銀が先に進むと、2三の歩と交換になって大損です。交換で手に入れた歩が役に立ちます。",
+        "en": "Drop a pawn. If the silver goes first, you lose it for just a pawn. The pawn you gained in the trade comes in handy."
+      }
+    },
+    {
+      "id": "f9c48db9",
+      "type": "sequence",
+      "text": {
+        "ja": "2四に歩を打ち、取られたら銀で取り返しましょう。",
+        "en": "Drop a pawn on 2-4, and take back with the silver when it is captured."
+      },
+      "sfen": "ln2k1snl/1r2g1gb1/p1p1ppppp/3ps4/1p5S1/9/PPPPPPP1P/1BG4R1/LNS1KG1NL b P 1",
+      "steps": [
+        {
+          "answers": [
+            "P*2d"
+          ],
+          "reply": "2c2d"
+        },
+        {
+          "answers": [
+            "2e2d"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "相手の歩がいなくなり、銀が敵陣の目の前まで来ました。2三への攻めは、銀と飛車の2枚です。",
+        "en": "White’s pawn is gone and your silver is at the edge of White’s camp. The silver and rook both attack 2-3."
+      }
+    },
+    {
+      "id": "c1082042",
+      "type": "move",
+      "text": {
+        "ja": "相手は歩を突いて、角の逃げ道を作りました。銀を2三へ進めて、敵陣に入りましょう。",
+        "en": "White pushed a pawn to give the bishop an exit. Enter White’s camp with your silver on 2-3."
+      },
+      "sfen": "ln2k1snl/1r2g1gb1/p1p1pp2p/3ps1pS1/1p7/9/PPPPPPP1P/1BG4R1/LNS1KG1NL b Pp 1",
+      "answers": [
+        "2d2c+",
+        "2d2c"
+      ],
+      "explanation": {
+        "ja": "棒銀の成功です。銀は成っても成らなくても正解です。角と金の両方をねらっています。",
+        "en": "Your Climbing Silver works. Promoting or not are both correct. The silver attacks the bishop and the gold at once."
+      }
+    },
+    {
+      "id": "b7d9dc03",
+      "type": "move",
+      "text": {
+        "ja": "相手が、2三の銀を金で取りました。飛車で取り返して、突破しましょう。",
+        "en": "White took your silver on 2-3 with the gold. Take back with the rook and break through."
+      },
+      "sfen": "ln2k1snl/1r2g2b1/p1p1pp1gp/3ps1p2/1p7/9/PPPPPPP1P/1BG4R1/LNS1KG1NL b Psp 1",
+      "answers": [
+        "2h2c+"
+      ],
+      "explanation": {
+        "ja": "銀と金の交換になり、竜もできました。攻め2枚に受け1枚だったので、破ることができました。",
+        "en": "You traded a silver for a gold and made a dragon. Two attackers against one defender: that is why it worked."
+      }
+    }
+  ]
+}

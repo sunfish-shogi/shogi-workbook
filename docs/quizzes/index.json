@@ -185,6 +185,57 @@
           }
         }
       ]
+    },
+    {
+      "id": "first-climbing-silver",
+      "title": {
+        "ja": "はじめての棒銀戦法",
+        "en": "Your First Climbing Silver"
+      },
+      "sections": [
+        {
+          "id": "rook-pawn-advance",
+          "title": {
+            "ja": "飛車先を伸ばす",
+            "en": "Pushing the Rook’s Pawn"
+          }
+        },
+        {
+          "id": "rook-pawn-defense",
+          "title": {
+            "ja": "飛車先を守る",
+            "en": "Guarding Against the Rook"
+          }
+        },
+        {
+          "id": "rook-pawn-exchange",
+          "title": {
+            "ja": "飛車先を交換する",
+            "en": "Trading the Rook’s Pawn"
+          }
+        },
+        {
+          "id": "climbing-silver",
+          "title": {
+            "ja": "棒銀で攻める",
+            "en": "Attacking with the Silver"
+          }
+        },
+        {
+          "id": "silver-battle",
+          "title": {
+            "ja": "棒銀の攻防",
+            "en": "Climbing Silver Battles"
+          }
+        },
+        {
+          "id": "climbing-silver-review",
+          "title": {
+            "ja": "総まとめ",
+            "en": "Climbing Silver Review"
+          }
+        }
+      ]
     }
   ]
 }

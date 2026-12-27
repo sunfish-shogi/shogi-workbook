@@ -1,0 +1,93 @@
+{
+  "id": "silver-battle",
+  "title": {
+    "ja": "棒銀の攻防",
+    "en": "Climbing Silver Battles"
+  },
+  "passing": {
+    "minCorrect": 2
+  },
+  "questions": [
+    {
+      "id": "9486742e",
+      "type": "sequence",
+      "text": {
+        "ja": "1五の銀を、2四を守る角にぶつけていきましょう。2四に歩を打ち、銀、飛車の順に取り返しましょう。歩を打たれたら、飛車を引きます。",
+        "en": "Take your silver on 1-5 into the bishop that guards 2-4. Drop a pawn on 2-4, then recapture there with the silver and the rook in turn. When White drops a pawn, pull the rook back."
+      },
+      "sfen": "ln1gk2nl/1r1s2g2/p1pppsbpp/1p3pp2/8S/9/PPPPPPP1P/1BG4R1/LNS1KG1NL b P 1",
+      "steps": [
+        {
+          "answers": [
+            "P*2d"
+          ],
+          "reply": "2c2d"
+        },
+        {
+          "answers": [
+            "1e2d"
+          ],
+          "reply": "3c2d"
+        },
+        {
+          "answers": [
+            "2h2d"
+          ],
+          "reply": "P*2c"
+        },
+        {
+          "answers": [
+            "2d2h",
+            "2d2f",
+            "2d2g",
+            "2d2e"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "銀を渡して、角を手に入れました。破れなくても、こうして駒の交換で得をできます。",
+        "en": "You gave up a silver and got a bishop. Even without breaking through, you can gain from a trade like this."
+      }
+    },
+    {
+      "id": "d777c44f",
+      "type": "choice",
+      "text": {
+        "ja": "攻めが一段落しました。自分は銀を渡して、角を取っています。駒の損得は、どうでしょう。",
+        "en": "The attack has settled. You gave up a silver and captured a bishop. Who gained from the trade?"
+      },
+      "sfen": "ln1gk2nl/1r1s2g2/p1ppps1pp/1p3pp2/9/9/PPPPPPP1P/1BG4R1/LNS1KG1NL w BPs 1",
+      "choices": [
+        {
+          "ja": "自分の得",
+          "en": "You did"
+        },
+        {
+          "ja": "相手の得",
+          "en": "White did"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は「自分の得」です。角は銀より強い駒です。攻めの銀と守りの角の交換なら、いつでも歓迎しましょう。",
+        "en": "You did. A bishop is stronger than a silver, so trading your attacking silver for a bishop is always welcome."
+      }
+    },
+    {
+      "id": "72494c22",
+      "type": "move",
+      "text": {
+        "ja": "今度は守る番です。相手の棒銀が、8五まで進んできました。6八の銀を上がって、8六を守りましょう。",
+        "en": "Now you defend. White’s Climbing Silver has reached 8-5. Move your silver up from 6-8 to guard 8-6."
+      },
+      "sfen": "ln1gk1snl/1r4gb1/p1ppppppp/9/1s7/2P6/PP1PPPP1P/1BGSGS1R1/LN2K2NL b Pp 1",
+      "answers": [
+        "6h7g"
+      ],
+      "explanation": {
+        "ja": "正解は7七です。銀が斜め前の8六に利いています。「銀には銀で対抗」と覚えましょう。",
+        "en": "7-7, where the silver guards 8-6 diagonally. Remember: meet a silver with a silver."
+      }
+    }
+  ]
+}

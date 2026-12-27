@@ -5,41 +5,15 @@
     "en": "Rook and Silver"
   },
   "passing": {
-    "minCorrect": 5
+    "minCorrect": 4
   },
   "questions": [
-    {
-      "id": "7ea64f78",
-      "type": "sequence",
-      "text": {
-        "ja": "飛車の前で銀をまっすぐ進める攻めを「棒銀（ぼうぎん）」といいます。銀を2六、2五と進めましょう。",
-        "en": "Marching your silver straight up in front of the rook is called \"Bōgin\" (Climbing Silver). Advance it to 2-6, then 2-5."
-      },
-      "sfen": "lnsgk1snl/1r4gb1/p1ppppppp/1p7/9/9/PPPPPPPSP/1BG4R1/LNS1KG1NL b P 1",
-      "steps": [
-        {
-          "answers": [
-            "2g2f"
-          ],
-          "reply": "8d8e"
-        },
-        {
-          "answers": [
-            "2f2e"
-          ]
-        }
-      ],
-      "explanation": {
-        "ja": "飛車1枚では破れないので、銀を応援に送ります。棒銀は、はじめて覚える攻めにぴったりです。",
-        "en": "The rook cannot break through alone, so the silver comes to help. Climbing Silver is an ideal first attack to learn."
-      }
-    },
     {
       "id": "b599d002",
       "type": "choice",
       "text": {
-        "ja": "銀が2五まで来ました。すぐに2四へ進むと、どうなるでしょう。",
-        "en": "Your silver has reached 2-5. What happens if it goes straight on to 2-4?"
+        "ja": "飛車の前へ銀を進める攻めを「棒銀（ぼうぎん）」といいます。銀が2五からすぐに2四へ進むと、どうなるでしょう。",
+        "en": "Bringing your silver up in front of the rook is called \"Bōgin\" (Climbing Silver). What happens if the silver on 2-5 goes straight on to 2-4?"
       },
       "sfen": "6snl/6gb1/6ppp/9/7S1/9/6P1P/7R1/9 b P 1",
       "choices": [
