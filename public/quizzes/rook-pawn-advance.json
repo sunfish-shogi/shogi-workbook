@@ -1,7 +1,7 @@
 {
   "id": "rook-pawn-advance",
   "title": {
-    "ja": "飛車の前の歩を伸ばす",
+    "ja": "飛車先を伸ばす",
     "en": "Pushing the Rook’s Pawn"
   },
   "passing": {

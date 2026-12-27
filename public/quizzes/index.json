@@ -196,7 +196,7 @@
         {
           "id": "rook-pawn-advance",
           "title": {
-            "ja": "飛車の前の歩を伸ばす",
+            "ja": "飛車先を伸ばす",
             "en": "Pushing the Rook’s Pawn"
           }
         },
@@ -210,7 +210,7 @@
         {
           "id": "rook-pawn-exchange",
           "title": {
-            "ja": "飛車先の歩を交換する",
+            "ja": "飛車先を交換する",
             "en": "Trading the Rook’s Pawn"
           }
         },
