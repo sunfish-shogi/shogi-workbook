@@ -1,0 +1,108 @@
+{
+  "id": "basic-checkmates-review",
+  "title": {
+    "ja": "総まとめ",
+    "en": "Basic Checkmates Review"
+  },
+  "passing": {
+    "minCorrect": 5
+  },
+  "questions": [
+    {
+      "id": "c1db575e",
+      "type": "move",
+      "text": {
+        "ja": "この章のまとめです。学んだ形を思い出しながら、1手で詰ましましょう。",
+        "en": "Time to review this course. Recall the shapes you have learned and checkmate in one move."
+      },
+      "sfen": "lnk2gsnl/4g4/ppPpppppp/9/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*7b"
+      ],
+      "explanation": {
+        "ja": "正解は7二です。7三の歩に支えられた「頭金」です。",
+        "en": "7-2, a gold in front of the king supported by the pawn on 7-3."
+      }
+    },
+    {
+      "id": "f6a3bb93",
+      "type": "move",
+      "text": {
+        "ja": "飛車の利きが、相手の陣地まで通っています。1手で詰ましましょう。",
+        "en": "Your rook reaches all the way into White’s camp. Checkmate in one move."
+      },
+      "sfen": "ln3gsnl/1sk6/ppp1ppppp/4b4/9/9/9/3R5/9 b G 1",
+      "answers": [
+        "G*6b"
+      ],
+      "explanation": {
+        "ja": "正解は6二です。玉の真横に打つ「腹金」で、6八の飛車が遠くから支えています。",
+        "en": "6-2, a gold right beside the king (hara-kin), supported from afar by the rook on 6-8."
+      }
+    },
+    {
+      "id": "30ea1dd8",
+      "type": "move",
+      "text": {
+        "ja": "持ち駒は金と銀です。どちらかを打って、1手で詰ましましょう。",
+        "en": "You have a gold and a silver in hand. Drop one of them to checkmate in one move."
+      },
+      "sfen": "l3+R4/ks7/pp1pp4/2p6/9/9/9/9/9 b GS 1",
+      "answers": [
+        "S*8a"
+      ],
+      "explanation": {
+        "ja": "正解は8一銀です。玉は斜め後ろにいるので、金では王手になりません。5一の竜が銀を支えています。",
+        "en": "A silver on 8-1. The king is diagonally behind that square, so a gold there would not give check. The dragon on 5-1 supports the silver."
+      }
+    },
+    {
+      "id": "7f2999dd",
+      "type": "move",
+      "text": {
+        "ja": "持ち駒はありません。盤の上の駒で、1手で詰ましましょう。",
+        "en": "You have nothing in hand. Use a piece on the board to checkmate in one move."
+      },
+      "sfen": "ln2sgsnl/5k3/ppppp1ppp/5P3/9/9/9/5R3/9 b - 1",
+      "answers": [
+        "4d4c+"
+      ],
+      "explanation": {
+        "ja": "正解は、4四の歩を4三へ進めて成る手です。「と金」は金と同じ動きなので、頭金と同じ詰みになります。4八の飛車が支えています。",
+        "en": "Push the pawn from 4-4 to 4-3 and promote. It moves like a gold, so this is the same as a gold in front of the king. The rook on 4-8 supports it."
+      }
+    },
+    {
+      "id": "dad96ea9",
+      "type": "move",
+      "text": {
+        "ja": "竜と玉の間には、相手の金がいます。1手で詰ましましょう。",
+        "en": "White’s gold stands between your dragon and the king. Checkmate in one move."
+      },
+      "sfen": "kn1sg4/g8/+Rpppp4/9/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*8b"
+      ],
+      "explanation": {
+        "ja": "正解は8二です。「一間竜」の形で、竜が金を支えています。9二の金は、動くと玉が竜に取られるので、8二の金を取れません。",
+        "en": "8-2. This is the dragon one square away. The dragon supports your gold, and White’s gold on 9-2 cannot take it without exposing the king."
+      }
+    },
+    {
+      "id": "5cbe7545",
+      "type": "move",
+      "text": {
+        "ja": "最後の問題です。竜の利きを生かして、1手で詰ましましょう。",
+        "en": "The last question. Use your dragon’s reach to checkmate in one move."
+      },
+      "sfen": "4+R4/lkg6/ppp1p4/9/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*8a"
+      ],
+      "explanation": {
+        "ja": "正解は8一です。玉の後ろから打つ「尻金」です。5一の竜が金を支えています。これで基本の詰みは卒業です。",
+        "en": "8-1, a gold dropped behind the king (shiri-kin), supported by the dragon on 5-1. You have finished Basic Checkmates!"
+      }
+    }
+  ]
+}

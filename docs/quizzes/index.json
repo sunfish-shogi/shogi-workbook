@@ -278,6 +278,13 @@
             "ja": "成って詰ます",
             "en": "Checkmating by Promotion"
           }
+        },
+        {
+          "id": "basic-checkmates-review",
+          "title": {
+            "ja": "総まとめ",
+            "en": "Basic Checkmates Review"
+          }
         }
       ]
     }
