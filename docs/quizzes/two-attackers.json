@@ -28,8 +28,8 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は銀です。強い飛車から行くと、金に取られて損をします。価値の低い駒から順に使いましょう。",
-        "en": "The silver. If the strong rook goes first, the gold takes it and you lose material. Start with the less valuable piece."
+        "ja": "正解は銀です。飛車から行くと飛車と金の交換になって損をします。価値の低い駒から順に使いましょう。",
+        "en": "The silver. If the rook goes first, you end up trading it for a gold, which is a loss. Start with the less valuable piece."
       }
     },
     {
@@ -79,8 +79,8 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「駒損をする」です。桂馬は金に、続く飛車は銀に取られ、攻めが続きません。攻めと受けが同じ枚数なら、突破できません。",
-        "en": "You lose material. The gold takes your knight, the silver takes your rook, and the attack is over. With equal numbers, you cannot break through."
+        "ja": "正解は「駒損をする」です。桂馬と飛車で順に取っても、どちらも取り返されて攻めが止まります。攻めと受けが同じ枚数なら、突破できません。",
+        "en": "You lose material. Your knight and then your rook are both recaptured, and the attack is over. With equal numbers, you cannot break through."
       }
     },
     {
