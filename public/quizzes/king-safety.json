@@ -94,26 +94,30 @@
       "id": "10de01db",
       "type": "sequence",
       "text": {
-        "ja": "囲いを、通して組みましょう。玉を6八、7八と動かし、最後に4九の金を5八へ寄せます。",
-        "en": "Build the whole castle: king to 6-8 and 7-8, then the gold on 4-9 to 5-8."
+        "ja": "囲いを、通して組みましょう。玉を7八へ移し、4九の金を5八へ寄せます。どちらから動かしてもかまいません。",
+        "en": "Build the whole castle: the king to 7-8 and the gold on 4-9 to 5-8. You may start with either piece."
       },
       "sfen": "lnsgkgsnl/5r1b1/ppppp2pp/5pp2/9/2P4P1/PP1PPPP1P/1B3S1R1/LNSGKG1NL b - 1",
       "steps": [
         {
           "answers": [
-            "5i6h"
+            "5i6h",
+            "4i5h"
           ],
           "reply": "5a6b"
         },
         {
           "answers": [
-            "6h7h"
+            "6h7h",
+            "4i5h",
+            "5i6h"
           ],
           "reply": "6b7b"
         },
         {
           "answers": [
-            "4i5h"
+            "4i5h",
+            "6h7h"
           ]
         }
       ],

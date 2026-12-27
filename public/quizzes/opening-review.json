@@ -91,19 +91,23 @@
       "steps": [
         {
           "answers": [
-            "5i6h"
+            "5i6h",
+            "4i5h"
           ],
           "reply": "5a6b"
         },
         {
           "answers": [
-            "6h7h"
+            "6h7h",
+            "4i5h",
+            "5i6h"
           ],
           "reply": "6b7b"
         },
         {
           "answers": [
-            "4i5h"
+            "4i5h",
+            "6h7h"
           ]
         }
       ],
