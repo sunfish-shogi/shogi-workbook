@@ -66,34 +66,18 @@
     },
     {
       "id": "a0b5383d",
-      "type": "sequence",
+      "type": "move",
       "text": {
-        "ja": "相手が棒銀で来そうです。7九の銀を6八へ上がり、4九の金を5八へ寄せ、相手の銀が8五へ来たら銀で受けましょう。",
-        "en": "White seems to be planning a Climbing Silver. Move the silver on 7-9 to 6-8 and the gold on 4-9 to 5-8. When White’s silver reaches 8-5, meet it with your silver."
+        "ja": "相手が棒銀で攻めてきました。こちらも銀を使って、受け止めましょう。",
+        "en": "White is attacking with a Climbing Silver. Use your own silver to stop it."
       },
-      "sfen": "ln1gk1snl/1r4gb1/psppppppp/9/9/2P6/PP1PPPP1P/1BG2S1R1/LNS1KG1NL b Pp 1",
-      "steps": [
-        {
-          "answers": [
-            "7i6h"
-          ],
-          "reply": "8c7d"
-        },
-        {
-          "answers": [
-            "4i5h"
-          ],
-          "reply": "7d8e"
-        },
-        {
-          "answers": [
-            "6h7g"
-          ]
-        }
+      "sfen": "ln1gk1snl/1r4gb1/p1ppppppp/9/1s7/2P6/PP1PPPP1P/1BGSGS1R1/LN2K2NL b Pp 1",
+      "answers": [
+        "6h7g"
       ],
       "explanation": {
-        "ja": "7七の銀が、8六を守っています。相手の攻めに合わせて、守りの駒を増やせました。",
-        "en": "Your silver on 7-7 guards 8-6. You added a defender just in time to meet the attack."
+        "ja": "正解は7七です。銀には銀で対抗します。8六への攻めを、しっかり受け止められます。",
+        "en": "7-7. Meet a silver with a silver, and the attack on 8-6 is under control."
       }
     },
     {
@@ -185,8 +169,8 @@
       "id": "b3eebf3c",
       "type": "sequence",
       "text": {
-        "ja": "仕上げの棒銀です。銀を3八、2七、3六、2五と進め、2四に歩を打って銀で取り返し、2三へ攻めこみましょう。",
-        "en": "The final Climbing Silver. Bring the silver to 3-8, 2-7, 3-6 and 2-5, drop a pawn on 2-4, take back with the silver, and enter on 2-3."
+        "ja": "仕上げの棒銀です。銀を3八、2七と上がって、2五まで進めます。2四に歩を打って銀で取り返し、2三へ攻めこみましょう。",
+        "en": "The final Climbing Silver. Bring the silver up to 3-8 and 2-7, then on to 2-5. Drop a pawn on 2-4, take back with the silver, and enter on 2-3."
       },
       "sfen": "ln1gk1snl/1r1s2gb1/p1ppppppp/9/1p7/9/PPPPPPP1P/1BG4R1/LNS1KGSNL b P 1",
       "steps": [
@@ -204,13 +188,17 @@
         },
         {
           "answers": [
-            "2g3f"
+            "2g3f",
+            "2g2f",
+            "2g1f"
           ],
           "reply": "6b6c"
         },
         {
           "answers": [
-            "3f2e"
+            "3f2e",
+            "2f2e",
+            "1f2e"
           ],
           "reply": "6c5d"
         },

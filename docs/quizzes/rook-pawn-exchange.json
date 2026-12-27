@@ -5,7 +5,7 @@
     "en": "Trading the Rook’s Pawn"
   },
   "passing": {
-    "minCorrect": 4
+    "minCorrect": 3
   },
   "questions": [
     {
@@ -20,8 +20,8 @@
         "2e2d"
       ],
       "explanation": {
-        "ja": "正解は2四です。破れなくても、歩を交換するだけで得があります。どんな得かは、このあと見ていきましょう。",
-        "en": "2-4. You cannot break through yet, but trading pawns has benefits of its own. Let’s see what they are."
+        "ja": "正解は2四です。破れなくても、歩を交換すれば、好きなところに打てる歩が手に入ります。",
+        "en": "2-4. Even if you cannot break through yet, the trade gives you a pawn you can drop wherever you need it."
       }
     },
     {
@@ -55,32 +55,8 @@
         "2d2e"
       ],
       "explanation": {
-        "ja": "2筋をまっすぐ下がれば正解です。ふつうは2八か2六へ引きます。2八なら守りに強く、2六なら横にもよく利きます。",
-        "en": "Any retreat straight down the 2-file is correct. Usually it goes to 2-8, which is solid, or 2-6, where it also works sideways."
-      }
-    },
-    {
-      "id": "f46c6efe",
-      "type": "choice",
-      "text": {
-        "ja": "歩の交換が終わりました。2筋で取り合った歩の数は、どちらが多いでしょう。",
-        "en": "The trade is over. On the 2-file, who captured more pawns?"
-      },
-      "sfen": "lnsgk1snl/1r4gb1/p1ppppppp/9/1p7/9/PPPPPPP1P/1BG4R1/LNS1KGSNL w P 1",
-      "choices": [
-        {
-          "ja": "自分が1枚多い",
-          "en": "You, by one"
-        },
-        {
-          "ja": "同じ",
-          "en": "Equal"
-        }
-      ],
-      "answer": 1,
-      "explanation": {
-        "ja": "正解は「同じ」です。それでも、いつでも打てる歩が手に入り、飛車の前も広くなりました。これが、歩を交換する得です。",
-        "en": "Equal. Still, you now have a pawn to drop at any time and an open path for your rook. That is what the trade is for."
+        "ja": "2筋をまっすぐ下がれば正解です。ふつうは2八か2六へ引きます。どちらに引くかは、そのあとの作戦で決めます。",
+        "en": "Any retreat straight down the 2-file is correct. Usually it goes to 2-8 or 2-6, depending on your plan."
       }
     },
     {

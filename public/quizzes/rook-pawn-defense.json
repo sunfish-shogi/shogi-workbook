@@ -12,24 +12,24 @@
       "id": "0f699232",
       "type": "choice",
       "text": {
-        "ja": "相手に飛車先から攻められ、8七に歩を打たれました。あわてて7八に金を上がりましたが、守りは間に合っているでしょうか。",
-        "en": "White attacked on the 8-file and dropped a pawn on 8-7. You rushed your gold to 7-8. Is it in time to hold?"
+        "ja": "守らずにいたら、相手の飛車が8六まで出てきました。いまから7八へ金を上がって、守りは間に合うでしょうか。",
+        "en": "You left the 8-file unguarded, and White’s rook has come out to 8-6. If you move your gold to 7-8 now, will it be in time?"
       },
-      "sfen": "lnsgkgsnl/7b1/p1ppppppp/9/9/1r5P1/PpPPPPP1P/1BG1GS1R1/LNS1K2NL b P 1",
+      "sfen": "lnsgkgsnl/7b1/p1ppppppp/9/9/1r5P1/P1PPPPP1P/1B2GS1R1/LNSGK2NL b Pp 1",
       "choices": [
         {
-          "ja": "間に合っている",
-          "en": "Yes, it holds"
+          "ja": "間に合う",
+          "en": "Yes, in time"
         },
         {
           "ja": "間に合わない",
-          "en": "No, it is too late"
+          "en": "No, too late"
         }
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「間に合わない」です。歩を金で取ると飛車に取り返され、取らなければ角を取られます。もっと早く守る必要がありました。",
-        "en": "It is too late. If the gold takes the pawn, the rook takes the gold; if not, you lose the bishop. You needed to defend earlier."
+        "ja": "正解は「間に合わない」です。金を上がっても、8七に歩を打たれます。その歩を金で取ると飛車に取り返され、取らなければ角を取られます。",
+        "en": "Too late. White drops a pawn on 8-7. If your gold takes it, the rook takes the gold; if not, you lose the bishop."
       }
     },
     {

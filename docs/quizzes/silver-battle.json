@@ -1,45 +1,19 @@
 {
-  "id": "silver-for-bishop",
+  "id": "silver-battle",
   "title": {
-    "ja": "銀と角を交換する",
-    "en": "Trading Silver for Bishop"
+    "ja": "棒銀の攻防",
+    "en": "Climbing Silver Battles"
   },
   "passing": {
-    "minCorrect": 3
+    "minCorrect": 4
   },
   "questions": [
-    {
-      "id": "3d6b784a",
-      "type": "sequence",
-      "text": {
-        "ja": "相手は銀を前へ出して、守りを固めようとしています。銀を2六、1五と進めて、2四をねらいましょう。",
-        "en": "White is bringing a silver up to defend. Move your silver to 2-6 and then 1-5, aiming at 2-4."
-      },
-      "sfen": "ln1gk2nl/1r1s1sgb1/p1ppp2pp/1p3pp2/9/9/PPPPPPPSP/1BG4R1/LNS1KG1NL b P 1",
-      "steps": [
-        {
-          "answers": [
-            "2g2f"
-          ],
-          "reply": "4b4c"
-        },
-        {
-          "answers": [
-            "2f1e"
-          ]
-        }
-      ],
-      "explanation": {
-        "ja": "1五の銀と2八の飛車で、2四をねらう形になりました。攻めの2枚が、同じマスに利いています。",
-        "en": "The silver on 1-5 and the rook on 2-8 both aim at 2-4: two attackers on the same square."
-      }
-    },
     {
       "id": "9486742e",
       "type": "sequence",
       "text": {
-        "ja": "相手は角で2四を守りました。2四に歩を打ち、銀、飛車の順に取り返しましょう。歩を打たれたら、飛車を引きます。",
-        "en": "White guards 2-4 with the bishop. Drop a pawn on 2-4, then recapture there with the silver and the rook in turn. When White drops a pawn, pull the rook back."
+        "ja": "1五の銀を、2四を守る角にぶつけていきましょう。2四に歩を打ち、銀、飛車の順に取り返しましょう。歩を打たれたら、飛車を引きます。",
+        "en": "Take your silver on 1-5 into the bishop that guards 2-4. Drop a pawn on 2-4, then recapture there with the silver and the rook in turn. When White drops a pawn, pull the rook back."
       },
       "sfen": "ln1gk2nl/1r1s2g2/p1pppsbpp/1p3pp2/8S/9/PPPPPPP1P/1BG4R1/LNS1KG1NL b P 1",
       "steps": [
@@ -114,6 +88,48 @@
       "explanation": {
         "ja": "2三への攻めは銀と飛車の2枚、受けは金1枚です。角が逃げれば、棒銀で突破できます。",
         "en": "The silver and rook attack 2-3 against a lone gold. If the bishop runs, your Climbing Silver breaks through."
+      }
+    },
+    {
+      "id": "72494c22",
+      "type": "move",
+      "text": {
+        "ja": "今度は守る番です。相手の棒銀が、8五まで進んできました。6八の銀を上がって、8六を守りましょう。",
+        "en": "Now you defend. White’s Climbing Silver has reached 8-5. Move your silver up from 6-8 to guard 8-6."
+      },
+      "sfen": "ln1gk1snl/1r4gb1/p1ppppppp/9/1s7/2P6/PP1PPPP1P/1BGSGS1R1/LN2K2NL b Pp 1",
+      "answers": [
+        "6h7g"
+      ],
+      "explanation": {
+        "ja": "正解は7七です。銀が斜め前の8六に利いています。「銀には銀で対抗」と覚えましょう。",
+        "en": "7-7, where the silver guards 8-6 diagonally. Remember: meet a silver with a silver."
+      }
+    },
+    {
+      "id": "dcb2ef80",
+      "type": "sequence",
+      "text": {
+        "ja": "それでも相手が攻めてきました。歩、銀の順に、8六で取り返しましょう。",
+        "en": "White attacks anyway. Take back on 8-6 with your pawn, and then with your silver."
+      },
+      "sfen": "ln1gk1snl/1r4gb1/p1ppppppp/9/1s7/1pP6/PPSPPPP1P/1BG1GS1R1/LN2K2NL b P 1",
+      "steps": [
+        {
+          "answers": [
+            "8g8f"
+          ],
+          "reply": "8e8f"
+        },
+        {
+          "answers": [
+            "7g8f"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "相手の銀を取れました。飛車で取り返されても、銀どうしの交換で互角です。銀が1枚加わるだけで、棒銀を受け止められます。",
+        "en": "You captured the silver. Even if the rook takes back, it is an even trade of silvers. One extra silver is enough to stop the attack."
       }
     }
   ]
