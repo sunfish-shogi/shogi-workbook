@@ -1,0 +1,92 @@
+{
+  "id": "gold-on-head",
+  "title": {
+    "ja": "頭金",
+    "en": "Gold on the Head"
+  },
+  "passing": {
+    "minCorrect": 4
+  },
+  "questions": [
+    {
+      "id": "c59a5cba",
+      "type": "move",
+      "text": {
+        "ja": "玉の頭に打つ金が「頭金」です。歩に支えてもらって、1手で詰ませましょう。",
+        "en": "A gold dropped right in front of the king is called \"atama-kin\". Use the pawn’s support to checkmate in one move."
+      },
+      "sfen": "5g1kl/9/5pnPp/9/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*2b"
+      ],
+      "explanation": {
+        "ja": "正解は2二です。2三の歩が金を支えているので、玉は金を取れません。左右も斜めも、金が利いています。",
+        "en": "2-2. The pawn on 2-3 supports the gold, so the king cannot take it. The gold covers both sides and the diagonals."
+      }
+    },
+    {
+      "id": "c5796b22",
+      "type": "move",
+      "text": {
+        "ja": "今度は銀が支えになります。1手で詰ませましょう。",
+        "en": "This time a silver gives support. Checkmate in one move."
+      },
+      "sfen": "6knl/4g4/5pSpp/4p4/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*3b"
+      ],
+      "explanation": {
+        "ja": "正解は3二です。3三の銀が、すぐ前の3二を守っています。敵陣に入った銀は、頭金の心強い相棒です。",
+        "en": "3-2. The silver on 3-3 protects the square right in front of it. A silver deep in enemy territory is a great partner for the gold."
+      }
+    },
+    {
+      "id": "683db0a1",
+      "type": "move",
+      "text": {
+        "ja": "支えになる駒は、少し離れたところにいます。どこに利いているかを見て、1手で詰ませましょう。",
+        "en": "The supporting piece is a little farther away. See which squares it reaches, and checkmate in one move."
+      },
+      "sfen": "5gsnl/7k1/5p3/6p1p/6N2/9/9/9/9 b G 1",
+      "answers": [
+        "G*2c"
+      ],
+      "explanation": {
+        "ja": "正解は2三です。3五の桂馬が、2三に利いています。桂馬の支えは見落としやすいので、行き先を確かめましょう。",
+        "en": "2-3. The knight on 3-5 reaches 2-3. Support from a knight is easy to miss, so always check where it can jump."
+      }
+    },
+    {
+      "id": "6b4ea96b",
+      "type": "move",
+      "text": {
+        "ja": "さらに遠くから支えている駒があります。1手で詰ませましょう。",
+        "en": "Now the support comes from even farther away. Checkmate in one move."
+      },
+      "sfen": "3g1k1nl/7s1/2pp3pp/4p1p2/2B6/9/9/9/9 b G 1",
+      "answers": [
+        "G*4b"
+      ],
+      "explanation": {
+        "ja": "正解は4二です。7五の角が、斜めに4二まで利いています。遠くの角や飛車、香車も、金の支えになります。",
+        "en": "4-2. The bishop on 7-5 reaches all the way to 4-2. Bishops, rooks, and lances can support a gold from far away."
+      }
+    },
+    {
+      "id": "f03cfe46",
+      "type": "move",
+      "text": {
+        "ja": "棒銀で攻めこんだあとのような形です。仕上げの一手で詰ませましょう。",
+        "en": "This looks like the end of a Climbing Silver attack. Finish it with checkmate in one move."
+      },
+      "sfen": "6snl/4g2k1/8p/5ppS1/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*2c"
+      ],
+      "explanation": {
+        "ja": "正解は2三です。2四の銀が金を支えています。玉の頭に利いている自分の駒を探すのが、頭金のこつです。",
+        "en": "2-3, supported by the silver on 2-4. The trick is to find your piece that covers the square in front of the king."
+      }
+    }
+  ]
+}

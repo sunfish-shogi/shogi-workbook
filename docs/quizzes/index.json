@@ -236,6 +236,29 @@
           }
         }
       ]
+    },
+    {
+      "id": "basic-checkmates",
+      "title": {
+        "ja": "基本の詰み",
+        "en": "Basic Checkmates"
+      },
+      "sections": [
+        {
+          "id": "gold-on-head",
+          "title": {
+            "ja": "頭金",
+            "en": "Gold on the Head"
+          }
+        },
+        {
+          "id": "gold-off-head",
+          "title": {
+            "ja": "頭に打てない時",
+            "en": "When the Head Is Blocked"
+          }
+        }
+      ]
     }
   ]
 }
