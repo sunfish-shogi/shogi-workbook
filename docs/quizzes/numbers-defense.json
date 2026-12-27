@@ -1,0 +1,125 @@
+{
+  "id": "numbers-defense",
+  "title": {
+    "ja": "数で受ける",
+    "en": "Defending by Numbers"
+  },
+  "passing": {
+    "minCorrect": 5
+  },
+  "questions": [
+    {
+      "id": "6e9dd600",
+      "type": "choice",
+      "text": {
+        "ja": "今度は守る番です。相手の飛車と銀が、8七の歩を狙っています。何も受けないと、どうなるでしょう。",
+        "en": "Now you defend. White’s rook and silver are aimed at your pawn on 8-7. What happens if you do nothing?"
+      },
+      "sfen": "9/1r7/9/9/2P6/2s6/PP7/1BG6/LNS6 b - 1",
+      "choices": [
+        {
+          "ja": "守りきれる",
+          "en": "It holds"
+        },
+        {
+          "ja": "破られる",
+          "en": "It breaks"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「破られる」です。攻め2枚に、受けは金1枚。自分が攻めるときと同じように数えましょう。",
+        "en": "It breaks: two attackers against your lone gold. Count just as you do when attacking."
+      }
+    },
+    {
+      "id": "64941361",
+      "type": "move",
+      "text": {
+        "ja": "攻めが2枚なら、受けも2枚にすれば守れます。銀を動かして、8七の守りを増やしましょう。",
+        "en": "Against two attackers, two defenders are enough. Move your silver to add protection to 8-7."
+      },
+      "sfen": "9/1r7/9/9/2P6/2s6/PP7/2G6/LNS6 b - 1",
+      "answers": [
+        "7i8h"
+      ],
+      "explanation": {
+        "ja": "正解は8八です。銀がすぐ前の8七に利きます。同じ枚数なら、受けが間に合います。",
+        "en": "8-8, where the silver protects 8-7 right in front of it. When the numbers are equal, the defense holds."
+      }
+    },
+    {
+      "id": "2018f998",
+      "type": "move",
+      "text": {
+        "ja": "相手の銀が8七に成りこんできました。受けは2枚あるので、あわてなくて大丈夫。取り返しましょう。",
+        "en": "White’s silver has captured on 8-7 and promoted. Stay calm, you have two defenders. Recapture."
+      },
+      "sfen": "9/1r7/9/9/9/2P6/P+s7/1SG6/LN7 b - 1",
+      "answers": [
+        "8h8g",
+        "7h8g"
+      ],
+      "explanation": {
+        "ja": "銀と金の、どちらで取っても正解です。飛車で取られても、残ったもう1枚で飛車を取り返せます。受けが2枚あるおかげです。",
+        "en": "Taking with either the silver or the gold is correct. If the rook captures next, your other defender takes the rook. That is why two defenders are enough."
+      }
+    },
+    {
+      "id": "a7833235",
+      "type": "move",
+      "text": {
+        "ja": "受けの駒を増やすだけが守りではありません。攻めてきた銀を、ただで取ってしまいましょう。",
+        "en": "Adding defenders is not the only way. Simply capture the attacking silver."
+      },
+      "sfen": "9/1r7/9/9/9/2s6/PPP6/2G6/LN7 b - 1",
+      "answers": [
+        "7g7f"
+      ],
+      "explanation": {
+        "ja": "7七の歩で取れました。攻めの駒を減らすのも、立派な受けです。まず「取れる駒はないか」を見ましょう。",
+        "en": "Your pawn takes it. Removing an attacker is a fine defense. Always look first for a piece you can capture."
+      }
+    },
+    {
+      "id": "881fac71",
+      "type": "move",
+      "text": {
+        "ja": "相手の飛車が8六まで来て、次に成りこもうとしています。持ち駒の歩を打って、飛車を止めましょう。",
+        "en": "White’s rook has reached 8-6 and is about to break in and promote. Drop your pawn to stop it."
+      },
+      "sfen": "9/9/9/9/9/1r7/P1P6/1BG6/LNS6 b P 1",
+      "answers": [
+        "P*8g"
+      ],
+      "explanation": {
+        "ja": "正解は8七です。歩を金が守っているので、飛車は取れません。飛車に当たっているので、相手は逃げるしかありません。",
+        "en": "8-7. Your gold protects the pawn, so the rook cannot take it. The pawn also attacks the rook, forcing it to move."
+      }
+    },
+    {
+      "id": "230f1a2b",
+      "type": "choice",
+      "text": {
+        "ja": "相手の銀が、3七と5七の歩を両方狙っています。先に守りを増やしたいのは、どちらでしょう。",
+        "en": "White’s silver is aimed at both 3-7 and 5-7. Which square needs another defender first?"
+      },
+      "sfen": "9/4r4/9/9/9/5s3/3PP1P2/3G2S2/7NL b - 1",
+      "choices": [
+        {
+          "ja": "3七",
+          "en": "3-7"
+        },
+        {
+          "ja": "5七",
+          "en": "5-7"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は5七です。飛車も利いていて、攻め2枚に受け1枚。3七は攻め1枚に受け2枚なので、足りています。",
+        "en": "5-7. With the rook’s help White has two attackers there against one defender. On 3-7 you have two defenders against one attacker, which is enough."
+      }
+    }
+  ]
+}

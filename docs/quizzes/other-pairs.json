@@ -1,0 +1,171 @@
+{
+  "id": "other-pairs",
+  "title": {
+    "ja": "攻めの組み合わせ",
+    "en": "Other Pairs of Attackers"
+  },
+  "passing": {
+    "minCorrect": 5
+  },
+  "questions": [
+    {
+      "id": "e8f0fc09",
+      "type": "sequence",
+      "text": {
+        "ja": "攻めの相棒は、銀だけではありません。飛車と歩で、2三を突破しましょう。最後は飛車を成ります。",
+        "en": "The silver is not the only partner for the rook. Break through on 2-3 with rook and pawn, promoting the rook at the end."
+      },
+      "sfen": "6snl/6gb1/6p1p/7P1/9/9/6P1P/7R1/9 b - 1",
+      "steps": [
+        {
+          "answers": [
+            "2d2c+",
+            "2d2c"
+          ],
+          "reply": "3b2c"
+        },
+        {
+          "answers": [
+            "2h2c+"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "歩1枚を渡して、金を取り、竜ができました。価値の低い歩から攻めると、得が大きくなります。",
+        "en": "You gave one pawn, won a gold and made a dragon. The cheaper the first attacker, the bigger the gain."
+      }
+    },
+    {
+      "id": "af72cbbd",
+      "type": "sequence",
+      "text": {
+        "ja": "今度は、飛車と桂馬です。2三を突破しましょう。最後は飛車を成ります。",
+        "en": "Now rook and knight. Break through on 2-3, promoting the rook at the end."
+      },
+      "sfen": "6snl/6gb1/6ppp/9/8N/9/6P1P/7R1/9 b - 1",
+      "steps": [
+        {
+          "answers": [
+            "1e2c+",
+            "1e2c"
+          ],
+          "reply": "3b2c"
+        },
+        {
+          "answers": [
+            "2h2c+"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "桂馬は駒を飛びこえて、離れたところから攻めに加われます。飛車とよく合う相棒です。",
+        "en": "The knight jumps over pieces and joins the attack from a distance. It works well with the rook."
+      }
+    },
+    {
+      "id": "969c0bca",
+      "type": "sequence",
+      "text": {
+        "ja": "端の1筋です。香車の後ろに飛車が控えています。1三を突破しましょう。最後は飛車を成ります。",
+        "en": "Now the edge. Your rook waits behind your lance. Break through on 1-3, promoting the rook at the end."
+      },
+      "sfen": "6s1l/6g2/5pnpp/6p2/8L/9/6PP1/8R/9 b - 1",
+      "steps": [
+        {
+          "answers": [
+            "1e1c+",
+            "1e1c"
+          ],
+          "reply": "1a1c"
+        },
+        {
+          "answers": [
+            "1h1c+"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "受けは、1一の香車だけです。まっすぐ進む駒を縦に重ねると、1つの筋に力を集められます。",
+        "en": "Only the lance on 1-1 defends. Lining up pieces that move straight ahead concentrates their power on one file."
+      }
+    },
+    {
+      "id": "61e826b1",
+      "type": "sequence",
+      "text": {
+        "ja": "飛車の代わりに、角も主役になれます。角と銀で、3三を突破しましょう。最後は角を成ります。",
+        "en": "The bishop can lead an attack, too. Break through on 3-3 with bishop and silver, promoting the bishop at the end."
+      },
+      "sfen": "8l/5g3/6p1p/7S1/9/3B5/6P1P/9/9 b - 1",
+      "steps": [
+        {
+          "answers": [
+            "2d3c+",
+            "2d3c"
+          ],
+          "reply": "4b3c"
+        },
+        {
+          "answers": [
+            "6f3c+"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "角は遠くから斜めに利いています。銀を渡して、歩と金を取り、馬ができました。",
+        "en": "The bishop attacks from far away on the diagonal. You gave a silver, won a pawn and a gold, and made a horse."
+      }
+    },
+    {
+      "id": "805bf6bd",
+      "type": "sequence",
+      "text": {
+        "ja": "角と桂馬の組み合わせです。同じように、3三を突破しましょう。最後は角を成ります。",
+        "en": "Bishop and knight this time. Break through on 3-3 the same way, promoting the bishop at the end."
+      },
+      "sfen": "8l/5g3/6ppp/9/5N3/3B5/6P1P/9/9 b - 1",
+      "steps": [
+        {
+          "answers": [
+            "4e3c+",
+            "4e3c"
+          ],
+          "reply": "4b3c"
+        },
+        {
+          "answers": [
+            "6f3c+"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "大駒1枚に小駒1枚。駒が変わっても、「受けより1枚多く」という考え方は同じです。",
+        "en": "One major piece plus one minor piece. Whatever the pieces, the idea is the same: one more than the defenders."
+      }
+    },
+    {
+      "id": "381f6dbc",
+      "type": "choice",
+      "text": {
+        "ja": "桂馬は3三と5三の、どちらの歩も取れます。角と力を合わせて、突破できるのはどちらでしょう。",
+        "en": "Your knight can take either pawn. Where does your bishop help it break through?"
+      },
+      "sfen": "8l/5g3/4p1ppp/9/5N3/3B5/6P1P/9/9 b - 1",
+      "choices": [
+        {
+          "ja": "3三",
+          "en": "3-3"
+        },
+        {
+          "ja": "5三",
+          "en": "5-3"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は3三です。角も利いているので、攻め2枚、受け1枚。5三は桂馬1枚だけなので、金に取られて終わりです。",
+        "en": "3-3, with two attackers against one. On 5-3 the knight is alone, and the gold simply takes it."
+      }
+    }
+  ]
+}

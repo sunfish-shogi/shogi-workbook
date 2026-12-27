@@ -1,0 +1,180 @@
+{
+  "id": "counting-attackers",
+  "title": {
+    "ja": "利きを数える",
+    "en": "Counting Attackers"
+  },
+  "passing": {
+    "minCorrect": 5
+  },
+  "questions": [
+    {
+      "id": "53bdf8e4",
+      "type": "choice",
+      "text": {
+        "ja": "駒が動けるマスには「利き（きき）」があるといいます。相手の歩がいる2三に、自分の駒は何枚利いているでしょう。",
+        "en": "A piece \"attacks\" every square it can move to. How many of your pieces attack 2-3, where White’s pawn is?"
+      },
+      "sfen": "6snl/6gb1/7pp/6S2/6p2/9/6P1P/7R1/9 b - 1",
+      "choices": [
+        {
+          "ja": "1枚",
+          "en": "1"
+        },
+        {
+          "ja": "2枚",
+          "en": "2"
+        },
+        {
+          "ja": "3枚",
+          "en": "3"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は2枚です。飛車がまっすぐ、銀が斜め前に利いています。",
+        "en": "Two: the rook straight ahead, and the silver diagonally forward."
+      }
+    },
+    {
+      "id": "0e72ac4f",
+      "type": "choice",
+      "text": {
+        "ja": "今度は相手の守りを見ます。2三の歩を守っている（2三に利いている）のは、どの駒でしょう。",
+        "en": "Now look at White’s defense. Which piece protects the pawn on 2-3?"
+      },
+      "sfen": "6snl/6gb1/6ppp/9/9/9/6P1P/7R1/9 b - 1",
+      "choices": [
+        {
+          "ja": "金",
+          "en": "Gold"
+        },
+        {
+          "ja": "角",
+          "en": "Bishop"
+        },
+        {
+          "ja": "桂馬",
+          "en": "Knight"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は金だけです。角は斜めにしか動けないので、すぐ前の2三には利いていません。ここが弱点になります。",
+        "en": "Only the gold. The bishop moves diagonally, so it does not protect the square right in front of it. That makes 2-3 a weak point."
+      }
+    },
+    {
+      "id": "4c7eea9f",
+      "type": "choice",
+      "text": {
+        "ja": "銀の後ろに飛車がいます。2三を攻めている自分の駒は、何枚と数えるでしょう。",
+        "en": "Your rook stands behind your silver. How many attackers do you have on 2-3?"
+      },
+      "sfen": "6snl/6gb1/6ppp/7S1/9/9/6P1P/7R1/9 b - 1",
+      "choices": [
+        {
+          "ja": "1枚",
+          "en": "1"
+        },
+        {
+          "ja": "2枚",
+          "en": "2"
+        },
+        {
+          "ja": "3枚",
+          "en": "3"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は2枚です。銀が2三で取り合いになれば、道があいて飛車も利きます。後ろに控える駒も数えましょう。",
+        "en": "Two. Once the silver goes to 2-3, the rook behind it joins in. Count the pieces lined up behind, too."
+      }
+    },
+    {
+      "id": "4dc2d400",
+      "type": "choice",
+      "text": {
+        "ja": "駒が増えました。2三への攻めと受けは、それぞれ何枚でしょう。狙われている歩は数えません。",
+        "en": "More pieces now. How many attackers and defenders does 2-3 have? Do not count the pawn under attack."
+      },
+      "sfen": "7nl/6gs1/6ppp/7S1/6N2/9/6P1P/7R1/9 b - 1",
+      "choices": [
+        {
+          "ja": "攻め2・受け2",
+          "en": "2 against 2"
+        },
+        {
+          "ja": "攻め3・受け1",
+          "en": "3 against 1"
+        },
+        {
+          "ja": "攻め3・受け2",
+          "en": "3 against 2"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "攻めは飛車・銀・桂馬の3枚、受けは金と銀の2枚です。1枚ずつ指でたどると、数えまちがいが減ります。",
+        "en": "Attackers: rook, silver and knight. Defenders: gold and silver. Check them one by one to avoid mistakes."
+      }
+    },
+    {
+      "id": "0e86711c",
+      "type": "choice",
+      "text": {
+        "ja": "攻めと受けの枚数を比べましょう。2三では、どちらが多いでしょう。",
+        "en": "Compare the numbers. Which side has more pieces aimed at 2-3?"
+      },
+      "sfen": "6snl/6gb1/6ppp/9/9/9/6P1P/7R1/9 b - 1",
+      "choices": [
+        {
+          "ja": "攻めが多い",
+          "en": "More attackers"
+        },
+        {
+          "ja": "同じ",
+          "en": "Equal"
+        },
+        {
+          "ja": "受けが多い",
+          "en": "More defenders"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「同じ」です。攻めは飛車1枚、受けは金1枚。このまま攻めてうまくいくかは、次のセクションで確かめましょう。",
+        "en": "Equal: one rook against one gold. The next section shows whether such an attack works."
+      }
+    },
+    {
+      "id": "45b4aac6",
+      "type": "choice",
+      "text": {
+        "ja": "銀が加わりました。2三では、どちらが多いでしょう。",
+        "en": "A silver has joined. Which side has more pieces aimed at 2-3 now?"
+      },
+      "sfen": "6snl/6gb1/7p1/6pSp/9/9/6P1P/7R1/9 b - 1",
+      "choices": [
+        {
+          "ja": "攻めが多い",
+          "en": "More attackers"
+        },
+        {
+          "ja": "同じ",
+          "en": "Equal"
+        },
+        {
+          "ja": "受けが多い",
+          "en": "More defenders"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は「攻めが多い」です。攻め2枚、受け1枚。この1枚の差で、守りを破れるようになります。",
+        "en": "More attackers: two against one. That one extra piece is what breaks a defense."
+      }
+    }
+  ]
+}

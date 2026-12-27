@@ -378,6 +378,9 @@ function choosePromotion(move: Move) {
         <template v-for="p in pieces" :key="p.type">
           <div class="highlight hand-piece" :class="{ selected: p.selected }" :style="p.squareStyle"></div>
           <img class="piece hand-piece" :src="p.image" :style="p.pieceStyle" alt="" />
+        </template>
+        <!-- 枚数が隣の駒に隠れないように、全ての駒の後に描画する -->
+        <template v-for="p in pieces" :key="p.type">
           <div v-if="p.count > 1" class="number hand-piece" :style="p.numberStyle">{{ p.count }}</div>
         </template>
       </template>
