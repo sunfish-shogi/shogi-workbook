@@ -252,10 +252,10 @@
           }
         },
         {
-          "id": "gold-off-head",
+          "id": "gold-placement",
           "title": {
-            "ja": "頭に打てない時",
-            "en": "When the Head Is Blocked"
+            "ja": "金の打ち場所",
+            "en": "Where to Drop the Gold"
           }
         }
       ]

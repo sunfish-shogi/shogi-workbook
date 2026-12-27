@@ -1,8 +1,8 @@
 {
-  "id": "gold-off-head",
+  "id": "gold-placement",
   "title": {
-    "ja": "頭に打てない時",
-    "en": "When the Head Is Blocked"
+    "ja": "金の打ち場所",
+    "en": "Where to Drop the Gold"
   },
   "passing": {
     "minCorrect": 4
@@ -12,16 +12,16 @@
       "id": "002353f6",
       "type": "move",
       "text": {
-        "ja": "玉の頭には相手の歩がいて、金を打てません。ほかの場所に打って、1手で詰ましましょう。",
-        "en": "White’s own pawn stands in front of the king, so you cannot drop a gold there. Find another square and checkmate in one move."
+        "ja": "金で詰ます形は、頭金だけではありません。玉のまわりをよく見て、1手で詰ましましょう。",
+        "en": "A gold in front of the king is not the only way to checkmate. Look all around the king and checkmate in one move."
       },
       "sfen": "5g1nl/8k/5pS1p/9/9/9/9/9/9 b G 1",
       "answers": [
         "G*2b"
       ],
       "explanation": {
-        "ja": "正解は2二です。玉の真横に打つ金を「腹金（はらきん）」といいます。玉の頭は、相手自身の歩がふさいでいます。",
-        "en": "2-2. A gold dropped right beside the king is called \"hara-kin\". White’s own pawn blocks the square in front of the king."
+        "ja": "正解は2二です。玉の真横に打つ金を「腹金（はらきん）」といいます。3三の銀が金を支えています。",
+        "en": "2-2. A gold dropped right beside the king is called \"hara-kin\". The silver on 3-3 supports it."
       }
     },
     {
@@ -44,32 +44,32 @@
       "id": "04a3e39a",
       "type": "move",
       "text": {
-        "ja": "玉の頭の4二は、相手の金と銀が守っています。竜の利きを生かして、1手で詰ましましょう。",
-        "en": "The square in front of the king, 4-2, is guarded by a gold and a silver. Use your dragon’s reach to checkmate in one move."
+        "ja": "竜の利きを生かして、1手で詰ましましょう。",
+        "en": "Use your dragon’s reach to checkmate in one move."
       },
       "sfen": "3s1ksnl/6g2/2pp+R1ppp/9/9/9/9/9/9 b G 1",
       "answers": [
         "G*5a"
       ],
       "explanation": {
-        "ja": "正解は5一です。5三の竜が金を支え、4二への逃げ道もふさいでいます。5二に打つと、6一の銀に取られます。",
-        "en": "5-1. The dragon on 5-3 supports the gold and also covers 4-2. A gold on 5-2 would be taken by the silver on 6-1."
+        "ja": "正解は5一です。これも腹金です。5三の竜が金を支え、4二への逃げ道もふさいでいます。",
+        "en": "5-1, another hara-kin. The dragon on 5-3 supports the gold and also covers 4-2."
       }
     },
     {
       "id": "5773ddc4",
       "type": "move",
       "text": {
-        "ja": "玉の頭の1三は空いていますが、打つと取られてしまいます。取られない場所に打って、1手で詰ましましょう。",
-        "en": "The square in front of the king, 1-3, is empty, but a gold there would be taken. Find a safe square and checkmate in one move."
+        "ja": "2四の歩の利きを生かして、1手で詰ましましょう。",
+        "en": "Use the support of your pawn on 2-4 to checkmate in one move."
       },
       "sfen": "5gsnl/8k/5pp2/7Pp/9/9/9/9/9 b G 1",
       "answers": [
         "G*2c"
       ],
       "explanation": {
-        "ja": "正解は2三です。1三は2一の桂馬が守っています。金は斜め前にも利くので、玉の斜めからでも詰ますことができます。",
-        "en": "2-3. The knight on 2-1 guards 1-3. A gold also attacks diagonally forward, so it can checkmate from an angle."
+        "ja": "正解は2三です。金は斜め前にも利くので、玉の斜めからでも詰ますことができます。",
+        "en": "2-3. A gold also attacks diagonally forward, so it can checkmate from an angle."
       }
     },
     {
