@@ -47,13 +47,13 @@
         "ja": "桂馬も、成れば金の動きです。1手で詰ましましょう。",
         "en": "A knight also moves like a gold once promoted. Checkmate in one move."
       },
-      "sfen": "lnsg2knl/9/ppppppSpp/4N4/9/9/9/9/9 b - 1",
+      "sfen": "lnsgk2nl/9/ppppSp1pp/6N2/9/9/9/9/9 b - 1",
       "answers": [
-        "5d4b+"
+        "3d4b+"
       ],
       "explanation": {
-        "ja": "正解は4二桂成です。3三の銀は、成桂を支えながら、2二への逃げ道もふさいでいます。",
-        "en": "4-2, promoting the knight. The silver on 3-3 both supports it and covers the escape square 2-2."
+        "ja": "正解は4二桂成です。5三の銀は、成桂を支えながら、6二への逃げ道もふさいでいます。",
+        "en": "4-2, promoting the knight. The silver on 5-3 both supports it and covers the escape square 6-2."
       }
     },
     {
