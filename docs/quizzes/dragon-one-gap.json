@@ -15,13 +15,13 @@
         "ja": "竜が玉から1マス空けて迫る形を「一間竜（いっけんりゅう）」といいます。竜の利きを生かして、金で詰ましましょう。",
         "en": "A dragon bearing down on the king from one square away is called \"ikken-ryū\". Use its reach and checkmate with your gold."
       },
-      "sfen": "6+Rnk/9/5pp1p/7p1/9/9/9/9/9 b G 1",
+      "sfen": "6+Rgk/9/5pp1p/7p1/9/9/9/9/9 b G 1",
       "answers": [
         "G*2b"
       ],
       "explanation": {
-        "ja": "正解は2二です。竜は斜めにも1マス利くので、3一の竜が2二の金を支えています。一間竜は、この斜めの利きが強力です。",
-        "en": "2-2. A dragon also reaches one square diagonally, so the dragon on 3-1 supports the gold. That diagonal reach is what makes this shape so strong."
+        "ja": "正解は2二です。竜の斜めの利きが金を支えています。しかも2一の金は、動くと玉が竜に取られるので、2二の金を取れません。",
+        "en": "2-2. The dragon’s diagonal reach supports your gold. And the gold on 2-1 cannot take it, because moving would expose the king to the dragon."
       }
     },
     {
@@ -36,8 +36,8 @@
         "G*3b"
       ],
       "explanation": {
-        "ja": "正解は3二です。3一の銀は、動くと玉が竜に取られるので、金を取れません。間の駒が動けないのも、一間竜の強みです。",
-        "en": "3-2. The silver on 3-1 cannot take the gold, because moving it would expose the king to the dragon. This pin is another strength of the shape."
+        "ja": "正解は3二です。3一の銀は、動くと玉が竜に取られるので、金を取れません。間の駒が動けないことが、一間竜の強みです。",
+        "en": "3-2. The silver on 3-1 cannot take the gold without exposing the king to the dragon. This pin is the strength of the shape."
       }
     },
     {
