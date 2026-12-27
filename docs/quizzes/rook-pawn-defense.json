@@ -1,0 +1,118 @@
+{
+  "id": "rook-pawn-defense",
+  "title": {
+    "ja": "飛車先を守る",
+    "en": "Guarding Against the Rook"
+  },
+  "passing": {
+    "minCorrect": 4
+  },
+  "questions": [
+    {
+      "id": "c73fc3eb",
+      "type": "choice",
+      "text": {
+        "ja": "守らずにいたら、8筋の歩を交換され、8七に歩を打たれました。自分の角は、どうなるでしょう。",
+        "en": "You left the 8-file unguarded. White traded pawns there and dropped one on 8-7. What happens to your bishop?"
+      },
+      "sfen": "lnsgkgsnl/7b1/p1ppppppp/9/7PP/1r7/PpPPPPP2/1B5R1/LNSGKGSNL b P 1",
+      "choices": [
+        {
+          "ja": "逃げられる",
+          "en": "It can escape"
+        },
+        {
+          "ja": "取られる",
+          "en": "It will be captured"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「取られる」です。角の行き先は、自分の駒でふさがっています。こうなる前に、角の頭を守りましょう。",
+        "en": "It will be captured: your own pieces block every way out. Guard the bishop’s head before this happens."
+      }
+    },
+    {
+      "id": "97cacd8f",
+      "type": "move",
+      "text": {
+        "ja": "相手の歩が8五まで来ました。金を1つ動かして、角の頭の8七を守りましょう。",
+        "en": "White’s pawn has reached 8-5. Move a gold to guard 8-7, the square in front of your bishop."
+      },
+      "sfen": "lnsgkgsnl/1r5b1/p1ppppppp/9/1p5P1/9/PPPPPPP1P/1B5R1/LNSGKGSNL b - 1",
+      "answers": [
+        "6i7h"
+      ],
+      "explanation": {
+        "ja": "正解は7八です。金は斜め前にも利くので、8七を守れます。相手の歩が8五まで来たら、7八の金を思い出しましょう。",
+        "en": "7-8. A gold covers the squares diagonally ahead, including 8-7. When White’s pawn reaches 8-5, think of this gold move."
+      }
+    },
+    {
+      "id": "8b11da2f",
+      "type": "sequence",
+      "text": {
+        "ja": "金で守ったところへ、相手が歩をぶつけてきました。歩で取り、飛車が出てきたら、8七に歩を打って守りましょう。",
+        "en": "Your gold is in place, and White offers a pawn. Take it with your pawn, and when the rook comes out, drop a pawn on 8-7."
+      },
+      "sfen": "lnsgkgsnl/1r5b1/p1ppppppp/9/7P1/1p7/PPPPPPP1P/1BG4R1/LNS1KGSNL b - 1",
+      "steps": [
+        {
+          "answers": [
+            "8g8f"
+          ],
+          "reply": "8b8f"
+        },
+        {
+          "answers": [
+            "P*8g"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "8七の歩は、7八の金が守っています。相手の飛車は、引くしかなくなりました。",
+        "en": "Your gold on 7-8 protects the pawn on 8-7, so White’s rook has to retreat."
+      }
+    },
+    {
+      "id": "0c3b0bce",
+      "type": "move",
+      "text": {
+        "ja": "相手が、8七の歩を飛車で取って成りこんできました。あわてずに取り返しましょう。",
+        "en": "White’s rook took the pawn on 8-7 and promoted. Stay calm and take it back."
+      },
+      "sfen": "lnsgkgsnl/7b1/p1ppppppp/9/7P1/9/P+rPPPPP1P/1BG4R1/LNS1KGSNL b 2p 1",
+      "answers": [
+        "7h8g"
+      ],
+      "explanation": {
+        "ja": "歩1枚と引きかえに、飛車が手に入りました。金が守っていれば、飛車1枚の攻めはこわくありません。",
+        "en": "You won a rook for a single pawn. With a gold on guard, a lone rook is nothing to fear."
+      }
+    },
+    {
+      "id": "599dce6b",
+      "type": "choice",
+      "text": {
+        "ja": "おたがいに、飛車の前の歩が伸びました。まだどちらも守っていません。次の一手は、どちらがよいでしょう。",
+        "en": "Both sides have pushed their rook pawns, and neither has defended yet. Which move is better?"
+      },
+      "sfen": "lnsgkgsnl/1r5b1/p1ppppppp/9/1p5P1/9/PPPPPPP1P/1B5R1/LNSGKGSNL b - 1",
+      "choices": [
+        {
+          "ja": "2四の歩で攻める",
+          "en": "Attack with the pawn to 2-4"
+        },
+        {
+          "ja": "7八の金で守る",
+          "en": "Guard with the gold to 7-8"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「7八の金で守る」です。先に攻めて歩を渡すと、8筋から角の頭を攻め返されて苦しくなります。守ってから攻めましょう。",
+        "en": "Guard with the gold. If you attack first, White gains a pawn and hits back at your bishop’s head on the 8-file. Defend, then attack."
+      }
+    }
+  ]
+}

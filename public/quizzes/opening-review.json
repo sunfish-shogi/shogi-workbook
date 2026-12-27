@@ -1,0 +1,175 @@
+{
+  "id": "opening-review",
+  "title": {
+    "ja": "総まとめ",
+    "en": "Opening Review"
+  },
+  "passing": {
+    "minCorrect": 4
+  },
+  "questions": [
+    {
+      "id": "5a043ed0",
+      "type": "sequence",
+      "text": {
+        "ja": "相手の2三を守る駒がいません。歩を交換して飛車を走らせ、手に入れた歩で角を取りましょう。",
+        "en": "Nothing protects White’s 2-3. Trade pawns to bring your rook out, then use the pawn you gained to win the bishop."
+      },
+      "sfen": "lnsgkgsnl/1r5b1/2ppppppp/p8/1p5P1/9/PPPPPPP1P/1BG4R1/LNS1KGSNL b - 1",
+      "steps": [
+        {
+          "answers": [
+            "2e2d"
+          ],
+          "reply": "2c2d"
+        },
+        {
+          "answers": [
+            "2h2d"
+          ],
+          "reply": "9d9e"
+        },
+        {
+          "answers": [
+            "P*2c"
+          ],
+          "reply": "3c3d"
+        },
+        {
+          "answers": [
+            "2c2b+"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "相手が角の頭を守っていないときは、大きなチャンスです。相手の3二に金がいるかどうかを、いつも見ましょう。",
+        "en": "When White has not guarded the bishop’s head, it is a big chance. Always check whether there is a gold on 3-2."
+      }
+    },
+    {
+      "id": "68cc3219",
+      "type": "choice",
+      "text": {
+        "ja": "歩の交換の途中です。飛車の次の一手は、どちらがよいでしょう。",
+        "en": "You are in the middle of a pawn trade. What should your rook do next?"
+      },
+      "sfen": "lnsgk1snl/1r4gb1/p1ppppppp/7R1/1p7/9/PPPPPPP1P/1BG6/LNS1KGSNL b P 1",
+      "choices": [
+        {
+          "ja": "2三の歩を取る",
+          "en": "Take the pawn on 2-3"
+        },
+        {
+          "ja": "2八へ引く",
+          "en": "Go back to 2-8"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は「2八へ引く」です。2三の歩は金が守っているので、取ると飛車と歩の交換になって大損です。",
+        "en": "Go back to 2-8. The gold protects the pawn on 2-3, so taking it would trade your rook for a pawn."
+      }
+    },
+    {
+      "id": "8a3eb1cc",
+      "type": "move",
+      "text": {
+        "ja": "今度は、相手が歩を交換してきました。飛車を追い返しましょう。",
+        "en": "Now White has traded pawns too. Chase the rook away."
+      },
+      "sfen": "lnsgk1snl/6gb1/p1ppppppp/9/9/1r7/P1PPPPP1P/1BG4R1/LNS1KGSNL b 2Pp 1",
+      "answers": [
+        "P*8g"
+      ],
+      "explanation": {
+        "ja": "正解は、8七に歩を打つ手です。7八の金が歩を守っているので、飛車は引くしかありません。",
+        "en": "Drop a pawn on 8-7. Your gold on 7-8 protects it, so the rook has to retreat."
+      }
+    },
+    {
+      "id": "80b3212e",
+      "type": "sequence",
+      "text": {
+        "ja": "相手の飛車が、3筋へ動きました。玉を2手で7八へ移し、右の金を寄せて、舟囲いを組みましょう。",
+        "en": "White’s rook has moved to the 3-file. Bring your king to 7-8 in two moves, then add the right-hand gold to finish the boat castle."
+      },
+      "sfen": "lnsgkgsnl/6rb1/ppppp2pp/5pp2/9/2P4P1/PP1PPPP1P/1B3S1R1/LNSGKG1NL b - 1",
+      "steps": [
+        {
+          "answers": [
+            "5i6h"
+          ],
+          "reply": "5a6b"
+        },
+        {
+          "answers": [
+            "6h7h"
+          ],
+          "reply": "6b7b"
+        },
+        {
+          "answers": [
+            "4i5h"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "相手の飛車が3筋でも、考え方は同じです。玉は、飛車から遠い左側へ囲いましょう。",
+        "en": "The idea is the same with the rook on the 3-file: castle on the left, away from the rooks."
+      }
+    },
+    {
+      "id": "cca5a516",
+      "type": "sequence",
+      "text": {
+        "ja": "仕上げに、初手から指しましょう。飛車の前の歩を2五まで伸ばし、金で8七を守ったら、歩を交換して飛車を引きます。",
+        "en": "Now play from the very first move: push the rook’s pawn to 2-5, guard 8-7 with a gold, trade pawns, and pull the rook back."
+      },
+      "sfen": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1",
+      "steps": [
+        {
+          "answers": [
+            "2g2f"
+          ],
+          "reply": "8c8d"
+        },
+        {
+          "answers": [
+            "2f2e"
+          ],
+          "reply": "8d8e"
+        },
+        {
+          "answers": [
+            "6i7h"
+          ],
+          "reply": "4a3b"
+        },
+        {
+          "answers": [
+            "2e2d"
+          ],
+          "reply": "2c2d"
+        },
+        {
+          "answers": [
+            "2h2d"
+          ],
+          "reply": "P*2c"
+        },
+        {
+          "answers": [
+            "2d2h",
+            "2d2f",
+            "2d2g",
+            "2d2e"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "見事な序盤です。伸ばす、守る、交換する。この3つができれば、自信を持って対局を始められます。",
+        "en": "A fine opening: push, guard, trade. With these three steps you can start your games with confidence."
+      }
+    }
+  ]
+}

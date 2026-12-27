@@ -185,6 +185,50 @@
           }
         }
       ]
+    },
+    {
+      "id": "opening-basics",
+      "title": {
+        "ja": "序盤の基礎編",
+        "en": "Opening Basics"
+      },
+      "sections": [
+        {
+          "id": "rook-pawn-advance",
+          "title": {
+            "ja": "飛車の前の歩を伸ばす",
+            "en": "Pushing the Rook’s Pawn"
+          }
+        },
+        {
+          "id": "rook-pawn-defense",
+          "title": {
+            "ja": "飛車先を守る",
+            "en": "Guarding Against the Rook"
+          }
+        },
+        {
+          "id": "rook-pawn-exchange",
+          "title": {
+            "ja": "飛車先の歩を交換する",
+            "en": "Trading the Rook’s Pawn"
+          }
+        },
+        {
+          "id": "king-safety",
+          "title": {
+            "ja": "玉を囲う",
+            "en": "Castling the King"
+          }
+        },
+        {
+          "id": "opening-review",
+          "title": {
+            "ja": "総まとめ",
+            "en": "Opening Review"
+          }
+        }
+      ]
     }
   ]
 }

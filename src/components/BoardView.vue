@@ -187,6 +187,7 @@ function handPieces(color: Color) {
     const index = color === Color.BLACK ? i : handPieceTypes.length - i - 1
     const left = base.x + hand.squareWidth * index
     const count = h.count(type)
+    const numberOffset = hand.squareWidth * (count < 10 ? 0.6 : 0.3)
     return {
       type,
       count,
@@ -200,9 +201,9 @@ function handPieces(color: Color) {
       ),
       numberStyle: {
         ...rect(
-          left + hand.squareWidth * (count < 10 ? 0.6 : 0.3),
+          left + numberOffset,
           base.y + hand.squareHeight * 0.5,
-          hand.squareWidth,
+          hand.squareWidth - numberOffset,
           hand.squareHeight * 0.5,
         ),
         'font-size': fontSize(40),
@@ -483,6 +484,7 @@ function choosePromotion(move: Move) {
   color: #fff;
   font-weight: 900;
   line-height: 1;
+  text-align: left;
   text-shadow:
     0.2cqw 0.2cqw 0.2cqw #000,
     -0.2cqw 0.2cqw 0.2cqw #000,
