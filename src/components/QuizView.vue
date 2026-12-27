@@ -300,6 +300,7 @@ function next() {
   margin: 4px auto 8px;
   max-width: 32em;
   font-weight: bold;
+  text-align: left;
 }
 .board-area {
   grid-area: board;
