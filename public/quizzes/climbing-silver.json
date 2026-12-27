@@ -1,8 +1,8 @@
 {
   "id": "climbing-silver",
   "title": {
-    "ja": "はじめての棒銀",
-    "en": "Your First Climbing Silver"
+    "ja": "棒銀で攻める",
+    "en": "Attacking with the Silver"
   },
   "passing": {
     "minCorrect": 4

@@ -1,11 +1,11 @@
 {
-  "id": "opening-review",
+  "id": "climbing-silver-review",
   "title": {
     "ja": "総まとめ",
-    "en": "Opening Review"
+    "en": "Climbing Silver Review"
   },
   "passing": {
-    "minCorrect": 5
+    "minCorrect": 4
   },
   "questions": [
     {
@@ -78,42 +78,6 @@
       "explanation": {
         "ja": "正解は7七です。銀には銀で対抗します。8六への攻めを、しっかり受け止められます。",
         "en": "7-7. Meet a silver with a silver, and the attack on 8-6 is under control."
-      }
-    },
-    {
-      "id": "ebb04e5d",
-      "type": "sequence",
-      "text": {
-        "ja": "相手の飛車が、3筋へ動きました。玉を2手で7八へ移し、右の金を寄せて、舟囲いを組みましょう。",
-        "en": "White’s rook has moved to the 3-file. Bring your king to 7-8 in two moves, then add the right-hand gold to finish the boat castle."
-      },
-      "sfen": "lnsgkgsnl/6rb1/ppppp2pp/5pp2/9/2P4P1/PP1PPPP1P/1B3S1R1/LNSGKG1NL b - 1",
-      "steps": [
-        {
-          "answers": [
-            "5i6h",
-            "4i5h"
-          ],
-          "reply": "5a6b"
-        },
-        {
-          "answers": [
-            "6h7h",
-            "4i5h",
-            "5i6h"
-          ],
-          "reply": "6b7b"
-        },
-        {
-          "answers": [
-            "4i5h",
-            "6h7h"
-          ]
-        }
-      ],
-      "explanation": {
-        "ja": "相手の飛車が3筋でも、考え方は同じです。玉は、飛車から遠い左側へ囲いましょう。",
-        "en": "The idea is the same with the rook on the 3-file: castle on the left, away from the rooks."
       }
     },
     {
