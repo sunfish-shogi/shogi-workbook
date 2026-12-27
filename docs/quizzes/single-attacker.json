@@ -22,8 +22,8 @@
           "en": "You lose the rook"
         },
         {
-          "ja": "歩を得する",
-          "en": "You win a pawn"
+          "ja": "歩をただで取れる",
+          "en": "You win a pawn for free"
         },
         {
           "ja": "竜を作れる",

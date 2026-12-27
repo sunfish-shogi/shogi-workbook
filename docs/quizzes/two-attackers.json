@@ -28,8 +28,8 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は銀です。先に取った駒は、取り返されることが多いもの。だから、価値の低い駒から順に使います。",
-        "en": "The silver. The first piece to capture is often recaptured, so start with the less valuable one."
+        "ja": "正解は銀です。強い飛車から行くと、金に取られて損をします。価値の低い駒から順に使いましょう。",
+        "en": "The silver. If the strong rook goes first, the gold takes it and you lose material. Start with the less valuable piece."
       }
     },
     {
@@ -73,14 +73,14 @@
           "en": "You break through"
         },
         {
-          "ja": "飛車を取られる",
-          "en": "You lose your rook"
+          "ja": "駒損をする",
+          "en": "You lose material"
         }
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「飛車を取られる」です。桂馬、飛車の順に攻めても、最後に取り返されます。同じ枚数なら、受けが間に合います。",
-        "en": "You lose your rook. After the knight and then the rook capture, White takes last. When the numbers are equal, the defense holds."
+        "ja": "正解は「駒損をする」です。桂馬は金に、続く飛車は銀に取られ、攻めが続きません。攻めと受けが同じ枚数なら、突破できません。",
+        "en": "You lose material. The gold takes your knight, the silver takes your rook, and the attack is over. With equal numbers, you cannot break through."
       }
     },
     {
@@ -113,8 +113,8 @@
           "en": "You break through"
         },
         {
-          "ja": "飛車を取られる",
-          "en": "You lose your rook"
+          "ja": "駒損をする",
+          "en": "You lose material"
         }
       ],
       "answer": 0,

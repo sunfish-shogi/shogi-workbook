@@ -72,8 +72,8 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は桂馬です。飛車から取ると、すぐに飛車を取り返されて損をします。大事な駒は最後に使いましょう。",
-        "en": "The knight. If the rook goes first, it is recaptured at once and you lose material. Save your most valuable piece for last."
+        "ja": "正解は桂馬です。強い飛車から行くと、すぐに取られて損をします。強い駒は最後に使いましょう。",
+        "en": "The knight. If the strong rook goes first, it is taken at once and you lose material. Save your strongest piece for last."
       }
     },
     {
