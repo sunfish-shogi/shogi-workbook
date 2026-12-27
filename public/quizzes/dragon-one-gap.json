@@ -60,10 +60,10 @@
       "id": "a27d3072",
       "type": "move",
       "text": {
-        "ja": "玉が最初の位置にいます。持ち駒がなくても、盤の上の駒を動かして詰ましましょう。",
-        "en": "The king is still on its starting square. Even with nothing in hand, checkmate by moving a piece on the board."
+        "ja": "玉が最初の位置にいます。持ち駒がなくても、盤の上の駒を動かして、1手で詰ましましょう。",
+        "en": "The king is still on its starting square. Even with nothing in hand, move a piece on the board and checkmate in one move."
       },
-      "sfen": "ln1gkg+R2/3s5/p1pppP3/9/9/9/9/9/9 b - 1",
+      "sfen": "ln1gkg+R2/3s2s2/p1pppP3/9/9/9/9/9/9 b - 1",
       "answers": [
         "4c4b+"
       ],

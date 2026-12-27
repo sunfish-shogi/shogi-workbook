@@ -1,0 +1,92 @@
+{
+  "id": "promotion-mates",
+  "title": {
+    "ja": "成って詰ます",
+    "en": "Checkmating by Promotion"
+  },
+  "passing": {
+    "minCorrect": 4
+  },
+  "questions": [
+    {
+      "id": "39d317d0",
+      "type": "move",
+      "text": {
+        "ja": "歩・香・桂・銀は、成ると金と同じ動きになります。盤の上の駒を成って、1手で詰ましましょう。",
+        "en": "Pawns, lances, knights and silvers all move like a gold once promoted. Promote a piece on the board and checkmate in one move."
+      },
+      "sfen": "lnkg5/3s5/pPpppp3/1L7/9/9/9/9/9 b - 1",
+      "answers": [
+        "8c8b+"
+      ],
+      "explanation": {
+        "ja": "正解は、8三の歩を8二へ進めて成る手です。「と金」が玉の斜め前から王手し、8四の香車が支えています。",
+        "en": "Push the pawn from 8-3 to 8-2 and promote. It gives check from an angle, supported by the lance on 8-4."
+      }
+    },
+    {
+      "id": "e8f3886c",
+      "type": "move",
+      "text": {
+        "ja": "棒銀の銀が、玉の近くまで進んできました。1手で詰ましましょう。",
+        "en": "Your climbing silver has come close to the king. Checkmate in one move."
+      },
+      "sfen": "5gsnl/7k1/4pp2p/6pS1/9/9/9/7R1/9 b - 1",
+      "answers": [
+        "2d2c+"
+      ],
+      "explanation": {
+        "ja": "正解は2三銀成です。頭金と同じ形で、2八の飛車が支えています。成らないと、3三へ逃げられます。",
+        "en": "2-3, promoting. It is the same as a gold in front of the king, supported by the rook on 2-8. Without promoting, the king escapes to 3-3."
+      }
+    },
+    {
+      "id": "ab03ced0",
+      "type": "move",
+      "text": {
+        "ja": "桂馬も、成れば金の動きです。1手で詰ましましょう。",
+        "en": "A knight also moves like a gold once promoted. Checkmate in one move."
+      },
+      "sfen": "lnsg2knl/9/ppppppSpp/4N4/9/9/9/9/9 b - 1",
+      "answers": [
+        "5d4b+"
+      ],
+      "explanation": {
+        "ja": "正解は4二桂成です。3三の銀は、成桂を支えながら、2二への逃げ道もふさいでいます。",
+        "en": "4-2, promoting the knight. The silver on 3-3 both supports it and covers the escape square 2-2."
+      }
+    },
+    {
+      "id": "3d4c6d06",
+      "type": "move",
+      "text": {
+        "ja": "端の香車と飛車が縦に並んでいます。1手で詰ましましょう。",
+        "en": "Your lance and rook are lined up on the edge file. Checkmate in one move."
+      },
+      "sfen": "6gk1/6gs1/4ppnp1/6p1L/9/9/9/8R/9 b - 1",
+      "answers": [
+        "1d1b+"
+      ],
+      "explanation": {
+        "ja": "正解は1二香成です。香車は1マス空けて進めます。1八の飛車が支えているので、玉は成香を取れません。",
+        "en": "1-2, promoting the lance. A lance can move several squares at once, and the rook on 1-8 keeps the king from taking it."
+      }
+    },
+    {
+      "id": "c2bd3a8c",
+      "type": "move",
+      "text": {
+        "ja": "歩と銀のどちらを動かすかがポイントです。1手で詰ましましょう。",
+        "en": "The key is whether to move the pawn or the silver. Checkmate in one move."
+      },
+      "sfen": "ln2kgsnl/2s6/pppPSpppp/9/9/9/9/9/9 b - 1",
+      "answers": [
+        "6c6b+"
+      ],
+      "explanation": {
+        "ja": "正解は、6三の歩を6二へ進めて成る手です。5三の銀は、と金を支え、4二への逃げ道もふさいでいます。銀を6二に成ると、4二へ逃げられます。",
+        "en": "Push the pawn from 6-3 to 6-2 and promote. The silver on 5-3 supports it and covers 4-2. If the silver promotes on 6-2 instead, the king escapes to 4-2."
+      }
+    }
+  ]
+}

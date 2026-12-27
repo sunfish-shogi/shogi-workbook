@@ -271,6 +271,13 @@
             "ja": "一間竜",
             "en": "Dragon One Square Away"
           }
+        },
+        {
+          "id": "promotion-mates",
+          "title": {
+            "ja": "成って詰ます",
+            "en": "Checkmating by Promotion"
+          }
         }
       ]
     }
