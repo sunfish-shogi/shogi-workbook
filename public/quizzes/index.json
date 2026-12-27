@@ -215,6 +215,27 @@
           }
         },
         {
+          "id": "climbing-silver",
+          "title": {
+            "ja": "はじめての棒銀",
+            "en": "Your First Climbing Silver"
+          }
+        },
+        {
+          "id": "silver-for-bishop",
+          "title": {
+            "ja": "銀と角を交換する",
+            "en": "Trading Silver for Bishop"
+          }
+        },
+        {
+          "id": "silver-defense",
+          "title": {
+            "ja": "棒銀を受ける",
+            "en": "Stopping a Climbing Silver"
+          }
+        },
+        {
           "id": "king-safety",
           "title": {
             "ja": "玉を囲う",

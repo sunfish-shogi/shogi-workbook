@@ -5,17 +5,17 @@
     "en": "Opening Review"
   },
   "passing": {
-    "minCorrect": 4
+    "minCorrect": 5
   },
   "questions": [
     {
-      "id": "5a043ed0",
+      "id": "f05bf63c",
       "type": "sequence",
       "text": {
-        "ja": "相手の2三を守る駒がいません。歩を交換して飛車を走らせ、手に入れた歩で角を取りましょう。",
-        "en": "Nothing protects White’s 2-3. Trade pawns to bring your rook out, then use the pawn you gained to win the bishop."
+        "ja": "相手の2三を守る駒がいません。歩を交換して飛車を走らせ、手に入れた歩で攻めましょう。",
+        "en": "Nothing protects White’s 2-3. Trade pawns to bring your rook out, then attack with the pawn you gained."
       },
-      "sfen": "lnsgkgsnl/1r5b1/2ppppppp/p8/1p5P1/9/PPPPPPP1P/1BG4R1/LNS1KGSNL b - 1",
+      "sfen": "ln1gkgsnl/1r1s3b1/p1ppppppp/9/1p5P1/9/PPPPPPP1P/1BG4R1/LNS1KGSNL b - 1",
       "steps": [
         {
           "answers": [
@@ -27,17 +27,11 @@
           "answers": [
             "2h2d"
           ],
-          "reply": "9d9e"
+          "reply": "4a3b"
         },
         {
           "answers": [
             "P*2c"
-          ],
-          "reply": "3c3d"
-        },
-        {
-          "answers": [
-            "2c2b+"
           ]
         }
       ],
@@ -47,7 +41,7 @@
       }
     },
     {
-      "id": "68cc3219",
+      "id": "6c6ccb9e",
       "type": "choice",
       "text": {
         "ja": "歩の交換の途中です。飛車の次の一手は、どちらがよいでしょう。",
@@ -71,23 +65,39 @@
       }
     },
     {
-      "id": "8a3eb1cc",
-      "type": "move",
+      "id": "a0b5383d",
+      "type": "sequence",
       "text": {
-        "ja": "今度は、相手が歩を交換してきました。飛車を追い返しましょう。",
-        "en": "Now White has traded pawns too. Chase the rook away."
+        "ja": "相手が棒銀で来そうです。7九の銀を6八へ上がり、4九の金を5八へ寄せ、相手の銀が8五へ来たら銀で受けましょう。",
+        "en": "White seems to be planning a Climbing Silver. Move the silver on 7-9 to 6-8 and the gold on 4-9 to 5-8. When White’s silver reaches 8-5, meet it with your silver."
       },
-      "sfen": "lnsgk1snl/6gb1/p1ppppppp/9/9/1r7/P1PPPPP1P/1BG4R1/LNS1KGSNL b 2Pp 1",
-      "answers": [
-        "P*8g"
+      "sfen": "ln1gk1snl/1r4gb1/psppppppp/9/9/2P6/PP1PPPP1P/1BG2S1R1/LNS1KG1NL b Pp 1",
+      "steps": [
+        {
+          "answers": [
+            "7i6h"
+          ],
+          "reply": "8c7d"
+        },
+        {
+          "answers": [
+            "4i5h"
+          ],
+          "reply": "7d8e"
+        },
+        {
+          "answers": [
+            "6h7g"
+          ]
+        }
       ],
       "explanation": {
-        "ja": "正解は、8七に歩を打つ手です。7八の金が歩を守っているので、飛車は引くしかありません。",
-        "en": "Drop a pawn on 8-7. Your gold on 7-8 protects it, so the rook has to retreat."
+        "ja": "7七の銀が、8六を守っています。相手の攻めに合わせて、守りの駒を増やせました。",
+        "en": "Your silver on 7-7 guards 8-6. You added a defender just in time to meet the attack."
       }
     },
     {
-      "id": "80b3212e",
+      "id": "ebb04e5d",
       "type": "sequence",
       "text": {
         "ja": "相手の飛車が、3筋へ動きました。玉を2手で7八へ移し、右の金を寄せて、舟囲いを組みましょう。",
@@ -119,11 +129,11 @@
       }
     },
     {
-      "id": "cca5a516",
+      "id": "1cfc37d3",
       "type": "sequence",
       "text": {
-        "ja": "仕上げに、初手から指しましょう。飛車の前の歩を2五まで伸ばし、金で8七を守ったら、歩を交換して飛車を引きます。",
-        "en": "Now play from the very first move: push the rook’s pawn to 2-5, guard 8-7 with a gold, trade pawns, and pull the rook back."
+        "ja": "初手から指しましょう。飛車の前の歩を2五まで伸ばし、金で8七を守ったら、歩を交換して飛車を引きます。",
+        "en": "Play from the very first move: push the rook’s pawn to 2-5, guard 8-7 with a gold, trade pawns, and pull the rook back."
       },
       "sfen": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1",
       "steps": [
@@ -167,8 +177,65 @@
         }
       ],
       "explanation": {
-        "ja": "見事な序盤です。伸ばす、守る、交換する。この3つができれば、自信を持って対局を始められます。",
-        "en": "A fine opening: push, guard, trade. With these three steps you can start your games with confidence."
+        "ja": "伸ばす、守る、交換する。攻めの準備が整いました。次は、いよいよ仕上げです。",
+        "en": "Push, guard, trade. You are ready to attack. One last question to go."
+      }
+    },
+    {
+      "id": "b3eebf3c",
+      "type": "sequence",
+      "text": {
+        "ja": "仕上げの棒銀です。銀を3八、2七、3六、2五と進め、2四に歩を打って銀で取り返し、2三へ攻めこみましょう。",
+        "en": "The final Climbing Silver. Bring the silver to 3-8, 2-7, 3-6 and 2-5, drop a pawn on 2-4, take back with the silver, and enter on 2-3."
+      },
+      "sfen": "ln1gk1snl/1r1s2gb1/p1ppppppp/9/1p7/9/PPPPPPP1P/1BG4R1/LNS1KGSNL b P 1",
+      "steps": [
+        {
+          "answers": [
+            "3i3h"
+          ],
+          "reply": "6a5b"
+        },
+        {
+          "answers": [
+            "3h2g"
+          ],
+          "reply": "6c6d"
+        },
+        {
+          "answers": [
+            "2g3f"
+          ],
+          "reply": "6b6c"
+        },
+        {
+          "answers": [
+            "3f2e"
+          ],
+          "reply": "6c5d"
+        },
+        {
+          "answers": [
+            "P*2d"
+          ],
+          "reply": "2c2d"
+        },
+        {
+          "answers": [
+            "2e2d"
+          ],
+          "reply": "3c3d"
+        },
+        {
+          "answers": [
+            "2d2c+",
+            "2d2c"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "見事な棒銀です。伸ばす、守る、交換する、銀で攻める。この流れで、自信を持って対局を始めましょう。",
+        "en": "A splendid Climbing Silver: push, guard, trade, and attack with the silver. Start your games with confidence."
       }
     }
   ]

@@ -5,11 +5,11 @@
     "en": "Pushing the Rook’s Pawn"
   },
   "passing": {
-    "minCorrect": 4
+    "minCorrect": 5
   },
   "questions": [
     {
-      "id": "99497d69",
+      "id": "43f2df86",
       "type": "move",
       "text": {
         "ja": "対局の始まりです。飛車が前へ出られるように、飛車の前の歩を1つ進めましょう。",
@@ -25,13 +25,13 @@
       }
     },
     {
-      "id": "b2658780",
+      "id": "0aa156d4",
       "type": "move",
       "text": {
-        "ja": "相手も、飛車の前の歩を進めてきました。こちらはさらに、もう1つ進めましょう。",
-        "en": "Your opponent does the same. Push your pawn one more square."
+        "ja": "相手は銀を上がりました。こちらはさらに、もう1つ歩を進めましょう。",
+        "en": "Your opponent moved a silver. Push your pawn one more square."
       },
-      "sfen": "lnsgkgsnl/1r5b1/p1ppppppp/1p7/9/7P1/PPPPPPP1P/1B5R1/LNSGKGSNL b - 1",
+      "sfen": "ln1gkgsnl/1r1s3b1/ppppppppp/9/9/7P1/PPPPPPP1P/1B5R1/LNSGKGSNL b - 1",
       "answers": [
         "2f2e"
       ],
@@ -41,13 +41,13 @@
       }
     },
     {
-      "id": "38bf1ffe",
+      "id": "cfd01366",
       "type": "choice",
       "text": {
-        "ja": "次は2四の地点から攻めます。相手の2三の歩を守っている駒は、何枚でしょう。",
+        "ja": "次は2筋から攻めます。相手の2三の歩を守っている駒は、何枚でしょう。",
         "en": "You are about to attack on the 2-file. How many pieces protect White’s pawn on 2-3?"
       },
-      "sfen": "lnsgkgsnl/1r5b1/p1ppppppp/9/1p5P1/9/PPPPPPP1P/1B5R1/LNSGKGSNL b - 1",
+      "sfen": "ln2kgsnl/1r1sg2b1/ppppppppp/9/7P1/9/PPPPPPP1P/1B5R1/LNSGKGSNL b - 1",
       "choices": [
         {
           "ja": "0枚",
@@ -65,13 +65,13 @@
       }
     },
     {
-      "id": "1e883da7",
+      "id": "16c4f205",
       "type": "sequence",
       "text": {
-        "ja": "相手は守らずに、端の歩を突きました。歩をぶつけて飛車で取り返し、手に入れた歩を2三に打って、角を取りましょう。",
-        "en": "White pushed an edge pawn instead of defending. Offer your pawn, take back with the rook, then drop the pawn you gained on 2-3 to win the bishop."
+        "ja": "では攻めましょう。歩をぶつけて飛車で取り返し、手に入れた歩を2三に打ちます。",
+        "en": "Now attack. Offer your pawn, take back with the rook, then drop the pawn you gained on 2-3."
       },
-      "sfen": "lnsgkgsnl/1r5b1/2ppppppp/pp7/7P1/9/PPPPPPP1P/1B5R1/LNSGKGSNL b - 1",
+      "sfen": "ln2kgsnl/1r1sg2b1/ppppppppp/9/7P1/9/PPPPPPP1P/1B5R1/LNSGKGSNL b - 1",
       "steps": [
         {
           "answers": [
@@ -83,33 +83,43 @@
           "answers": [
             "2h2d"
           ],
-          "reply": "9d9e"
+          "reply": "4a3b"
         },
         {
           "answers": [
             "P*2c"
-          ],
-          "reply": "3c3d"
-        },
-        {
-          "answers": [
-            "2c2b+"
           ]
         }
       ],
       "explanation": {
-        "ja": "2三の歩を取れる駒がなく、角には逃げ道もありませんでした。守りがいない角の頭は、飛車と歩だけで攻められます。",
-        "en": "Nothing could take the pawn on 2-3, and the bishop had no escape. When its head is unguarded, a rook and a pawn are enough."
+        "ja": "早くも大成功です。相手はあわてて金を上がりましたが、もう間に合いません。角には逃げ道もありません。",
+        "en": "Already a big success. White hurried a gold up, but it is too late, and the bishop has no way out."
       }
     },
     {
-      "id": "bca8974c",
+      "id": "d0d0f36f",
+      "type": "move",
+      "text": {
+        "ja": "相手が、2三の歩を金で取りました。飛車で攻めこみましょう。",
+        "en": "White took the pawn on 2-3 with the gold. Break in with your rook."
+      },
+      "sfen": "ln2k1snl/1r1sg2b1/pppppppgp/7R1/9/9/PPPPPPP1P/1B7/LNSGKGSNL b 2p 1",
+      "answers": [
+        "2d2c+"
+      ],
+      "explanation": {
+        "ja": "歩1枚と引きかえに金を取り、竜ができました。次は角も取れそうです。",
+        "en": "You won a gold for a pawn and made a dragon. The bishop is next."
+      }
+    },
+    {
+      "id": "da60274b",
       "type": "choice",
       "text": {
-        "ja": "今度は、相手が金を3二へ上がりました。飛車1枚の攻めで、2三を破れるでしょうか。",
-        "en": "This time White moved a gold up to 3-2. Can your rook break through on 2-3 alone?"
+        "ja": "今度は、相手が早めに金を3二へ上がりました。飛車1枚の攻めで、2三を破れるでしょうか。",
+        "en": "This time White moved the gold to 3-2 early. Can your rook break through on 2-3 alone?"
       },
-      "sfen": "lnsgk1snl/1r4gb1/p1ppppppp/9/1p5P1/9/PPPPPPP1P/1BG4R1/LNS1KGSNL b - 1",
+      "sfen": "lnsgk1snl/1r4gb1/p1ppppppp/1p7/7P1/9/PPPPPPP1P/1B5R1/LNSGKGSNL b - 1",
       "choices": [
         {
           "ja": "破れる",
@@ -122,8 +132,8 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「破れない」です。金が2三を守っていて、攻め1枚に受け1枚です。金を1つ上がるだけで、角の頭は固くなります。",
-        "en": "No. The gold now protects 2-3: one attacker against one defender. A single gold move makes the bishop’s head solid."
+        "ja": "正解は「破れない」です。金が2三を守っていて、攻め1枚に受け1枚です。早めに金を1つ上がるだけで、角の頭は固くなります。",
+        "en": "No. The gold protects 2-3: one attacker against one defender. One early gold move makes the bishop’s head solid."
       }
     }
   ]

@@ -9,31 +9,31 @@
   },
   "questions": [
     {
-      "id": "c73fc3eb",
+      "id": "0f699232",
       "type": "choice",
       "text": {
-        "ja": "守らずにいたら、8筋の歩を交換され、8七に歩を打たれました。自分の角は、どうなるでしょう。",
-        "en": "You left the 8-file unguarded. White traded pawns there and dropped one on 8-7. What happens to your bishop?"
+        "ja": "相手に飛車先から攻められ、8七に歩を打たれました。あわてて7八に金を上がりましたが、守りは間に合っているでしょうか。",
+        "en": "White attacked on the 8-file and dropped a pawn on 8-7. You rushed your gold to 7-8. Is it in time to hold?"
       },
-      "sfen": "lnsgkgsnl/7b1/p1ppppppp/9/7PP/1r7/PpPPPPP2/1B5R1/LNSGKGSNL b P 1",
+      "sfen": "lnsgkgsnl/7b1/p1ppppppp/9/9/1r5P1/PpPPPPP1P/1BG1GS1R1/LNS1K2NL b P 1",
       "choices": [
         {
-          "ja": "逃げられる",
-          "en": "It can escape"
+          "ja": "間に合っている",
+          "en": "Yes, it holds"
         },
         {
-          "ja": "取られる",
-          "en": "It will be captured"
+          "ja": "間に合わない",
+          "en": "No, it is too late"
         }
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「取られる」です。角の行き先は、自分の駒でふさがっています。こうなる前に、角の頭を守りましょう。",
-        "en": "It will be captured: your own pieces block every way out. Guard the bishop’s head before this happens."
+        "ja": "正解は「間に合わない」です。歩を金で取ると飛車に取り返され、取らなければ角を取られます。もっと早く守る必要がありました。",
+        "en": "It is too late. If the gold takes the pawn, the rook takes the gold; if not, you lose the bishop. You needed to defend earlier."
       }
     },
     {
-      "id": "97cacd8f",
+      "id": "5a71d7e3",
       "type": "move",
       "text": {
         "ja": "相手の歩が8五まで来ました。金を1つ動かして、角の頭の8七を守りましょう。",
@@ -44,18 +44,18 @@
         "6i7h"
       ],
       "explanation": {
-        "ja": "正解は7八です。金は斜め前にも利くので、8七を守れます。相手の歩が8五まで来たら、7八の金を思い出しましょう。",
-        "en": "7-8. A gold covers the squares diagonally ahead, including 8-7. When White’s pawn reaches 8-5, think of this gold move."
+        "ja": "正解は7八です。金は斜め前にも利くので、8七を守れます。相手の歩が8五まで来たら、必ず金を上がりましょう。",
+        "en": "7-8. A gold covers the squares diagonally ahead, including 8-7. When White’s pawn reaches 8-5, always make this move."
       }
     },
     {
-      "id": "8b11da2f",
+      "id": "7d293764",
       "type": "sequence",
       "text": {
         "ja": "金で守ったところへ、相手が歩をぶつけてきました。歩で取り、飛車が出てきたら、8七に歩を打って守りましょう。",
         "en": "Your gold is in place, and White offers a pawn. Take it with your pawn, and when the rook comes out, drop a pawn on 8-7."
       },
-      "sfen": "lnsgkgsnl/1r5b1/p1ppppppp/9/7P1/1p7/PPPPPPP1P/1BG4R1/LNS1KGSNL b - 1",
+      "sfen": "lnsgk1snl/1r4gb1/p1ppppppp/9/9/1p7/PPPPPPP1P/1BG4R1/LNS1KGSNL b P 1",
       "steps": [
         {
           "answers": [
@@ -75,13 +75,13 @@
       }
     },
     {
-      "id": "0c3b0bce",
+      "id": "629c3fe9",
       "type": "move",
       "text": {
         "ja": "相手が、8七の歩を飛車で取って成りこんできました。あわてずに取り返しましょう。",
         "en": "White’s rook took the pawn on 8-7 and promoted. Stay calm and take it back."
       },
-      "sfen": "lnsgkgsnl/7b1/p1ppppppp/9/7P1/9/P+rPPPPP1P/1BG4R1/LNS1KGSNL b 2p 1",
+      "sfen": "lnsgk1snl/6gb1/p1ppppppp/9/9/9/P+rPPPPP1P/1BG4R1/LNS1KGSNL b P2p 1",
       "answers": [
         "7h8g"
       ],
@@ -91,7 +91,7 @@
       }
     },
     {
-      "id": "599dce6b",
+      "id": "48f1e561",
       "type": "choice",
       "text": {
         "ja": "おたがいに、飛車の前の歩が伸びました。まだどちらも守っていません。次の一手は、どちらがよいでしょう。",
