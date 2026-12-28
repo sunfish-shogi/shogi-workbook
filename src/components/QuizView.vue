@@ -6,6 +6,7 @@ import { loadCourseIndex, loadSection } from '../quiz/loader'
 import { applyUSIMove } from '../quiz/moves'
 import type { Question, Section } from '../quiz/types'
 import BoardView from './BoardView.vue'
+import PieceMovesChart from './PieceMovesChart.vue'
 
 const props = defineProps<{
   sectionId: string
@@ -33,6 +34,9 @@ const step = ref(0)
 /** 選択した選択肢のインデックス */
 const selectedChoice = ref<number | null>(null)
 
+/** 駒の動きの一覧を盤に重ねて表示しているか */
+const showMoves = ref(false)
+
 /** 複数手入力の問題で相手の応手を指すまでの待ち時間 (ms) */
 const REPLY_DELAY_MS = 500
 /** 相手の応手を待っているか */
@@ -59,6 +63,7 @@ function startQuestion() {
   status.value = 'answering'
   step.value = 0
   selectedChoice.value = null
+  showMoves.value = false
   sfen.value = question.value?.sfen
 }
 
@@ -173,6 +178,15 @@ function next() {
           {{ t('questionNumber', { n: index + 1 }) }}
           <small>{{ t('progress', { n: index + 1, total }) }}</small>
         </span>
+        <button
+          v-if="!finished && sfen"
+          type="button"
+          class="moves-button"
+          :aria-expanded="showMoves"
+          @click="showMoves = !showMoves"
+        >
+          {{ t('pieceMoves') }}
+        </button>
       </div>
       <div v-if="finished" class="result paper">
         <h3>{{ t('result') }}</h3>
@@ -204,11 +218,13 @@ function next() {
         <div v-if="sfen" class="board-area">
           <BoardView
             class="board"
+            :class="{ covered: showMoves }"
             :sfen="sfen"
             :interactive="question.type !== 'choice' && status === 'answering' && !waitingReply"
             @move="onMove"
           />
         </div>
+        <PieceMovesChart v-if="sfen && showMoves" class="moves" @close="showMoves = false" />
         <div class="panel">
           <div v-if="question.type === 'choice'" class="choices">
             <button
@@ -271,6 +287,13 @@ function next() {
   font-family: var(--font-gothic);
   font-weight: normal;
 }
+.moves-button {
+  padding: 2px 10px;
+  font-size: 0.85em;
+}
+.moves-button[aria-expanded='true'] {
+  background-color: var(--keyaki);
+}
 .question {
   flex: 1;
   min-height: 0;
@@ -310,6 +333,16 @@ function next() {
   isolation: isolate; /* 盤の中の z-index が、重ねて表示する結果より手前に出ないようにする */
   display: flex;
   justify-content: center;
+}
+/* 盤の端の文字が一覧の外にはみ出して見えないように、開いている間は隠す (大きさは保つ) */
+.board.covered {
+  visibility: hidden;
+}
+.moves {
+  grid-area: board;
+  min-height: 0;
+  min-width: 0;
+  z-index: 11; /* 画面の下部に重ねる結果よりも手前に出す */
 }
 .panel {
   grid-area: panel;
@@ -416,6 +449,19 @@ function next() {
 }
 /* 縦長の画面では、盤ができるだけ大きく残るように選択肢と結果を詰めて並べる */
 @media not ((min-aspect-ratio: 1/1) and (min-width: 640px)) {
+  /* 「駒の動き」のボタンまで 1 行に収める */
+  .heading {
+    align-items: center;
+    gap: 2px 8px;
+  }
+  .heading h2 {
+    font-size: 1.15em;
+    letter-spacing: 0;
+  }
+  .moves-button {
+    padding: 1px 8px;
+    font-size: 0.8em;
+  }
   .question.with-board {
     /* 収まらない場合は盤を縮めすぎず、スクロールさせる */
     grid-template-rows: auto minmax(min(320px, 60dvh), 1fr) auto;
