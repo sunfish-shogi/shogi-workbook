@@ -1,0 +1,92 @@
+{
+  "id": "dragon-one-gap",
+  "title": {
+    "ja": "一間竜",
+    "en": "Dragon One Square Away"
+  },
+  "passing": {
+    "minCorrect": 4
+  },
+  "questions": [
+    {
+      "id": "5479332a",
+      "type": "move",
+      "text": {
+        "ja": "竜が玉から1マス空けて迫る形を「一間竜（いっけんりゅう）」といいます。竜の利きを生かして、金で詰ましましょう。",
+        "en": "A dragon bearing down on the king from one square away is called \"ikken-ryū\". Use its reach and checkmate with your gold."
+      },
+      "sfen": "6+Rgk/9/5pp1p/7p1/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*2b"
+      ],
+      "explanation": {
+        "ja": "正解は2二です。竜の斜めの利きが金を支えています。しかも2一の金は、動くと玉が竜に取られるので、2二の金を取れません。",
+        "en": "2-2. The dragon’s diagonal reach supports your gold. And the gold on 2-1 cannot take it, because moving would expose the king to the dragon."
+      }
+    },
+    {
+      "id": "906b63bb",
+      "type": "move",
+      "text": {
+        "ja": "今度は、玉も竜も二段目にいます。金で詰ましましょう。",
+        "en": "This time the king and the dragon are both on the second rank. Checkmate with your gold."
+      },
+      "sfen": "5g1nl/6+Rsk/4ppp2/8p/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*2c"
+      ],
+      "explanation": {
+        "ja": "正解は2三です。3二の竜が金を支えています。2二の銀は、動くと玉が竜に取られるので、金を取れません。",
+        "en": "2-3, supported by the dragon on 3-2. The silver on 2-2 cannot take the gold without exposing the king to the dragon."
+      }
+    },
+    {
+      "id": "40ad8145",
+      "type": "move",
+      "text": {
+        "ja": "左側の玉です。持ち駒は銀。銀の利きを思い出して、1手で詰ましましょう。",
+        "en": "The king is on the left, and you have a silver in hand. Remember how a silver attacks, and checkmate in one move."
+      },
+      "sfen": "l2g5/kg+R6/ppnpp4/2p6/9/9/9/9/9 b S 1",
+      "answers": [
+        "S*8a"
+      ],
+      "explanation": {
+        "ja": "正解は8一です。銀の斜め後ろの利きで王手しています。7二の竜が銀を支え、8二の金は動けないので、銀を取れません。",
+        "en": "8-1. The silver gives check with its diagonal backward attack. The dragon on 7-2 supports it, and the pinned gold on 8-2 cannot take it."
+      }
+    },
+    {
+      "id": "a27d3072",
+      "type": "move",
+      "text": {
+        "ja": "玉が最初の位置にいます。持ち駒がなくても、盤の上の駒を動かして、1手で詰ましましょう。",
+        "en": "The king is still on its starting square. Even with nothing in hand, move a piece on the board and checkmate in one move."
+      },
+      "sfen": "ln1gkg+R2/3s2s2/p1pppP3/9/9/9/9/9/9 b - 1",
+      "answers": [
+        "4c4b+"
+      ],
+      "explanation": {
+        "ja": "正解は、4三の歩を4二へ進めて成る手です。3一の竜が「と金」を支えています。4一の金は動けないので、と金を取れません。",
+        "en": "Push the pawn from 4-3 to 4-2 and promote. The dragon on 3-1 supports it, and the pinned gold on 4-1 cannot take it."
+      }
+    },
+    {
+      "id": "6a23454e",
+      "type": "move",
+      "text": {
+        "ja": "竜が下から迫る、縦の一間竜です。盤の上の駒を動かして、1手で詰ましましょう。",
+        "en": "Here the dragon bears down along the file. Move a piece on the board and checkmate in one move."
+      },
+      "sfen": "lnsk5/3g5/ppp+Rppp2/5N3/9/9/9/9/9 b - 1",
+      "answers": [
+        "4d5b+"
+      ],
+      "explanation": {
+        "ja": "正解は、桂馬を5二へ跳ねて成る手です。6三の竜が成桂を支えています。6二の金は動けないので、成桂を取れません。",
+        "en": "Jump the knight to 5-2 and promote. The dragon on 6-3 supports it, and the pinned gold on 6-2 cannot take it."
+      }
+    }
+  ]
+}

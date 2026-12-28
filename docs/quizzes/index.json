@@ -236,6 +236,57 @@
           }
         }
       ]
+    },
+    {
+      "id": "basic-checkmates",
+      "title": {
+        "ja": "基本の詰み",
+        "en": "Basic Checkmates"
+      },
+      "sections": [
+        {
+          "id": "gold-on-head",
+          "title": {
+            "ja": "頭金",
+            "en": "Gold on the Head"
+          }
+        },
+        {
+          "id": "gold-placement",
+          "title": {
+            "ja": "金の打ち場所",
+            "en": "Where to Drop the Gold"
+          }
+        },
+        {
+          "id": "silver-mates",
+          "title": {
+            "ja": "銀で詰ます",
+            "en": "Checkmating with a Silver"
+          }
+        },
+        {
+          "id": "dragon-one-gap",
+          "title": {
+            "ja": "一間竜",
+            "en": "Dragon One Square Away"
+          }
+        },
+        {
+          "id": "promotion-mates",
+          "title": {
+            "ja": "成って詰ます",
+            "en": "Checkmating by Promotion"
+          }
+        },
+        {
+          "id": "basic-checkmates-review",
+          "title": {
+            "ja": "総まとめ",
+            "en": "Basic Checkmates Review"
+          }
+        }
+      ]
     }
   ]
 }

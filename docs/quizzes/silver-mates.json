@@ -1,0 +1,92 @@
+{
+  "id": "silver-mates",
+  "title": {
+    "ja": "銀で詰ます",
+    "en": "Checkmating with a Silver"
+  },
+  "passing": {
+    "minCorrect": 4
+  },
+  "questions": [
+    {
+      "id": "92ce896a",
+      "type": "move",
+      "text": {
+        "ja": "持ち駒は銀だけです。相手の駒が玉のじゃまをしていることに注目して、1手で詰ましましょう。",
+        "en": "You only have a silver in hand. Notice how White’s own pieces are in the king’s way, and checkmate in one move."
+      },
+      "sfen": "5gsnl/7k1/5pp1p/7P1/9/9/9/9/9 b S 1",
+      "answers": [
+        "S*2c"
+      ],
+      "explanation": {
+        "ja": "正解は2三です。銀は真横に利きませんが、1三と3三は相手自身の歩がふさいでいます。逃げ道が狭ければ、銀でも詰みます。",
+        "en": "2-3. A silver does not attack sideways, but White’s own pawns block 1-3 and 3-3. When the king is cramped, a silver is enough."
+      }
+    },
+    {
+      "id": "1dcedd9a",
+      "type": "move",
+      "text": {
+        "ja": "桂馬の利きを生かして、1手で詰ましましょう。",
+        "en": "Use your knight’s reach to checkmate in one move."
+      },
+      "sfen": "lnsg5/k8/p1pp5/9/N8/9/9/9/9 b S 1",
+      "answers": [
+        "S*8c"
+      ],
+      "explanation": {
+        "ja": "正解は8三です。9五の桂馬が銀を支えています。銀は斜め前に利くので、玉の斜めから打つ手が有力です。",
+        "en": "8-3, supported by the knight on 9-5. A silver attacks diagonally forward, so dropping it at an angle to the king works well."
+      }
+    },
+    {
+      "id": "6e605144",
+      "type": "move",
+      "text": {
+        "ja": "玉の逃げ道はどこでしょう。盤の上の歩と桂馬を生かして、1手で詰ましましょう。",
+        "en": "Where could the king escape? Use your pawn and knight to checkmate in one move."
+      },
+      "sfen": "5ksnl/6g2/4pPppp/3N5/9/9/9/9/9 b S 1",
+      "answers": [
+        "S*5b"
+      ],
+      "explanation": {
+        "ja": "正解は5二です。6四の桂馬が銀を支え、4三の歩が4二への逃げ道をふさいでいます。",
+        "en": "5-2. The knight on 6-4 supports the silver, and the pawn on 4-3 covers the escape square 4-2."
+      }
+    },
+    {
+      "id": "9c13ebad",
+      "type": "move",
+      "text": {
+        "ja": "銀は斜め後ろにも利きます。その利きを生かして、1手で詰ましましょう。",
+        "en": "A silver also attacks diagonally backward. Use that to checkmate in one move."
+      },
+      "sfen": "4+R3l/7sk/4pp1pp/6p2/9/9/9/9/9 b S 1",
+      "answers": [
+        "S*2a"
+      ],
+      "explanation": {
+        "ja": "正解は2一です。玉の後ろの斜めから、銀の斜め後ろの利きで王手しています。5一の竜が銀を支えています。",
+        "en": "2-1. The silver gives check from behind with its diagonal backward attack, and the dragon on 5-1 supports it."
+      }
+    },
+    {
+      "id": "a5c2e8c8",
+      "type": "move",
+      "text": {
+        "ja": "盤の上の銀を動かして、1手で詰ましましょう。成るかどうかも考えてください。",
+        "en": "Move the silver on the board and checkmate in one move. Think about whether to promote."
+      },
+      "sfen": "6snl/4Sskb1/4Npppp/9/9/9/9/9/9 b - 1",
+      "answers": [
+        "5b4a"
+      ],
+      "explanation": {
+        "ja": "正解は4一銀不成です。銀のままなら、斜め後ろの玉に利きます。成ると金と同じ動きになり、王手になりません。",
+        "en": "4-1 without promoting. As a silver it attacks the king diagonally behind it. Promoted, it moves like a gold and gives no check."
+      }
+    }
+  ]
+}

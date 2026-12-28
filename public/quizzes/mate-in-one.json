@@ -12,7 +12,7 @@
       "id": "8041a7c1",
       "type": "move",
       "text": {
-        "ja": "1手で詰ませる問題を「1手詰（いってづめ）」といいます。まずは復習です。金を打って詰ませましょう。",
+        "ja": "1手で詰ます問題を「1手詰（いってづめ）」といいます。まずは復習です。金を打って詰ましましょう。",
         "en": "Eight puzzles, one move each. A warm-up first: drop the gold for checkmate."
       },
       "sfen": "7kl/9/6S2/9/9/9/9/9/9 b G 1",
@@ -28,7 +28,7 @@
       "id": "14deab4c",
       "type": "move",
       "text": {
-        "ja": "持ち駒の銀で詰ませましょう。",
+        "ja": "持ち駒の銀で詰ましましょう。",
         "en": "Give checkmate with the silver in your hand."
       },
       "sfen": "4k4/9/4G4/9/9/9/9/9/9 b S 1",
@@ -44,7 +44,7 @@
       "id": "625ef255",
       "type": "move",
       "text": {
-        "ja": "飛車で詰ませましょう。桂馬が守っているのはどこでしょう。",
+        "ja": "飛車で詰ましましょう。桂馬が守っているのはどこでしょう。",
         "en": "Give checkmate with the rook. Which square does your knight protect?"
       },
       "sfen": "8k/9/6N2/9/9/9/9/7R1/9 b - 1",
@@ -60,7 +60,7 @@
       "id": "5bd713e0",
       "type": "move",
       "text": {
-        "ja": "角で詰ませましょう。",
+        "ja": "角で詰ましましょう。",
         "en": "Give checkmate with the bishop."
       },
       "sfen": "9/8k/7L1/9/4B4/9/9/9/9 b - 1",
@@ -92,7 +92,7 @@
       "id": "3e4fa00e",
       "type": "move",
       "text": {
-        "ja": "盤の上の銀と角だけで詰ませましょう。成るかどうかも考えてください。",
+        "ja": "盤の上の銀と角だけで詰ましましょう。成るかどうかも考えてください。",
         "en": "Use only the silver and bishop on the board. Think about whether to promote."
       },
       "sfen": "6k2/9/5S3/4B4/9/9/9/9/9 b - 1",
@@ -108,7 +108,7 @@
       "id": "1540398f",
       "type": "move",
       "text": {
-        "ja": "相手の守りの金がじゃまをしています。竜で詰ませましょう。",
+        "ja": "相手の守りの金がじゃまをしています。竜で詰ましましょう。",
         "en": "The gold is defending the king. Give checkmate with your dragon."
       },
       "sfen": "7nl/1+R4gk1/5S2p/9/9/9/9/9/9 b - 1",
@@ -124,7 +124,7 @@
       "id": "f9d8cee1",
       "type": "move",
       "text": {
-        "ja": "最後は桂馬の出番です。合駒ができない王手で詰ませましょう。",
+        "ja": "最後は桂馬の出番です。合駒ができない王手で詰ましましょう。",
         "en": "Finally, the knight. Use a check that cannot be blocked to give checkmate."
       },
       "sfen": "7nl/7sk/6G1p/9/9/9/9/9/9 b N 1",

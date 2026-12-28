@@ -12,7 +12,7 @@
       "id": "214e8bda",
       "type": "choice",
       "text": {
-        "ja": "王手をどうやっても防げない状態を「詰み（つみ）」といい、詰ませたほうの勝ちです。相手の玉は詰んでいるでしょうか。",
+        "ja": "王手をどうやっても防げない状態を「詰み（つみ）」といい、詰ましたほうの勝ちです。相手の玉は詰んでいるでしょうか。",
         "en": "If a check cannot be stopped, it is checkmate and the game is won. Is the opponent's king checkmated?"
       },
       "sfen": "4k4/4G4/4P4/9/9/9/9/9/9 w - 1",
@@ -60,7 +60,7 @@
       "id": "b31f2d04",
       "type": "move",
       "text": {
-        "ja": "今度は自分で詰ませましょう。持ち駒の金を打って、1手で詰ませてください。",
+        "ja": "今度は自分で詰ましましょう。持ち駒の金を打って、1手で詰ましてください。",
         "en": "Your turn. Drop the gold to give checkmate in one move."
       },
       "sfen": "4k4/9/4P4/9/9/9/9/9/9 b G 1",
@@ -100,7 +100,7 @@
       "id": "162f041c",
       "type": "move",
       "text": {
-        "ja": "歩がなくても、ほかの駒が守っていれば大丈夫です。持ち駒の金で、1手で詰ませましょう。",
+        "ja": "歩がなくても、ほかの駒が守っていれば大丈夫です。持ち駒の金で、1手で詰ましましょう。",
         "en": "Any piece can protect the gold, not just a pawn. Drop it to give checkmate in one move."
       },
       "sfen": "8k/9/7B1/9/9/9/9/9/9 b G 1",
@@ -139,7 +139,7 @@
       "id": "40d450a1",
       "type": "move",
       "text": {
-        "ja": "まとめの問題です。飛車を使って、1手で詰ませましょう。",
+        "ja": "まとめの問題です。飛車を使って、1手で詰ましましょう。",
         "en": "Review: use the rook to give checkmate in one move."
       },
       "sfen": "6knl/9/4S4/9/9/9/9/5R3/9 b - 1",

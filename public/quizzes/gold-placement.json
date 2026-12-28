@@ -1,0 +1,92 @@
+{
+  "id": "gold-placement",
+  "title": {
+    "ja": "金の打ち場所",
+    "en": "Where to Drop the Gold"
+  },
+  "passing": {
+    "minCorrect": 4
+  },
+  "questions": [
+    {
+      "id": "002353f6",
+      "type": "move",
+      "text": {
+        "ja": "金で詰ます形は、頭金だけではありません。玉のまわりをよく見て、1手で詰ましましょう。",
+        "en": "A gold in front of the king is not the only way to checkmate. Look all around the king and checkmate in one move."
+      },
+      "sfen": "5g1nl/8k/5pS1p/9/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*2b"
+      ],
+      "explanation": {
+        "ja": "正解は2二です。玉の真横に打つ金を「腹金（はらきん）」といいます。3三の銀が金を支えています。",
+        "en": "2-2. A gold dropped right beside the king is called \"hara-kin\". The silver on 3-3 supports it."
+      }
+    },
+    {
+      "id": "1a5e8880",
+      "type": "move",
+      "text": {
+        "ja": "玉がすみに囲われています。桂馬の利きを生かして、1手で詰ましましょう。",
+        "en": "The king is tucked into the corner. Use your knight’s reach to checkmate in one move."
+      },
+      "sfen": "8k/5g1sl/4p1Npp/9/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*2a"
+      ],
+      "explanation": {
+        "ja": "正解は2一です。3三の桂馬が2一の金を支えています。香車と銀が壁になって、玉は動けません。",
+        "en": "2-1, supported by the knight on 3-3. White’s own lance and silver wall the king in."
+      }
+    },
+    {
+      "id": "04a3e39a",
+      "type": "move",
+      "text": {
+        "ja": "竜の利きを生かして、1手で詰ましましょう。",
+        "en": "Use your dragon’s reach to checkmate in one move."
+      },
+      "sfen": "3s1ksnl/6g2/2pp+R1ppp/9/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*5a"
+      ],
+      "explanation": {
+        "ja": "正解は5一です。これも腹金です。5三の竜が金を支え、4二への逃げ道もふさいでいます。",
+        "en": "5-1, another hara-kin. The dragon on 5-3 supports the gold and also covers 4-2."
+      }
+    },
+    {
+      "id": "5773ddc4",
+      "type": "move",
+      "text": {
+        "ja": "2四の歩の利きを生かして、1手で詰ましましょう。",
+        "en": "Use the support of your pawn on 2-4 to checkmate in one move."
+      },
+      "sfen": "5gsnl/8k/5pp2/7Pp/9/9/9/9/9 b G 1",
+      "answers": [
+        "G*2c"
+      ],
+      "explanation": {
+        "ja": "正解は2三です。金は斜め前にも利くので、玉の斜めからでも詰ますことができます。",
+        "en": "2-3. A gold also attacks diagonally forward, so it can checkmate from an angle."
+      }
+    },
+    {
+      "id": "eba33811",
+      "type": "move",
+      "text": {
+        "ja": "今度は、玉が三段目まで出てきています。竜の利きを生かして、1手で詰ましましょう。",
+        "en": "This time the king has come out to the third rank. Use your dragon’s reach to checkmate in one move."
+      },
+      "sfen": "7n1/4+R4/5p1pk/6p1p/7P1/9/9/9/9 b G 1",
+      "answers": [
+        "G*1b"
+      ],
+      "explanation": {
+        "ja": "正解は1二です。玉の後ろに打つ金を「尻金（しりきん）」といいます。竜が金を支え、2五の歩が2四への逃げ道をふさいでいます。",
+        "en": "1-2. A gold dropped right behind the king is called \"shiri-kin\". The dragon supports it, and the pawn on 2-5 covers 2-4."
+      }
+    }
+  ]
+}

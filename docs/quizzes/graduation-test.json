@@ -120,11 +120,11 @@
       },
       "choices": [
         {
-          "ja": "盤の上の歩を進めて詰ませる",
+          "ja": "盤の上の歩を進めて詰ます",
           "en": "Checkmate by moving a pawn on the board"
         },
         {
-          "ja": "持ち駒の歩を打って詰ませる",
+          "ja": "持ち駒の歩を打って詰ます",
           "en": "Checkmate by dropping a pawn"
         },
         {
@@ -134,7 +134,7 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「持ち駒の歩を打って詰ませる」です。「打ち歩詰め」という反則です。",
+        "ja": "正解は「持ち駒の歩を打って詰ます」です。「打ち歩詰め」という反則です。",
         "en": "Checkmate by dropping a pawn. This foul is called uchifuzume."
       }
     },
@@ -185,7 +185,7 @@
       "id": "27ced1c8",
       "type": "move",
       "text": {
-        "ja": "1手詰です。持ち駒の金か銀を打って、詰ませましょう。",
+        "ja": "1手詰です。持ち駒の金か銀を打って、詰ましましょう。",
         "en": "Mate in one: drop either your gold or your silver to give checkmate."
       },
       "sfen": "6kgl/7s1/8p/5L3/9/9/9/9/9 b GS 1",
@@ -201,7 +201,7 @@
       "id": "f04a321c",
       "type": "sequence",
       "text": {
-        "ja": "最後の問題です。金を2枚続けて打って、相手の玉を詰ませましょう。",
+        "ja": "最後の問題です。金を2枚続けて打って、相手の玉を詰ましましょう。",
         "en": "The final question! Drop your two golds, one after the other, to checkmate the king."
       },
       "sfen": "7nl/7k1/6Ppp/9/9/9/9/9/9 b 2G 1",
