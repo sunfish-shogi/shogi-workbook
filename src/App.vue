@@ -11,6 +11,9 @@ const currentSectionId = ref<string | null>(null)
 /** ライセンス画面を表示中か */
 const showLicenses = ref(false)
 
+/** ファビコンと同じ画像 */
+const icon = `${import.meta.env.BASE_URL}favicon.png`
+
 function backToMain() {
   currentSectionId.value = null
   showLicenses.value = false
@@ -20,7 +23,7 @@ function backToMain() {
 <template>
   <div class="app">
     <header class="header">
-      <h1 class="title">{{ t('appTitle') }}</h1>
+      <h1 class="title"><img :src="icon" alt="" />{{ t('appTitle') }}</h1>
       <div class="header-controls">
         <button v-if="currentSectionId || showLicenses" type="button" @click="backToMain">
           {{ t('back') }}
@@ -73,10 +76,16 @@ body {
   border-bottom: 4px double var(--ink);
 }
 .title {
+  display: flex;
+  align-items: center;
+  gap: 0.3em;
   margin: 0;
   color: var(--ink);
   font-size: clamp(1.1em, 4vw, 1.5em);
   white-space: nowrap;
+}
+.title img {
+  height: 1.5em;
 }
 .header-controls {
   font-size: 0.9em;
@@ -85,6 +94,24 @@ body {
   gap: 8px;
   flex-wrap: wrap;
   justify-content: flex-end;
+}
+/* 幅の狭い画面でも、右の操作が折り返してヘッダーが高くならないようにする */
+@media (max-width: 380px) {
+  .header {
+    gap: 4px;
+    padding: 6px 8px;
+  }
+  .title {
+    letter-spacing: 0;
+  }
+  .header-controls button {
+    padding: 6px 12px;
+  }
+}
+@media (max-width: 340px) {
+  .title img {
+    display: none;
+  }
 }
 .content {
   flex: 1;
