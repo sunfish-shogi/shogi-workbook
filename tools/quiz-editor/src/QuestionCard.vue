@@ -6,6 +6,8 @@ import type { LocalizedText, Question } from '../../../src/quiz/types'
 import { moveText } from './board'
 import EditorBoard from './EditorBoard.vue'
 import type { MateResult } from './mate'
+import MoveInput from './MoveInput.vue'
+import { isLegal, normalizeSfen, positionFor } from './position'
 
 const props = defineProps<{
   index: number
@@ -101,6 +103,28 @@ function setSfen(sfen: string) {
   if (sfen || q.value.type !== 'choice') q.value.sfen = sfen
   else delete q.value.sfen
 }
+/** 入力欄の SFEN。読み取れない場合も、直せるようにそのまま残す */
+const inputSfen = (value: string) => setSfen(normalizeSfen(value) ?? value.trim())
+const clipboardMessage = ref<{ ok: boolean; text: string } | null>(null)
+async function copySfen() {
+  try {
+    await navigator.clipboard.writeText(q.value.sfen ?? '')
+    clipboardMessage.value = { ok: true, text: 'コピーしました' }
+  } catch {
+    clipboardMessage.value = { ok: false, text: 'コピーできませんでした' }
+  }
+}
+async function pasteSfen() {
+  try {
+    const sfen = normalizeSfen(await navigator.clipboard.readText())
+    if (sfen) setSfen(sfen)
+    clipboardMessage.value = sfen
+      ? { ok: true, text: '貼り付けました' }
+      : { ok: false, text: 'クリップボードの内容を SFEN として読み取れません' }
+  } catch {
+    clipboardMessage.value = { ok: false, text: 'クリップボードを読み取れません。ブラウザーの許可を確認してください' }
+  }
+}
 function setText(text: LocalizedText, lang: 'ja' | 'en', value: string) {
   if (lang === 'en' && !value) delete text.en
   else text[lang] = value
@@ -111,30 +135,32 @@ function setExplanation(lang: 'ja' | 'en', value: string) {
   if (text.ja || text.en) q.value.explanation = text
   else delete q.value.explanation
 }
-const splitMoves = (value: string) => value.split(/[\s,、]+/).filter(Boolean)
-function setReply(step: { reply?: string }, value: string) {
-  if (value.trim()) step.reply = value.trim()
+function setReply(step: { reply?: string }, moves: string[]) {
+  if (moves.length) step.reply = moves[0]
   else delete step.reply
 }
-/** 各手番の局面 (最初の正解をたどったもの)。指し手を日本語で表示するために使う */
+/** 各手番の局面と、応手を指す局面。正解が複数ある場合は、枝分かれした全ての局面を持つ */
 const stepPositions = computed(() => {
-  const list: string[] = []
-  let sfen = q.value.sfen ?? ''
+  const list: { before: string[]; after: string[] }[] = []
+  let before = [q.value.sfen ?? '']
   if (q.value.type === 'sequence') {
-    for (const step of q.value.steps) {
-      list.push(sfen)
-      sfen = (step.answers[0] && applyUSIMove(sfen, step.answers[0])) || sfen
-      sfen = (step.reply && applyUSIMove(sfen, step.reply)) || sfen
+    for (const { answers, reply } of q.value.steps) {
+      const after = advance(before, answers)
+      list.push({ before, after })
+      before = reply ? advance(after, [reply]) : after
     }
   }
   return list
 })
-const replyText = (i: number) => {
-  if (q.value.type !== 'sequence') return ''
-  const { answers, reply } = q.value.steps[i]
-  const sfen = answers[0] && applyUSIMove(stepPositions.value[i], answers[0])
-  return sfen && reply ? moveText(sfen, reply) : ''
+function advance(sfens: string[], moves: string[]): string[] {
+  const nexts = sfens.flatMap((sfen) =>
+    moves.filter((usi) => isLegal(sfen, usi)).map((usi) => applyUSIMove(sfen, usi)),
+  )
+  const valid = nexts.filter((sfen) => sfen !== null)
+  return valid.length ? valid : sfens
 }
+const movesText = (sfens: string[], moves: string[]) =>
+  moves.map((usi) => moveText(positionFor(sfens, usi), usi)).join('、')
 function removeChoice(i: number) {
   if (q.value.type !== 'choice') return
   q.value.choices.splice(i, 1)
@@ -217,27 +243,35 @@ const mateReport = computed(() => {
           <textarea :value="q.explanation?.ja" rows="3" @input="setExplanation('ja', ($event.target as HTMLTextAreaElement).value)" />
           <textarea lang="en" :value="q.explanation?.en" rows="3" @input="setExplanation('en', ($event.target as HTMLTextAreaElement).value)" />
         </div>
-        <label class="field one">
+        <div class="field one">
           <span>SFEN</span>
-          <input class="sfen" :value="q.sfen" spellcheck="false" @change="setSfen(($event.target as HTMLInputElement).value.trim())" />
-        </label>
+          <div class="sfen-field">
+            <input class="sfen" :value="q.sfen" spellcheck="false" @change="inputSfen(($event.target as HTMLInputElement).value)" />
+            <button type="button" class="copy" @click="copySfen">コピー</button>
+            <button type="button" class="paste" @click="pasteSfen">貼り付け</button>
+          </div>
+          <em v-if="clipboardMessage" :class="{ ng: !clipboardMessage.ok }">{{ clipboardMessage.text }}</em>
+        </div>
 
-        <label v-if="q.type === 'move'" class="field one">
+        <div v-if="q.type === 'move'" class="field one">
           <span>正解</span>
-          <input class="answers" :value="q.answers.join(' ')" spellcheck="false" @change="q.answers = splitMoves(($event.target as HTMLInputElement).value)" />
-          <em>{{ q.answers.map((usi) => moveText(q.sfen ?? '', usi)).join('、') }}</em>
-        </label>
+          <MoveInput class="answers" :moves="q.answers" :sfens="[q.sfen]" @change="q.answers = $event" />
+          <em>{{ movesText([q.sfen], q.answers) }}</em>
+        </div>
 
         <template v-if="q.type === 'sequence'">
           <div v-for="(step, i) in q.steps" :key="i" class="field one">
             <span>{{ i + 1 }}手目</span>
             <div class="step">
-              <input :value="step.answers.join(' ')" spellcheck="false" title="正解 (空白区切りで複数)" @change="step.answers = splitMoves(($event.target as HTMLInputElement).value)" />
+              <MoveInput :moves="step.answers" :sfens="stepPositions[i].before" title="正解 (空白区切りで複数)" @change="step.answers = $event" />
               <span>応手</span>
-              <input :value="step.reply" spellcheck="false" @change="setReply(step, ($event.target as HTMLInputElement).value)" />
+              <MoveInput single :moves="step.reply ? [step.reply] : []" :sfens="stepPositions[i].after" @change="setReply(step, $event)" />
               <button type="button" @click="q.steps.splice(i, 1)">×</button>
             </div>
-            <em>{{ step.answers.map((usi) => moveText(stepPositions[i], usi)).join('、') }} {{ replyText(i) }}</em>
+            <em>
+              {{ movesText(stepPositions[i].before, step.answers) }}
+              {{ step.reply ? movesText(stepPositions[i].after, [step.reply]) : '' }}
+            </em>
           </div>
           <button type="button" @click="q.steps.push({ answers: [] })">手を追加</button>
         </template>

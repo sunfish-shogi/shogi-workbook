@@ -40,7 +40,10 @@ main { padding: 0 12px 40px; }
 .field { display: grid; grid-template-columns: 52px 1fr 1fr; gap: 4px; }
 .field.one { grid-template-columns: 52px 1fr; }
 .field em { grid-column: 2 / -1; font-style: normal; color: #1b6e2c; }
-.step { display: grid; grid-template-columns: 2fr auto 1fr auto; gap: 4px; align-items: center; }
+.field em.ng { color: #b00020; }
+.sfen-field { display: flex; gap: 4px; }
+.sfen-field button { flex: none; }
+.step { display: grid; grid-template-columns: 2fr auto 1fr auto; gap: 4px; align-items: start; }
 .choice { display: grid; grid-template-columns: 20px 1fr 1fr auto; gap: 4px; }
 .mate { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
 .mate b { margin-right: 6px; font-weight: normal; }

@@ -82,3 +82,46 @@ export function moveText(sfen: string, usi: string): string {
   const suffix = m[6] ? '成' : couldPromote ? '不成' : ''
   return `${mark}${to}${pieceName(piece.kind, piece.promoted)}${suffix}(${m[1]}${y + 1})`
 }
+
+const csaNames: Record<string, string> = {
+  k: 'OU', r: 'HI', b: 'KA', g: 'KI', s: 'GI', n: 'KE', l: 'KY', p: 'FU',
+  '+r': 'RY', '+b': 'UM', '+s': 'NG', '+n': 'NK', '+l': 'NY', '+p': 'TO',
+}
+const usiPattern = /^(?:([1-9])([a-i])|([RBGSNLP])\*)([1-9])([a-i])(\+?)$/
+const digit = (rank: string) => 'abcdefghi'.indexOf(rank) + 1
+const rankOf = (n: string) => 'abcdefghi'[Number(n) - 1]
+
+/** USI 形式の指し手を CSA 形式 (手番の符号は省く) にする。動かす駒が無い場合は null を返す */
+export function usiToCsa(sfen: string, usi: string): string | null {
+  const board = parseBoard(sfen)
+  const m = usiPattern.exec(usi)
+  if (!board || !m) return null
+  const to = `${m[4]}${digit(m[5])}`
+  if (m[3]) return `00${to}${csaNames[m[3].toLowerCase()]}`
+  const piece = board.squares[digit(m[2]) - 1][9 - Number(m[1])]
+  if (piece?.side !== board.turn) return null
+  const name = csaNames[(piece.promoted || m[6] ? '+' : '') + piece.kind]
+  return name ? `${m[1]}${digit(m[2])}${to}${name}` : null
+}
+
+/** 入力された指し手 (CSA 形式。USI 形式も可) を USI 形式にする。局面と合わない場合は null を返す */
+export function parseMoveInput(sfen: string, text: string): string | null {
+  const board = parseBoard(sfen)
+  if (!board) return null
+  const m = /^[+-]?(\d)(\d)([1-9])([1-9])([A-Z]{2})$/i.exec(text)
+  if (!m) {
+    const usi = text.replace(/^[a-z]\*/, (s) => s.toUpperCase())
+    return usiPattern.test(usi) ? usi : null
+  }
+  const to = m[3] + rankOf(m[4])
+  const key = Object.keys(csaNames).find((k) => csaNames[k] === m[5].toUpperCase())
+  if (!key) return null
+  if (m[1] + m[2] === '00') return handKinds.includes(key) ? `${key.toUpperCase()}*${to}` : null
+  if (m[1] === '0' || m[2] === '0') return null
+  const piece = board.squares[Number(m[2]) - 1][9 - Number(m[1])]
+  if (piece?.side !== board.turn || piece.kind !== key.replace('+', '')) return null
+  // CSA 形式の駒は動かした後の駒なので、盤上の駒と比べて成る手かどうかを決める
+  const promoted = key.startsWith('+')
+  if (piece.promoted && !promoted) return null
+  return m[1] + rankOf(m[2]) + to + (promoted && !piece.promoted ? '+' : '')
+}
