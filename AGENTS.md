@@ -13,18 +13,18 @@
 | -------------------------- | ------------------------------------------------------------ |
 | `npm ci`                   | 依存関係のインストール                                       |
 | `npm run dev`              | 開発サーバー                                                 |
-| `npm run validate:quizzes` | `public/quizzes/` の検証。問題があれば一覧を出して終了コード 1 |
-| `npm run edit:quizzes`     | 問題エディター (`tools/quiz-editor/`)。問題の確認と修正をブラウザーで行う |
+| `npm run validate`         | `public/quizzes/` の検証。問題があれば一覧を出して終了コード 1 |
+| `npm run edit`             | 問題エディター (`tools/quiz-editor/`)。問題の確認と修正をブラウザーで行う |
 | `npm run build`            | 型検査 (`vue-tsc`) とビルド。`docs/` を全て作り直す          |
 | `npm run preview`          | ビルド済みの `docs/` を配信する                              |
 
-- 問題エディターは手元で使う開発用のツールで、`docs/` には含まれない。画面は日本語だけでよく、アプリの見た目に合わせる必要もない。検証処理は `npm run validate:quizzes` と共通 (`scripts/quiz-validator.mjs`)。
+- 問題エディターは手元で使う開発用のツールで、`docs/` には含まれない。画面は日本語だけでよく、アプリの見た目に合わせる必要もない。検証処理は `npm run validate` と共通 (`scripts/quiz-validator.mjs`)。
 - テスト・リンター・フォーマッターは導入していない。コードの書き方は周囲に合わせる。
 - ライセンス画面が使う `licenses.json` はビルド時に生成されるため、`npm run dev` では読み込みエラーになる。確認には `build` と `preview` を使う。
 
 ## 変更の流れ
 
-1. クイズデータを変更したら `npm run validate:quizzes` を通す。
+1. クイズデータを変更したら `npm run validate` を通す。
 2. `npm run build` を通す。
 3. 画面に関わる変更は、`npm run preview` で実際に表示して確認する。PC とスマートフォンの縦画面、日本語と英語を見る。
 4. `src/`・`public/`・`index.html`・依存関係・ビルド設定を変えた時は、作り直した `docs/` も一緒にコミットする。

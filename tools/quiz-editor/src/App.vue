@@ -71,7 +71,7 @@ function revert() {
   load(selectedId.value)
 }
 
-// ---- 検証 (npm run validate:quizzes と同じ処理) ----
+// ---- 検証 (npm run validate と同じ処理) ----
 let timer: ReturnType<typeof setTimeout> | undefined
 watch(
   [index, entries],

@@ -12,7 +12,7 @@ npm run dev
 ## Quiz editor
 
 ```bash
-npm run edit:quizzes
+npm run edit
 ```
 
 問題を手元で確認・修正するためのツールがブラウザーで開きます。1 セクションの全ての問題が並び、局面・正解・文章をその場で直せます。
@@ -23,7 +23,7 @@ npm run edit:quizzes
 - **詰みを調べる**: 1 手で詰む手と、ほかの手から始まる 3 手詰を探します。余分な詰みは赤で表示します。
 - **保存**: 保存ボタンか Ctrl+S (⌘S) で `public/quizzes/` の JSON ファイルに書き込みます。
 
-`npm run validate:quizzes` と同じ検証が、編集中も常に行われます。公開するには、保存した後に `npm run build` を実行し、`docs/` も一緒にコミットしてください。
+`npm run validate` と同じ検証が、編集中も常に行われます。公開するには、保存した後に `npm run build` を実行し、`docs/` も一緒にコミットしてください。
 
 ## Deployment
 
