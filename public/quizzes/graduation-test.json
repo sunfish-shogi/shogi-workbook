@@ -1,8 +1,8 @@
 {
   "id": "graduation-test",
   "title": {
-    "ja": "卒業テスト",
-    "en": "Graduation Test"
+    "ja": "総まとめ",
+    "en": "Beginner Review"
   },
   "passing": {
     "minCorrect": 8
