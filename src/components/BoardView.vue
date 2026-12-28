@@ -4,6 +4,7 @@
 import { computed, ref, watch } from 'vue'
 import { Color, Move, Position, PieceType, Square, handPieceTypes } from 'tsshogi'
 import { t } from '../i18n'
+import { pieceImage } from '../pieceImage'
 
 const props = defineProps<{
   sfen: string
@@ -60,13 +61,6 @@ const playerName = {
 const assetBase = `${import.meta.env.BASE_URL}shogihome`
 const boardImage = `${assetBase}/board/wood_light2.webp`
 const standImage = `${assetBase}/stand/wood_dark.webp`
-
-/** 駒画像の URL (先手の玉は「玉」、後手の玉は「王」の画像を使う) */
-function pieceImage(color: Color, type: PieceType): string {
-  const name = color === Color.BLACK && type === PieceType.KING ? 'king2' : type
-  const snake = name.replace(/([A-Z])/g, '_$1').toLowerCase()
-  return `${assetBase}/piece/hitomoji_wood/${color}_${snake}.png`
-}
 
 /** フレーム座標 (frame.width x frame.height) を % 指定のスタイルに変換する */
 function rect(x: number, y: number, width: number, height: number) {

@@ -15,7 +15,7 @@
         "ja": "この章のまとめです。学んだ形を思い出しながら、1手で詰ましましょう。",
         "en": "Time to review this course. Recall the shapes you have learned and checkmate in one move."
       },
-      "sfen": "lnk2gsnl/4g4/ppPpppppp/9/9/9/9/9/9 b G 1",
+      "sfen": "lnk6/4g4/2P6/9/9/9/9/9/9 b G 1",
       "answers": [
         "G*7b"
       ],
@@ -79,9 +79,9 @@
         "ja": "竜と玉の間には、相手の金がいます。1手で詰ましましょう。",
         "en": "White’s gold stands between your dragon and the king. Checkmate in one move."
       },
-      "sfen": "kn1sg4/g8/+Rpppp4/9/9/9/9/9/9 b G 1",
+      "sfen": "lk7/1g1s5/1+Rpp5/p8/9/9/9/9/9 b G 1",
       "answers": [
-        "G*8b"
+        "G*7b"
       ],
       "explanation": {
         "ja": "正解は8二です。「一間竜」の形で、竜が金を支えています。9二の金は、動くと玉が竜に取られるので、8二の金を取れません。",
