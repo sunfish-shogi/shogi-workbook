@@ -19,7 +19,7 @@
         "ja": "飛車は縦と横で両取りをかけます。飛車を打って王手と銀取りを同時にかけましょう。",
         "en": "A rook forks along a file and a rank. Drop it to give check and attack the silver."
       },
-      "sfen": "lnsg3nl/4k1g2/pppp1pb1p/6s2/9/9/9/9/9 b R 1",
+      "sfen": "ln1g3nl/2s1k1g2/p2p1pb1p/2p3s2/9/9/9/9/9 b R 1",
       "answers": [
         "R*5d"
       ],

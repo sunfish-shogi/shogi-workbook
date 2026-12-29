@@ -1,0 +1,112 @@
+{
+  "id": "forks-review",
+  "title": {
+    "ja": "総まとめ",
+    "en": "Forks Review"
+  },
+  "description": {
+    "ja": "実戦の局面から両取りを自分で見つけましょう。",
+    "en": "Find the forks in positions from real games."
+  },
+  "passing": {
+    "minCorrect": 5
+  },
+  "questions": [
+    {
+      "id": "cdb11a5f",
+      "type": "move",
+      "text": {
+        "ja": "総まとめは全て実戦の局面です。飛車と金の両取りをかけましょう。",
+        "en": "Every position in this review comes from a real game. Fork the rook and the gold."
+      },
+      "sfen": "ln5nl/1p2r1gk1/p1pP1gbpp/1R1pPs3/2B2pP2/2PSS1p2/PPN2P2L/2G3G2/L2K5 b SPn2p 1",
+      "answers": [
+        "S*4a"
+      ],
+      "explanation": {
+        "ja": "正解は4一銀です。5二の飛車と3二の金を斜め後ろの利きで狙っています。割り打ちの銀の形です。",
+        "en": "Silver to 4-1. It attacks the rook on 5-2 and the gold on 3-2 diagonally from behind."
+      }
+    },
+    {
+      "id": "499d08d9",
+      "type": "move",
+      "text": {
+        "ja": "王手をかけながら銀も狙いましょう。使うのは盤の上の駒です。",
+        "en": "Give check and attack the silver at the same time. Use a piece already on the board."
+      },
+      "sfen": "lnsgk4/6g2/ppppp2pp/9/4N+rP2/1PPS2bP1/P1KPPp2P/1S3L3/LNG2P2L b RNbgsp 1",
+      "answers": [
+        "5e6c"
+      ],
+      "explanation": {
+        "ja": "正解は5五の桂馬を6三へ跳ねる手です。5一の玉に王手をかけながら7一の銀を狙っています。",
+        "en": "Jump the knight from 5-5 to 6-3. It checks the king on 5-1 and attacks the silver on 7-1."
+      }
+    },
+    {
+      "id": "dbd816e3",
+      "type": "move",
+      "text": {
+        "ja": "飛車と香車の両取りをかけましょう。",
+        "en": "Fork the rook and the lance."
+      },
+      "sfen": "l7l/1kg6/1sng2rpn/pppppp3/8p/PPPPPS1R1/1SNG1PN2/1KG6/L7L b Bbs4p 1",
+      "answers": [
+        "B*2b"
+      ],
+      "explanation": {
+        "ja": "正解は2二角です。3三の飛車と1一の香車を狙っています。飛車が逃げたら香車を取って馬を作れます。",
+        "en": "Bishop to 2-2. It attacks the rook on 3-3 and the lance on 1-1. If the rook escapes, you take the lance and promote to a horse."
+      }
+    },
+    {
+      "id": "41059379",
+      "type": "move",
+      "text": {
+        "ja": "王手をかけながら金も狙いましょう。",
+        "en": "Give check and attack the gold at the same time."
+      },
+      "sfen": "l4gs1l/9/p1kp1sBp1/6p1p/4Pp1N1/1P6P/P2SpPPP1/1pG3SK1/L3G2NL b Rrbg2n3p 1",
+      "answers": [
+        "R*7a"
+      ],
+      "explanation": {
+        "ja": "正解は7一飛です。縦で7三の玉に王手をかけ、横で4一の金を狙っています。反対側の9一の香車にも利いています。",
+        "en": "Rook to 7-1. It checks the king on 7-3 along the file and attacks the gold on 4-1 along the rank. It also attacks the lance on 9-1 on the other side."
+      }
+    },
+    {
+      "id": "07532aa3",
+      "type": "move",
+      "text": {
+        "ja": "敵陣の角を生かして、銀と桂馬の両取りをかけましょう。",
+        "en": "Use the bishop inside White’s camp to fork the silver and the knight."
+      },
+      "sfen": "lnB4nl/4g1gk1/pspp1sb1p/4p1s2/3P1ppp1/1PR6/PKSG2P1P/2G6/LN2+R2NL b 3P2p 1",
+      "answers": [
+        "7a8b+"
+      ],
+      "explanation": {
+        "ja": "正解は7一の角を8二へ成る手です。馬は縦と横にも1マス動けるので、8三の銀と8一の桂馬を狙えます。",
+        "en": "Promote the bishop from 7-1 to 8-2. A horse also moves one square straight, so it attacks the silver on 8-3 and the knight on 8-1."
+      }
+    },
+    {
+      "id": "4c5d1071",
+      "type": "move",
+      "text": {
+        "ja": "最後の問題です。王手飛車取りをかけましょう。",
+        "en": "The last question. Fork the king and the rook."
+      },
+      "sfen": "1r6l/4g1k2/2p4g1/p4Pppp/1PPP5/S1Sn3P1/1K6P/4+lp2R/1N5NL b B2SNPb2gl5p 1",
+      "answers": [
+        "B*5d"
+      ],
+      "explanation": {
+        "ja": "正解は5四角です。3二の玉に王手をかけながら8一の飛車を狙っています。両取りを見つける目が身につきました。",
+        "en": "Bishop to 5-4. It checks the king on 3-2 and attacks the rook on 8-1. You can now spot forks on your own."
+      }
+    }
+  ]
+}

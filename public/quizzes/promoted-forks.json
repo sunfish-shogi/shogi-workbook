@@ -25,23 +25,23 @@
       ],
       "explanation": {
         "ja": "正解は3三の歩を3二へ成る手です。横の4二の角と斜め前の2一の桂馬を狙っています。先手の角が4四の銀を狙っているため4三の銀で取り返すことはできません。",
-        "en": "Promote the pawn from 3-3 to 3-2. It attacks the bishop on 4-2 sideways and the knight on 2-1 diagonally."
+        "en": "Promote the pawn from 3-3 to 3-2. It attacks the bishop on 4-2 sideways and the knight on 2-1 diagonally. Your bishop is aiming at the silver on 4-4, so the silver on 4-3 cannot recapture."
       }
     },
     {
-      "id": "172396d2",
+      "id": "116dab80",
       "type": "move",
       "text": {
-        "ja": "と金で駒を取りながら、飛車と銀の両取りをかけましょう。",
-        "en": "Capture a piece with the promoted pawn and fork the rook and the silver."
+        "ja": "銀は成ると利きが変わります。成って飛車と角の両取りをかけましょう。",
+        "en": "A silver attacks different squares once it promotes. Promote it to fork the rook and the bishop."
       },
-      "sfen": "l4r3/1kg1sg1+R1/1pn3+P1l/p1pp4p/5pp2/PPP1p3P/1S1P1P+b1N/LGG6/KN6L b Nb2s3p 1",
+      "sfen": "ln5nk/6rgl/7gp/p1p1pbSs1/1p1p2P1P/P3PBSp1/1PN2G3/5GSK1/L6NL b 3Pr3p 1",
       "answers": [
-        "3c4b"
+        "3d4c+"
       ],
       "explanation": {
-        "ja": "正解は4二の金を取る手です。すぐ前の4一の飛車と横の5二の銀を狙っています。飛車で取られても2二の竜で取り返せます。",
-        "en": "Take the gold on 4-2. It attacks the rook on 4-1 in front and the silver on 5-2 sideways. If the rook takes, your dragon on 2-2 takes it back."
+        "ja": "正解は3四の銀を4三へ成る手です。斜め前の3二の飛車と真後ろの4四の角を狙っています。成銀は金と同じ動きなので真後ろにも利きます。",
+        "en": "Promote the silver from 3-4 to 4-3. It attacks the rook on 3-2 diagonally and the bishop on 4-4 straight behind. A promoted silver moves like a gold, so it also covers the square behind it."
       }
     },
     {

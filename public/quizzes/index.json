@@ -343,6 +343,13 @@
             "ja": "両取りを防ぐ",
             "en": "Defending Against Forks"
           }
+        },
+        {
+          "id": "forks-review",
+          "title": {
+            "ja": "総まとめ",
+            "en": "Forks Review"
+          }
         }
       ]
     }
