@@ -12,7 +12,7 @@
       "id": "e8f0fc09",
       "type": "sequence",
       "text": {
-        "ja": "攻めの相棒は、銀だけではありません。飛車と歩で、2三を突破しましょう。最後は飛車を成ります。",
+        "ja": "攻めの相棒は銀だけではありません。飛車と歩で2三を突破しましょう。最後は飛車を成ります。",
         "en": "The silver is not the only partner for the rook. Break through on 2-3 with rook and pawn, promoting the rook at the end."
       },
       "sfen": "6snl/6gb1/6p1p/7P1/9/9/6P1P/7R1/9 b - 1",
@@ -31,7 +31,7 @@
         }
       ],
       "explanation": {
-        "ja": "歩1枚を渡して、金を取り、竜ができました。価値の低い歩から攻めると、得が大きくなります。",
+        "ja": "歩1枚を渡して金を取り、竜ができました。価値の低い歩から攻めると、得が大きくなります。",
         "en": "You gave one pawn, won a gold and made a dragon. The cheaper the first attacker, the bigger the gain."
       }
     },
@@ -39,7 +39,7 @@
       "id": "af72cbbd",
       "type": "sequence",
       "text": {
-        "ja": "今度は、飛車と桂馬です。2三を突破しましょう。最後は飛車を成ります。",
+        "ja": "今度は飛車と桂馬です。2三を突破しましょう。最後は飛車を成ります。",
         "en": "Now rook and knight. Break through on 2-3, promoting the rook at the end."
       },
       "sfen": "6snl/6gb1/6ppp/9/8N/9/6P1P/7R1/9 b - 1",
@@ -85,7 +85,7 @@
         }
       ],
       "explanation": {
-        "ja": "受けは、1一の香車だけです。まっすぐ進む駒を縦に重ねると、1つの筋に力を集められます。",
+        "ja": "受けは1一の香車だけです。まっすぐ進む駒を縦に重ねると、1つの筋に力を集められます。",
         "en": "Only the lance on 1-1 defends. Lining up pieces that move straight ahead concentrates their power on one file."
       }
     },
@@ -112,7 +112,7 @@
         }
       ],
       "explanation": {
-        "ja": "角は遠くから斜めに利いています。銀を渡して、歩と金を取り、馬ができました。",
+        "ja": "角は遠くから斜めに利いています。銀を渡して歩と金を取り、馬ができました。",
         "en": "The bishop attacks from far away on the diagonal. You gave a silver, won a pawn and a gold, and made a horse."
       }
     },
@@ -139,7 +139,7 @@
         }
       ],
       "explanation": {
-        "ja": "大駒1枚に小駒1枚。駒が変わっても、「受けより1枚多く」という考え方は同じです。",
+        "ja": "大駒1枚に小駒1枚。駒が変わっても「受けより1枚多く」という考え方は同じです。",
         "en": "One major piece plus one minor piece. Whatever the pieces, the idea is the same: one more than the defenders."
       }
     },
@@ -163,7 +163,7 @@
       ],
       "answer": 0,
       "explanation": {
-        "ja": "正解は3三です。角も利いているので、攻め2枚、受け1枚。5三は桂馬1枚だけなので、金に取られて終わりです。",
+        "ja": "正解は3三です。角も利いているので攻め2枚、受け1枚。5三は桂馬1枚だけなので、金に取られて終わりです。",
         "en": "3-3, with two attackers against one. On 5-3 the knight is alone, and the gold simply takes it."
       }
     }

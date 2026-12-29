@@ -12,7 +12,7 @@
       "id": "6e9dd600",
       "type": "choice",
       "text": {
-        "ja": "今度は守る番です。相手の飛車と銀が、8七の歩を狙っています。何も受けないと、どうなるでしょう。",
+        "ja": "今度は守る番です。相手の飛車と銀が8七の歩を狙っています。何も受けないと、どうなるでしょう。",
         "en": "Now you defend. White’s rook and silver are aimed at your pawn on 8-7. What happens if you do nothing?"
       },
       "sfen": "9/1r7/9/9/2P6/2s6/PP7/1BG6/LNS6 b - 1",
@@ -36,7 +36,7 @@
       "id": "64941361",
       "type": "move",
       "text": {
-        "ja": "攻めが2枚なら、受けも2枚にすれば守れます。銀を動かして、8七の守りを増やしましょう。",
+        "ja": "攻めが2枚なら、受けも2枚にすれば守れます。銀を動かして8七の守りを増やしましょう。",
         "en": "Against two attackers, two defenders are enough. Move your silver to add protection to 8-7."
       },
       "sfen": "9/1r7/9/9/2P6/2s6/PP7/2G6/LNS6 b - 1",
@@ -61,7 +61,7 @@
         "7h8g"
       ],
       "explanation": {
-        "ja": "銀と金の、どちらで取っても正解です。飛車で取られても、残ったもう1枚で飛車を取り返せます。受けが2枚あるおかげです。",
+        "ja": "銀と金のどちらで取っても正解です。飛車で取られても残ったもう1枚で飛車を取り返せます。受けが2枚あるおかげです。",
         "en": "Taking with either the silver or the gold is correct. If the rook captures next, your other defender takes the rook. That is why two defenders are enough."
       }
     },
@@ -77,7 +77,7 @@
         "7g7f"
       ],
       "explanation": {
-        "ja": "7七の歩で取れました。攻めの駒を減らすのも、立派な受けです。まず「取れる駒はないか」を見ましょう。",
+        "ja": "7七の歩で取れました。攻めの駒を減らすのも立派な受けです。まず「取れる駒はないか」を見ましょう。",
         "en": "Your pawn takes it. Removing an attacker is a fine defense. Always look first for a piece you can capture."
       }
     },
@@ -85,7 +85,7 @@
       "id": "881fac71",
       "type": "move",
       "text": {
-        "ja": "相手の飛車が8六まで来て、次に成りこもうとしています。持ち駒の歩を打って、飛車を止めましょう。",
+        "ja": "相手の飛車が8六まで来て、次に成りこもうとしています。持ち駒の歩を打って飛車を止めましょう。",
         "en": "White’s rook has reached 8-6 and is about to break in and promote. Drop your pawn to stop it."
       },
       "sfen": "9/9/9/9/9/1r7/P1P6/1BG6/LNS6 b P 1",
@@ -101,7 +101,7 @@
       "id": "230f1a2b",
       "type": "choice",
       "text": {
-        "ja": "相手の銀が、3七と5七の歩を両方狙っています。先に守りを増やしたいのは、どちらでしょう。",
+        "ja": "相手の銀が3七と5七の歩を両方狙っています。先に守りを増やしたいのはどちらでしょう。",
         "en": "White’s silver is aimed at both 3-7 and 5-7. Which square needs another defender first?"
       },
       "sfen": "9/4r4/9/9/9/5s3/3PP1P2/3G2S2/7NL b - 1",
@@ -117,7 +117,7 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は5七です。飛車も利いていて、攻め2枚に受け1枚。3七は攻め1枚に受け2枚なので、足りています。",
+        "ja": "正解は5七です。飛車も利いていて攻め2枚に受け1枚。3七は攻め1枚に受け2枚なので、足りています。",
         "en": "5-7. With the rook’s help White has two attackers there against one defender. On 3-7 you have two defenders against one attacker, which is enough."
       }
     }

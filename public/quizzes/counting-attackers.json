@@ -96,7 +96,7 @@
       "id": "4dc2d400",
       "type": "choice",
       "text": {
-        "ja": "駒が増えました。2三への攻めと受けは、それぞれ何枚でしょう。狙われている歩は数えません。",
+        "ja": "駒が増えました。2三への攻めと受けはそれぞれ何枚でしょう。狙われている歩は数えません。",
         "en": "More pieces now. How many attackers and defenders does 2-3 have? Do not count the pawn under attack."
       },
       "sfen": "7nl/6gs1/6ppp/7S1/6N2/9/6P1P/7R1/9 b - 1",
@@ -124,7 +124,7 @@
       "id": "0e86711c",
       "type": "choice",
       "text": {
-        "ja": "攻めと受けの枚数を比べましょう。2三では、どちらが多いでしょう。",
+        "ja": "攻めと受けの枚数を比べましょう。2三ではどちらが多いでしょう。",
         "en": "Compare the numbers. Which side has more pieces aimed at 2-3?"
       },
       "sfen": "6snl/6gb1/6ppp/9/9/9/6P1P/7R1/9 b - 1",
@@ -152,7 +152,7 @@
       "id": "45b4aac6",
       "type": "choice",
       "text": {
-        "ja": "銀が加わりました。2三では、どちらが多いでしょう。",
+        "ja": "銀が加わりました。2三ではどちらが多いでしょう。",
         "en": "A silver has joined. Which side has more pieces aimed at 2-3 now?"
       },
       "sfen": "6snl/6gb1/7p1/6pSp/9/9/6P1P/7R1/9 b - 1",

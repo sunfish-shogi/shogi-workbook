@@ -32,7 +32,7 @@
       ],
       "answer": 0,
       "explanation": {
-        "ja": "正解は「飛車を取られる」です。金に取り返され、歩1枚のために飛車を失います。1枚の攻めは、1枚の受けで止まります。",
+        "ja": "正解は「飛車を取られる」です。金に取り返され、歩1枚のために飛車を失います。1枚の攻めは1枚の受けで止まります。",
         "en": "The gold takes your rook, a terrible price for one pawn. A single defender stops a single attacker."
       }
     },
@@ -98,7 +98,7 @@
       "id": "836cf99c",
       "type": "move",
       "text": {
-        "ja": "飛車1枚では破れません。銀を動かして、2三への攻めを1枚増やしましょう。",
+        "ja": "飛車1枚では破れません。銀を動かして2三への攻めを1枚増やしましょう。",
         "en": "The rook alone cannot break through. Move your silver to add a second attacker on 2-3."
       },
       "sfen": "6snl/6gb1/7pp/9/5Sp2/9/6P1P/7R1/9 b - 1",
@@ -114,7 +114,7 @@
       "id": "6847276d",
       "type": "move",
       "text": {
-        "ja": "まとめです。1枚で破れないときは、攻めの駒を増やします。持ち駒の桂馬を打って、2三への攻めを2枚にしましょう。",
+        "ja": "まとめです。1枚で破れないときは攻めの駒を増やします。持ち駒の桂馬を打って2三への攻めを2枚にしましょう。",
         "en": "To sum up: when one attacker is not enough, add another. Drop your knight to make it two attackers on 2-3."
       },
       "sfen": "6snl/6gb1/5pppp/9/9/9/6P1P/7R1/9 b N 1",
@@ -123,7 +123,7 @@
         "N*3e"
       ],
       "explanation": {
-        "ja": "正解は1五か3五です。桂馬は2つ前の左右に利きます。次のセクションでは、2枚の攻めで突破します。",
+        "ja": "正解は1五か3五です。桂馬は2つ前の左右に利きます。次のセクションでは2枚の攻めで突破します。",
         "en": "1-5 or 3-5. The knight reaches two ranks ahead, to either side. In the next section, you break through with two attackers."
       }
     }

@@ -1,0 +1,122 @@
+{
+  "id": "knight-forks",
+  "title": {
+    "ja": "桂馬の両取り",
+    "en": "Knight Forks"
+  },
+  "description": {
+    "ja": "桂馬は左右2か所を同時に狙えます。",
+    "en": "A knight attacks two squares at once."
+  },
+  "passing": {
+    "minCorrect": 4
+  },
+  "questions": [
+    {
+      "id": "6fbcc03d",
+      "type": "move",
+      "text": {
+        "ja": "1枚の駒で2枚を同時に狙うのが「両取り」です。桂馬の両取りは「ふんどしの桂」とも呼ばれます。飛車と金を狙いましょう。",
+        "en": "Attacking two pieces with one is called a fork. A knight does it well. Fork the rook and the gold."
+      },
+      "sfen": "l4k1nl/1r1g2g2/p2p1sbpp/3sppp2/1pp6/9/9/9/9 b N 1",
+      "answers": [
+        "N*7d"
+      ],
+      "explanation": {
+        "ja": "正解は7四です。相手は1手で1枚しか逃げられないので8二の飛車か6二の金を取れます。7筋の歩が7五まで進んでいるので打った桂馬は取られません。",
+        "en": "7-4. White can save only one piece per move, so you will take the rook on 8-2 or the gold on 6-2. White’s pawn on the seventh file has already advanced to 7-5, so the knight is safe."
+      }
+    },
+    {
+      "id": "41f7c9a8",
+      "type": "move",
+      "text": {
+        "ja": "狙うのは下の段にいる駒だけではありません。桂馬を打って銀と角の両取りをかけましょう。",
+        "en": "Pieces that have moved up can be forked too. Drop the knight to fork the silver and the bishop."
+      },
+      "sfen": "lr3k1nl/3g2gs1/p2pspbpp/2p1p1p2/1p7/9/9/9/9 b N 1",
+      "answers": [
+        "N*4e"
+      ],
+      "explanation": {
+        "ja": "正解は4五です。5三の銀と3三の角を同時に狙っています。1マス空けて横に並んだ駒を見たら桂馬の両取りを考えましょう。",
+        "en": "4-5, attacking the silver on 5-3 and the bishop on 3-3. When two pieces stand one square apart on the same rank, look for a knight fork."
+      }
+    },
+    {
+      "id": "a2b673b5",
+      "type": "sequence",
+      "text": {
+        "ja": "王手をかけながら駒を狙うとさらに強力です。桂馬で王手と金取りをかけ、玉が逃げたら金を取りましょう。",
+        "en": "A fork is even stronger with check. Check and attack the gold with your knight, then take the gold when the king moves."
+      },
+      "sfen": "lr6l/2g1k1g2/2nsp1ns1/p1pp2ppp/1p3p3/9/9/9/9 b N 1",
+      "steps": [
+        {
+          "answers": [
+            "N*4d"
+          ],
+          "reply": "5b4b"
+        },
+        {
+          "answers": [
+            "4d3b+"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "正解は4四に打ってから3二の金を取る手順です。取り返されても桂馬と金の交換なら駒得です。桂馬は駒を飛び越えるので王手を合駒で防ぐことはできません。",
+        "en": "Drop on 4-4, then take the gold on 3-2. Even if you are recaptured, trading a knight for a gold is a gain. A knight jumps, so its check cannot be blocked."
+      }
+    },
+    {
+      "id": "ee65d814",
+      "type": "move",
+      "text": {
+        "ja": "持ち駒がなくても両取りはかけられます。盤の上の桂馬で銀と金を狙いましょう。",
+        "en": "You can fork without a piece in hand. Use the knight on the board to attack the silver and the gold."
+      },
+      "sfen": "ln3kbnl/1r4g2/2spg1sp1/2p2pp1p/pp2P2P1/2PPS1P1P/PPNS1P3/2G4R1/L1BK1G1NL b p 1",
+      "answers": [
+        "7g6e"
+      ],
+      "explanation": {
+        "ja": "正解は桂馬を6五に跳ねる手です。7三の銀と5三の金を狙っています。跳ねた先で取られないことも確かめましょう。",
+        "en": "Jump to 6-5, attacking the silver on 7-3 and the gold on 5-3. Always check that your knight cannot be captured there."
+      }
+    },
+    {
+      "id": "c7841483",
+      "type": "move",
+      "text": {
+        "ja": "ここからは実戦の局面です。桂馬を打って金と銀の両取りをかけましょう。",
+        "en": "From here on, the positions come from real games. Drop the knight to fork a gold and a silver."
+      },
+      "sfen": "lr6l/2k3p2/+b1nsgpspp/p1p6/1p1pp4/P1P2P3/1PSP1G2P/2KG2R2/LN6L b BGNPsn2p 1",
+      "answers": [
+        "N*4e"
+      ],
+      "explanation": {
+        "ja": "正解は4五です。5三の金と3三の銀を同時に狙っています。4三の歩が進んできても、桂馬は先にどちらかを取れます。",
+        "en": "4-5, attacking the gold on 5-3 and the silver on 3-3. Even if the pawn on 4-3 advances, the knight captures one of them first."
+      }
+    },
+    {
+      "id": "82541ffb",
+      "type": "move",
+      "text": {
+        "ja": "桂馬で王手飛車取りをかけましょう。3七の角の利きがヒントです。",
+        "en": "Fork the king and the rook with the knight. The bishop on 3-7 is your hint."
+      },
+      "sfen": "ln1g3+Bl/1ksrs4/1pp6/p5ppp/5p3/P1P1P1PRP/1PGP1gB2/2K6/L1S4NL b S2NPg3p 1",
+      "answers": [
+        "N*7d"
+      ],
+      "explanation": {
+        "ja": "正解は7四です。8二の玉と6二の飛車を狙っています。7三の歩は動くと玉が3七の角に取られるので、桂馬を取れません。",
+        "en": "7-4, attacking the king on 8-2 and the rook on 6-2. If the pawn on 7-3 takes the knight, your bishop on 3-7 can capture the king, so the pawn cannot move."
+      }
+    }
+  ]
+}

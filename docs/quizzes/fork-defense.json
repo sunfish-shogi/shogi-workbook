@@ -1,0 +1,97 @@
+{
+  "id": "fork-defense",
+  "title": {
+    "ja": "両取りを防ぐ",
+    "en": "Defending Against Forks"
+  },
+  "description": {
+    "ja": "両取りを避ける手や、両取りを受ける手を指しましょう。",
+    "en": "Play the move that avoids or answers a fork."
+  },
+  "passing": {
+    "minCorrect": 4
+  },
+  "questions": [
+    {
+      "id": "c048a814",
+      "type": "move",
+      "text": {
+        "ja": "相手が角の利きを生かして2六歩と飛車取りをかけてきました。相手の持ち駒は銀です。両取りをかけられない場所へ飛車を逃がしましょう。",
+        "en": "White’s pawn on 2-6 attacks your rook, and White has a silver in hand. Move the rook where it cannot be forked."
+      },
+      "sfen": "9/9/5p3/5bp2/4p4/2P2PPpP/PPSPP1NR1/2GK1G3/LN6L b SPs 1",
+      "answers": [
+        "2g2i"
+      ],
+      "explanation": {
+        "ja": "正解は2九です。2八に引くと3九に割り打ちの銀を打たれて飛車と金の両取りになります。1七に逃げても2八に銀を打たれて飛車と桂馬の両取りです。逃げる時は逃げた先の形も確かめましょう。",
+        "en": "2-9. On 2-8, a silver dropped on 3-9 forks the rook and the gold. On 1-7, a silver on 2-8 forks the rook and the knight."
+      }
+    },
+    {
+      "id": "c49fa803",
+      "type": "move",
+      "text": {
+        "ja": "4七のと金は金でも銀でも取れます。相手の持ち駒は銀です。次に両取りをかけられないように取りましょう。",
+        "en": "Your gold or your silver can take the promoted pawn on 4-7. White has a silver in hand. Capture so that you cannot be forked next."
+      },
+      "sfen": "9/9/9/9/7P1/2P1S1P2/PPN1P+pN1P/2GK1G1R1/L7L b SPs 1",
+      "answers": [
+        "4h4g"
+      ],
+      "explanation": {
+        "ja": "正解は4八の金で取る手です。5六の銀で取ると4八の金と2八の飛車が残り、3九に割り打ちの銀を打たれてしまいます。",
+        "en": "Take with the gold from 4-8. If you take with the silver from 5-6, the gold on 4-8 and the rook on 2-8 stay in place, and White forks them with a silver on 3-9."
+      }
+    },
+    {
+      "id": "c3eed420",
+      "type": "move",
+      "text": {
+        "ja": "相手が8八歩と飛車取りをかけてきました。相手の持ち駒は角と銀です。両取りを狙われない場所へ飛車を逃がしましょう。",
+        "en": "White’s pawn on 8-8 attacks your rook. White has a bishop and a silver in hand. Move the rook where it cannot be forked."
+      },
+      "sfen": "9/9/9/9/9/1PP1P3P/P1NP1PPP1/1p1G2SK1/LR3G1NL b BSbs 1",
+      "answers": [
+        "8i5i",
+        "8i7i"
+      ],
+      "explanation": {
+        "ja": "正解は7九か5九です。8八の歩を取ると7九に銀を打たれて飛車と金の両取りになります。6九に逃げると8七に角を打たれて飛車と7六の歩を同時に狙われます。",
+        "en": "7-9 or 5-9. On 8-8, a silver dropped on 7-9 forks the rook and the gold. On 6-9, a bishop on 8-7 attacks the rook and the 7-6 pawn."
+      }
+    },
+    {
+      "id": "b330763f",
+      "type": "move",
+      "text": {
+        "ja": "4四の角に、飛車と8八の銀を狙われています。飛車を逃がしながら、銀も守りましょう。",
+        "en": "The bishop on 4-4 attacks your rook and the silver on 8-8. Save the rook and protect the silver at the same time."
+      },
+      "sfen": "9/9/9/5b3/7P1/2P4R1/PP1PPPP1P/1S7/LN1GKGSNL b - 1",
+      "answers": [
+        "2f2h"
+      ],
+      "explanation": {
+        "ja": "正解は2八です。飛車の横の利きで、8八の銀を守っています。角で銀を取られても飛車で取り返せます。",
+        "en": "2-8. From there the rook protects the silver on 8-8 along the rank. If the bishop takes the silver, your rook takes it back."
+      }
+    },
+    {
+      "id": "574787d8",
+      "type": "move",
+      "text": {
+        "ja": "5五の角に、2八の飛車と8八の銀を狙われています。両方を1手で受けましょう。",
+        "en": "The bishop on 5-5 attacks your rook on 2-8 and your silver on 8-8. Defend both with one move."
+      },
+      "sfen": "9/9/9/9/4b4/2P3P2/PP1PPP1PP/1S3S1R1/LN1GKG1NL b - 1",
+      "answers": [
+        "4h3g"
+      ],
+      "explanation": {
+        "ja": "正解は3七銀です。角の利きを止めて飛車を守り、銀がいなくなった8段目では飛車の横の利きが8八の銀を守ります。両取りに見えても受かることがあります。",
+        "en": "Silver to 3-7. It blocks the bishop’s line to the rook, and with the silver gone from the eighth rank, the rook protects 8-8 sideways. What looks like a fork can sometimes be defended."
+      }
+    }
+  ]
+}

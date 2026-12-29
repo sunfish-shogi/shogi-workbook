@@ -12,7 +12,7 @@
       "id": "14bfb6c7",
       "type": "move",
       "text": {
-        "ja": "対局は大詰めです。竜を動かして、相手の玉を詰ましましょう。",
+        "ja": "対局は大詰めです。竜を動かして相手の玉を詰ましましょう。",
         "en": "The game is almost over. Move your dragon to checkmate the opponent's king."
       },
       "sfen": "7nl/8k/6S2/9/9/9/9/7+R1/9 b - 1",
@@ -20,7 +20,7 @@
         "2h2b"
       ],
       "explanation": {
-        "ja": "正解は2二です。3三の銀が竜を守っています。",
+        "ja": "正解は2二です。3三の銀が竜を支えています。",
         "en": "Move it to 2-2, where the silver on 3-3 protects it."
       }
     },
@@ -136,7 +136,7 @@
       "id": "5c234358",
       "type": "choice",
       "text": {
-        "ja": "同じ局面が4回現れましたが、その間、片方がずっと王手をかけ続けていました。負けになるのはどちらでしょう。",
+        "ja": "同じ局面が4回現れましたが、その間片方がずっと王手をかけ続けていました。負けになるのはどちらでしょう。",
         "en": "The same position appears four times, but one player was giving check on every move. Who loses?"
       },
       "choices": [
@@ -155,7 +155,7 @@
       ],
       "answer": 2,
       "explanation": {
-        "ja": "正解は「王手をかけ続けた側」です。「連続王手の千日手」という反則です。王手をしている側が、別の手に変えなければいけません。",
+        "ja": "正解は「王手をかけ続けた側」です。「連続王手の千日手」という反則です。王手をしている側が別の手に変えなければいけません。",
         "en": "The player giving check. Repeating with constant checks is a foul, so that player must choose a different move."
       }
     },
@@ -191,7 +191,7 @@
       "id": "eb84a4a0",
       "type": "choice",
       "text": {
-        "ja": "対局が終わったあと、二人で一局を振り返り、よかった手や別の手を話し合うことを何というでしょう。",
+        "ja": "対局が終わったあと二人で一局を振り返り、よかった手や別の手を話し合うことを何というでしょう。",
         "en": "After a game, both players often look back over it together and discuss their moves. What is this called?"
       },
       "choices": [
@@ -210,7 +210,7 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「感想戦（かんそうせん）」です。最後に、駒が40枚そろっているかを確かめて片付け、礼をして終わります。",
+        "ja": "正解は「感想戦（かんそうせん）」です。最後に駒が40枚そろっているかを確かめて片付け、礼をして終わります。",
         "en": "Kansōsen. When you are done, check that all 40 pieces are there, put them away, and bow."
       }
     }

@@ -12,7 +12,7 @@
       "id": "9e706290",
       "type": "choice",
       "text": {
-        "ja": "攻め2枚、受け1枚で、攻めが多くなりました。2三の歩は、どちらの駒で先に取るのがよいでしょう。",
+        "ja": "攻め2枚、受け1枚で攻めが多くなりました。2三の歩はどちらの駒で先に取るのがよいでしょう。",
         "en": "Two attackers against one defender. Which piece should take the pawn on 2-3 first?"
       },
       "sfen": "6snl/6gb1/7pp/6S2/6p2/9/6P1P/7R1/9 b - 1",
@@ -36,7 +36,7 @@
       "id": "4ece87da",
       "type": "sequence",
       "text": {
-        "ja": "では実際に攻めてみましょう。銀から取り、最後は飛車を成って、2三を突破してください。",
+        "ja": "では実際に攻めてみましょう。銀から取り、最後は飛車を成って2三を突破してください。",
         "en": "Now try it. Take with the silver first, then break through on 2-3 by promoting your rook."
       },
       "sfen": "6snl/6gb1/7pp/6S2/6p2/9/6P1P/7R1/9 b - 1",
@@ -55,7 +55,7 @@
         }
       ],
       "explanation": {
-        "ja": "銀を取られても、飛車で金を取り返して竜ができました。銀1枚を渡して、歩と金を取り、竜まで作る大成功です。",
+        "ja": "銀を取られても飛車で金を取り返して竜ができました。銀1枚を渡して歩と金を取り、竜まで作る大成功です。",
         "en": "You gave up a silver but won a pawn and a gold, and your rook became a dragon. A great success!"
       }
     },
@@ -79,7 +79,7 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「駒損をする」です。桂馬と飛車で順に取っても、どちらも取り返されて攻めが止まります。攻めと受けが同じ枚数なら、突破できません。",
+        "ja": "正解は「駒損をする」です。桂馬と飛車で順に取ってもどちらも取り返されて攻めが止まります。攻めと受けが同じ枚数なら、突破できません。",
         "en": "You lose material. Your knight and then your rook are both recaptured, and the attack is over. With equal numbers, you cannot break through."
       }
     },
@@ -87,7 +87,7 @@
       "id": "0b9d7c16",
       "type": "move",
       "text": {
-        "ja": "攻め2枚、受け2枚では破れません。持ち駒の銀を打って、2三への攻めを3枚にしましょう。",
+        "ja": "攻め2枚、受け2枚では破れません。持ち駒の銀を打って2三への攻めを3枚にしましょう。",
         "en": "Two against two is not enough. Drop your silver to make it three attackers on 2-3."
       },
       "sfen": "7nl/6gs1/7pp/9/6p1N/9/6P1P/7R1/9 b S 1",
@@ -119,7 +119,7 @@
       ],
       "answer": 0,
       "explanation": {
-        "ja": "正解は「突破できる」です。2回取り返されても、最後に飛車が残って竜になれます。相手が受けを増やしたら、攻めも増やしましょう。",
+        "ja": "正解は「突破できる」です。2回取り返されても最後に飛車が残って竜になれます。相手が受けを増やしたら、攻めも増やしましょう。",
         "en": "You break through. Even if White recaptures twice, your rook is left to promote. When the defense grows, add more attackers."
       }
     },
@@ -127,7 +127,7 @@
       "id": "9577a9fc",
       "type": "choice",
       "text": {
-        "ja": "銀は2三と4三の、どちらの歩も取れます。数で勝っていて、突破できるのはどちらでしょう。",
+        "ja": "銀は2三と4三のどちらの歩も取れます。数で勝っていて突破できるのはどちらでしょう。",
         "en": "Your silver can take either pawn. On which square do you outnumber the defense?"
       },
       "sfen": "6snl/6gb1/5p1pp/6S2/6p2/9/6P1P/7R1/9 b - 1",
@@ -143,7 +143,7 @@
       ],
       "answer": 0,
       "explanation": {
-        "ja": "正解は2三です。飛車も利いているので、攻め2枚、受け1枚。4三は銀1枚だけなので、金に取られて終わりです。",
+        "ja": "正解は2三です。飛車も利いているので攻め2枚、受け1枚。4三は銀1枚だけなので、金に取られて終わりです。",
         "en": "2-3, where the rook helps: two against one. On 4-3 the silver is alone, and the gold simply takes it."
       }
     }

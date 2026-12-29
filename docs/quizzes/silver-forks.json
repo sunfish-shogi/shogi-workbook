@@ -1,0 +1,139 @@
+{
+  "id": "silver-forks",
+  "title": {
+    "ja": "銀の両取り",
+    "en": "Silver Forks"
+  },
+  "description": {
+    "ja": "割り打ちの銀を中心に銀の両取りを覚えましょう。",
+    "en": "Learn silver forks, starting with the drop from behind."
+  },
+  "passing": {
+    "minCorrect": 5
+  },
+  "questions": [
+    {
+      "id": "f46a5864",
+      "type": "move",
+      "text": {
+        "ja": "銀を相手の駒の裏側に打つ両取りを「割り打ちの銀」と呼びます。飛車と金の両取りをかけましょう。",
+        "en": "Dropping a silver behind two enemy pieces makes a fork. Fork the rook and the gold."
+      },
+      "sfen": "ln5nl/1r1g2gk1/p3psbpp/2pp1pp2/1p7/9/9/9/9 b S 1",
+      "answers": [
+        "S*7a"
+      ],
+      "explanation": {
+        "ja": "正解は7一です。斜め後ろの8二と6二を同時に狙っています。飛車も金も斜め後ろには動けないので打った銀を取れません。",
+        "en": "7-1, attacking 8-2 and 6-2 diagonally behind it. Neither a rook nor a gold can move diagonally backward, so the silver is safe."
+      }
+    },
+    {
+      "id": "dd793ea8",
+      "type": "move",
+      "text": {
+        "ja": "相手は四間飛車です。銀を打って飛車と金の両取りをかけましょう。",
+        "en": "White’s rook is on the fourth file. Drop the silver to fork the rook and the gold."
+      },
+      "sfen": "kng4nl/ls1g1r3/pp1p2bpp/2p1ppp2/9/9/9/9/9 b S 1",
+      "answers": [
+        "S*5a"
+      ],
+      "explanation": {
+        "ja": "正解は5一です。6二の金と4二の飛車を狙っています。金と飛車が1マス空けて横に並んでいたら割り打ちを考えましょう。",
+        "en": "5-1, attacking the gold on 6-2 and the rook on 4-2. When a gold and a rook stand one square apart on the same rank, think of this fork."
+      }
+    },
+    {
+      "id": "acef4bda",
+      "type": "sequence",
+      "text": {
+        "ja": "金2枚も割り打ちの目標です。両取りをかけ、相手が金を寄せたら残った金を取りましょう。",
+        "en": "Two golds are also a target. Fork them, and when White moves one next to the other, take the one left behind."
+      },
+      "sfen": "7nl/4g1gk1/3p2spp/4ppp2/9/9/9/9/9 b S 1",
+      "steps": [
+        {
+          "answers": [
+            "S*4a"
+          ],
+          "reply": "5b4b"
+        },
+        {
+          "answers": [
+            "4a3b+",
+            "4a3b"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "正解は4一に打ってから3二の金を取る手順です。取り返されても銀と金の交換なら駒得です。",
+        "en": "Drop on 4-1, then take the gold on 3-2. Even if you are recaptured, trading a silver for a gold is a gain."
+      }
+    },
+    {
+      "id": "f671fa33",
+      "type": "move",
+      "text": {
+        "ja": "相手は中飛車です。銀を打って飛車と金の両取りをかけましょう。",
+        "en": "White’s rook is on the fifth file. Drop the silver to fork the rook and the gold."
+      },
+      "sfen": "ln1g3nl/1ks1r1g2/pppp1pbpp/6p2/4p4/9/9/9/9 b S 1",
+      "answers": [
+        "S*4a"
+      ],
+      "explanation": {
+        "ja": "正解は4一です。5二の飛車と3二の金を狙っています。飛車がどの筋にいても割り打ちの形は同じです。",
+        "en": "4-1, attacking the rook on 5-2 and the gold on 3-2. The shape of the fork is the same whichever file the rook is on."
+      }
+    },
+    {
+      "id": "117ea8b7",
+      "type": "move",
+      "text": {
+        "ja": "ここからは実戦の局面です。銀を打って飛車と金の両取りをかけましょう。",
+        "en": "From here on, the positions come from real games. Drop the silver to fork the rook and a gold."
+      },
+      "sfen": "l6nl/1kg1r4/1sng2bpp/ppp2pp2/7P1/PPPPpPP2/1SB2GN1P/L1G1R4/KN6L b SPsp 1",
+      "answers": [
+        "S*6a"
+      ],
+      "explanation": {
+        "ja": "正解は6一です。5二の飛車と7二の金を狙っています。駒の多い局面でも、1マス空けて並んだ飛車と金を探しましょう。",
+        "en": "6-1, attacking the rook on 5-2 and the gold on 7-2. Even on a crowded board, look for a rook and a gold with one square between them."
+      }
+    },
+    {
+      "id": "f9f2dea1",
+      "type": "move",
+      "text": {
+        "ja": "銀は斜め前にも利きます。飛車と角の両取りをかけましょう。",
+        "en": "A silver also attacks forward. Fork the rook and the bishop."
+      },
+      "sfen": "ln4knl/9/p2s1g1pp/2pprbp2/1p7/2P3PP1/PPG1P3P/2S1GR3/LNKG3NL b S2Pbs2p 1",
+      "answers": [
+        "S*4e"
+      ],
+      "explanation": {
+        "ja": "正解は4五です。斜め前の5四の飛車とすぐ前の4四の角を狙っています。4八の飛車が銀を支えています。",
+        "en": "4-5, attacking the rook on 5-4 and the bishop on 4-4. Your rook on 4-8 backs up the silver."
+      }
+    },
+    {
+      "id": "477bab67",
+      "type": "move",
+      "text": {
+        "ja": "2一の飛車を生かしましょう。銀を打って王手と金取りを同時にかけてください。",
+        "en": "Use your rook on 2-1. Drop the silver to check the king and attack the gold."
+      },
+      "sfen": "l6Rl/1ksg2p2/2np2np1/ppp6/6PPp/P3PbS2/1P1P5/2KG3R1/LN5NL b GS4Pbgsp 1",
+      "answers": [
+        "S*7a"
+      ],
+      "explanation": {
+        "ja": "正解は7一です。8二の玉に王手をかけながら6二の金を狙っています。2一の飛車が銀を支えているので玉は取れません。",
+        "en": "7-1, checking the king on 8-2 and attacking the gold on 6-2. Your rook on 2-1 backs up the silver, so the king cannot take it."
+      }
+    }
+  ]
+}

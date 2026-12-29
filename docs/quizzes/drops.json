@@ -28,7 +28,7 @@
       "id": "b159956e",
       "type": "move",
       "text": {
-        "ja": "持ち駒は、自分の番に、空いているマスへ置けます。これを「打つ（うつ）」といいます。駒台の金を選んで、5五に打ちましょう。",
+        "ja": "持ち駒は自分の番に、空いているマスへ置けます。これを「打つ（うつ）」といいます。駒台の金を選んで5五に打ちましょう。",
         "en": "On your turn, you can place a captured piece on an empty square. This is called a drop. Select the gold on your stand and drop it on 5-5."
       },
       "sfen": "4k4/9/9/9/9/9/9/9/4K4 b G 1",
@@ -36,7 +36,7 @@
         "G*5e"
       ],
       "explanation": {
-        "ja": "5五は、盤の真ん中です。取った駒を味方にして使えるのが、将棋の大きな特徴です。",
+        "ja": "5五は盤の真ん中です。取った駒を味方にして使えるのが、将棋の大きな特徴です。",
         "en": "5-5 is the center. Using captured pieces as your own is what makes shogi special."
       }
     },
@@ -59,7 +59,7 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「相手の番になる」です。盤の駒を動かすか、持ち駒を打つか、1回の番にどちらか1つだけです。",
+        "ja": "正解は「相手の番になる」です。盤の駒を動かすか持ち駒を打つか、1回の番にどちらか1つだけです。",
         "en": "A drop counts as your move. On each turn you either move a piece or drop one, never both."
       }
     },
@@ -86,7 +86,7 @@
       ],
       "answer": 2,
       "explanation": {
-        "ja": "正解は歩です。成った駒は、取られると元の駒に戻ります。竜は飛車に、馬は角に戻ります。",
+        "ja": "正解は歩です。成った駒は取られると元の駒に戻ります。竜は飛車に、馬は角に戻ります。",
         "en": "A pawn. Promoted pieces turn back when captured: a dragon becomes a rook, and a horse becomes a bishop."
       }
     },
@@ -109,7 +109,7 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「打てない」です。持ち駒は、必ず成る前の姿で打ちます。敵陣に打った駒は、次に動くときから成れます。",
+        "ja": "正解は「打てない」です。持ち駒は必ず成る前の姿で打ちます。敵陣に打った駒は次に動くときから成れます。",
         "en": "No. Pieces are always dropped unpromoted. A piece dropped in the opponent's territory can promote when it next moves."
       }
     },
@@ -117,7 +117,7 @@
       "id": "68bf07f3",
       "type": "sequence",
       "text": {
-        "ja": "まとめに、2手続けて指しましょう。飛車で相手の銀を取り、次の番に、その銀を5五に打ちましょう。",
+        "ja": "まとめに、2手続けて指しましょう。飛車で相手の銀を取り、次の番にその銀を5五に打ちましょう。",
         "en": "Review: plan two moves. Capture the silver (銀) with your rook, then drop that silver on 5-5 on your next turn."
       },
       "sfen": "4k4/9/9/7s1/9/9/9/7R1/4K4 b - 1",

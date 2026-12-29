@@ -1,0 +1,96 @@
+{
+  "id": "rook-forks",
+  "title": {
+    "ja": "飛車の両取り",
+    "en": "Rook Forks"
+  },
+  "description": {
+    "ja": "飛車は縦と横の利きで離れた2枚を狙えます。",
+    "en": "A rook attacks distant pieces along files and ranks."
+  },
+  "passing": {
+    "minCorrect": 4
+  },
+  "questions": [
+    {
+      "id": "c376d890",
+      "type": "move",
+      "text": {
+        "ja": "飛車は縦と横で両取りをかけます。飛車を打って王手と銀取りを同時にかけましょう。",
+        "en": "A rook forks along a file and a rank. Drop it to give check and attack the silver."
+      },
+      "sfen": "ln1g3nl/2s1k1g2/p2p1pb1p/2p3s2/9/9/9/9/9 b R 1",
+      "answers": [
+        "R*5d"
+      ],
+      "explanation": {
+        "ja": "正解は5四です。縦で5二の玉に王手をかけ、横で3四の銀を狙っています。守られていない駒は両取りの目標になります。",
+        "en": "5-4. It checks the king on 5-2 along the file and attacks the silver on 3-4 along the rank. Undefended pieces are good targets for a fork."
+      }
+    },
+    {
+      "id": "39f0fd9f",
+      "type": "move",
+      "text": {
+        "ja": "ここからは実戦の局面です。飛車を打って王手と金取りを同時にかけましょう。",
+        "en": "From here on, the positions come from real games. Drop the rook to check the king and attack the gold."
+      },
+      "sfen": "lns2g1nl/3bk1s2/3p1p2p/2g6/pp2pP3/2PP2Sp1/PPNGP1P1P/1SK4R1/L4G1NL b R2Pbp 1",
+      "answers": [
+        "R*5d"
+      ],
+      "explanation": {
+        "ja": "正解は5四です。縦で5二の玉に王手をかけ、横で7四の金を狙っています。",
+        "en": "5-4, checking the king on 5-2 along the file and attacking the gold on 7-4 along the rank."
+      }
+    },
+    {
+      "id": "a4f6e6b6",
+      "type": "move",
+      "text": {
+        "ja": "敵陣から横の利きを使います。飛車を打って王手と銀取りをかけましょう。",
+        "en": "Use the rank inside White’s camp. Drop the rook to check the king and attack the silver."
+      },
+      "sfen": "ln6l/1ps3k2/p1pp1p1pp/1P1g1+b3/1N2pN3/2PB1P3/P2PP4/2S1KGS2/L2G5 b 2Rgsnl4p 1",
+      "answers": [
+        "R*5b"
+      ],
+      "explanation": {
+        "ja": "正解は5二です。3二の玉に王手をかけ、反対側では7二の銀を狙っています。飛車は左右の両側を同時に狙えます。",
+        "en": "5-2, checking the king on 3-2 and attacking the silver on 7-2 on the other side. A rook can attack to the left and right at once."
+      }
+    },
+    {
+      "id": "5745f442",
+      "type": "move",
+      "text": {
+        "ja": "飛車を打って王手角取りをかけましょう。相手の角は7五にいます。",
+        "en": "Drop the rook to check the king and attack the bishop on 7-5."
+      },
+      "sfen": "5ksnl/3p5/3g1p1p1/p3p1p1p/1pb1+b4/8P/PP2PPPP1/4G1SK1/1N3G1NL b RGNL3Pr2sl 1",
+      "answers": [
+        "R*7a"
+      ],
+      "explanation": {
+        "ja": "正解は7一です。横で4一の玉に王手をかけ、縦で7五の角を狙っています。角のいる筋と玉のいる段が交わる所です。",
+        "en": "7-1, checking the king on 4-1 along the rank and attacking the bishop on 7-5 along the file. It is where the bishop’s file and the king’s rank cross."
+      }
+    },
+    {
+      "id": "c7a053d5",
+      "type": "move",
+      "text": {
+        "ja": "もう一度王手角取りです。飛車を打つ場所を探しましょう。",
+        "en": "Check the king and attack the bishop again. Find the square for your rook."
+      },
+      "sfen": "ln2g1p+R1/2s3g2/2pk1p1s1/p3p3p/4n4/P1P2b3/1PG3+p1P/2K6/LNS5L b RSNLPbg6p 1",
+      "answers": [
+        "R*6f"
+      ],
+      "explanation": {
+        "ja": "正解は6六です。縦で6三の玉に王手をかけ、横で4六の角を狙っています。玉のいる筋と角のいる段が交わる所です。",
+        "en": "6-6, checking the king on 6-3 along the file and attacking the bishop on 4-6 along the rank. It is where the king’s file and the bishop’s rank cross."
+      }
+    }
+  ]
+}

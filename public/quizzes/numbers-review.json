@@ -40,7 +40,7 @@
       "id": "489c937c",
       "type": "move",
       "text": {
-        "ja": "2三を突破するには、あと1枚足りません。持ち駒の桂馬を、歩に取られない場所に打って、攻めに加えましょう。",
+        "ja": "2三を突破するにはあと1枚足りません。持ち駒の桂馬を歩に取られない場所に打って、攻めに加えましょう。",
         "en": "You are one attacker short on 2-3. Drop your knight to join the attack, where no pawn can take it."
       },
       "sfen": "6snl/6gb1/5ppp1/8p/9/9/6P1P/7R1/9 b N 1",
@@ -80,7 +80,7 @@
       "id": "d96b8688",
       "type": "sequence",
       "text": {
-        "ja": "場所が変わっても、考え方は同じです。角と銀で、7三を突破しましょう。最後は角を成ります。",
+        "ja": "場所が変わっても考え方は同じです。角と銀で7三を突破しましょう。最後は角を成ります。",
         "en": "A different place, but the same idea. Break through on 7-3 with bishop and silver, promoting the bishop at the end."
       },
       "sfen": "l8/3g5/p1p6/1S7/9/5B3/P1P6/9/9 b - 1",
@@ -107,7 +107,7 @@
       "id": "4a46e215",
       "type": "move",
       "text": {
-        "ja": "相手が、飛車と銀で5七の歩を狙っています。4九の金を動かして、受けを2枚にしましょう。",
+        "ja": "相手が飛車と銀で5七の歩を狙っています。4九の金を動かして受けを2枚にしましょう。",
         "en": "White’s rook and silver are aimed at your pawn on 5-7. Move the gold on 4-9 to make two defenders."
       },
       "sfen": "9/4r4/9/9/9/5s3/3PP1P2/3G5/5G3 b - 1",
@@ -143,7 +143,7 @@
         }
       ],
       "explanation": {
-        "ja": "2三は、攻めが銀と飛車の2枚、受けは金1枚でした。盤が広くても、数えれば攻める場所が見つかります。",
+        "ja": "2三は攻めが銀と飛車の2枚、受けは金1枚でした。盤が広くても数えれば攻める場所が見つかります。",
         "en": "On 2-3 you had silver and rook against one gold. Even on a full board, counting shows you where to attack."
       }
     }

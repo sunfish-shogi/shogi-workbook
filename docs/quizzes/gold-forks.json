@@ -1,0 +1,80 @@
+{
+  "id": "gold-forks",
+  "title": {
+    "ja": "金の両取り",
+    "en": "Gold Forks"
+  },
+  "description": {
+    "ja": "金は前と横だけでなく真後ろにも利きます。",
+    "en": "A gold attacks forward, sideways and straight back."
+  },
+  "passing": {
+    "minCorrect": 3
+  },
+  "questions": [
+    {
+      "id": "ba48ceb9",
+      "type": "move",
+      "text": {
+        "ja": "金を打って飛車と銀の両取りをかけましょう。",
+        "en": "Drop the gold to fork the rook and the silver."
+      },
+      "sfen": "ln5nl/1p4rk1/p1pP3pp/1R1pPsPb1/2B2p3/2PSS1p2/PPN2P2L/2G3G2/L2K5 b GPgsn2p 1",
+      "answers": [
+        "G*4c"
+      ],
+      "explanation": {
+        "ja": "正解は4三です。斜め前の3二の飛車と真後ろの4四の銀を狙っています。飛車は斜めに、銀は真後ろに動けないのでどちらも金を取れません。",
+        "en": "4-3, attacking the rook on 3-2 diagonally and the silver on 4-4 straight behind. A rook cannot move diagonally and a silver cannot move straight back, so neither can take the gold."
+      }
+    },
+    {
+      "id": "3638faac",
+      "type": "move",
+      "text": {
+        "ja": "今度は横に並んだ飛車と銀です。金を打って両取りをかけましょう。",
+        "en": "Now the rook and the silver stand on the same rank. Drop the gold to fork them."
+      },
+      "sfen": "l5snl/4g1k2/2n2p1p1/pr1s2p1p/1pP6/P1S2P2P/1PN3PP1/L3G1SK1/1b3G1NL b BG3Pr2p 1",
+      "answers": [
+        "G*7d"
+      ],
+      "explanation": {
+        "ja": "正解は7四です。両横の8四の飛車と6四の銀を狙っています。飛車で金を取られても7五の歩で取り返せます。",
+        "en": "7-4, attacking the rook on 8-4 and the silver on 6-4 on either side. If the rook takes the gold, your pawn on 7-5 takes it back."
+      }
+    },
+    {
+      "id": "60393ad3",
+      "type": "move",
+      "text": {
+        "ja": "相手の飛車と銀が攻めてきました。金を打って両取りをかけましょう。",
+        "en": "White’s rook and silver are attacking. Drop the gold to fork them."
+      },
+      "sfen": "l6nl/4k2+N1/3gpp2P/p1pp3pp/1r3Ps1L/P1s1S1+b2/1P2P1N2/2GG5/LNK3R2 b BG2Ps4p 1",
+      "answers": [
+        "G*8f"
+      ],
+      "explanation": {
+        "ja": "正解は8六です。すぐ前の8五の飛車と横の7六の銀を狙っています。飛車で金を取られても8七の歩で取り返せます。",
+        "en": "8-6, attacking the rook on 8-5 in front and the silver on 7-6 sideways. If the rook takes the gold, your pawn on 8-7 takes it back."
+      }
+    },
+    {
+      "id": "8164f8c7",
+      "type": "move",
+      "text": {
+        "ja": "最後は王手飛車取りです。金を打つ場所を探しましょう。",
+        "en": "Last, fork the king and the rook. Find the square for your gold."
+      },
+      "sfen": "l4gs1l/3k5/p2p1sBp1/2r3p1p/3NPp1N1/1P6P/P2SpPPP1/1pG3SK1/L3G2NL b Grbn3p 1",
+      "answers": [
+        "G*7c"
+      ],
+      "explanation": {
+        "ja": "正解は7三です。斜め前の6二の玉に王手をかけ、真後ろの7四の飛車を狙っています。飛車で金を取られても6五の桂馬で取り返せます。",
+        "en": "7-3, checking the king on 6-2 diagonally and attacking the rook on 7-4 straight behind. If the rook takes the gold, your knight on 6-5 takes it back."
+      }
+    }
+  ]
+}

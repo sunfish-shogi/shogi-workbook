@@ -28,7 +28,7 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「間に合わない」です。金を上がっても、8七に歩を打たれます。その歩を金で取ると飛車に取り返され、取らなければ角を取られます。",
+        "ja": "正解は「間に合わない」です。金を上がっても8七に歩を打たれます。その歩を金で取ると飛車に取り返され、取らなければ角を取られます。",
         "en": "Too late. White drops a pawn on 8-7. If your gold takes it, the rook takes the gold; if not, you lose the bishop."
       }
     },
@@ -36,7 +36,7 @@
       "id": "5a71d7e3",
       "type": "move",
       "text": {
-        "ja": "相手の歩が8五まで来ました。金を1つ動かして、角の頭の8七を守りましょう。",
+        "ja": "相手の歩が8五まで来ました。金を1つ動かして角の頭の8七を守りましょう。",
         "en": "White’s pawn has reached 8-5. Move a gold to guard 8-7, the square in front of your bishop."
       },
       "sfen": "lnsgkgsnl/1r5b1/p1ppppppp/9/1p5P1/9/PPPPPPP1P/1B5R1/LNSGKGSNL b - 1",
@@ -52,7 +52,7 @@
       "id": "7d293764",
       "type": "sequence",
       "text": {
-        "ja": "金で守ったところへ、相手が歩をぶつけてきました。歩で取り、飛車が出てきたら、8七に歩を打って守りましょう。",
+        "ja": "金で守ったところへ、相手が歩をぶつけてきました。歩で取り、飛車が出てきたら8七に歩を打って守りましょう。",
         "en": "Your gold is in place, and White offers a pawn. Take it with your pawn, and when the rook comes out, drop a pawn on 8-7."
       },
       "sfen": "lnsgk1snl/1r4gb1/p1ppppppp/9/9/1p7/PPPPPPP1P/1BG4R1/LNS1KGSNL b P 1",
@@ -70,7 +70,7 @@
         }
       ],
       "explanation": {
-        "ja": "8七の歩は、7八の金が守っています。相手の飛車は、引くしかなくなりました。",
+        "ja": "8七の歩は7八の金が守っています。相手の飛車は引くしかなくなりました。",
         "en": "Your gold on 7-8 protects the pawn on 8-7, so White’s rook has to retreat."
       }
     },
@@ -78,7 +78,7 @@
       "id": "629c3fe9",
       "type": "move",
       "text": {
-        "ja": "相手が、8七の歩を飛車で取って成りこんできました。あわてずに取り返しましょう。",
+        "ja": "相手が8七の歩を飛車で取って成りこんできました。あわてずに取り返しましょう。",
         "en": "White’s rook took the pawn on 8-7 and promoted. Stay calm and take it back."
       },
       "sfen": "lnsgk1snl/6gb1/p1ppppppp/9/9/9/P+rPPPPP1P/1BG4R1/LNS1KGSNL b P2p 1",
@@ -94,7 +94,7 @@
       "id": "48f1e561",
       "type": "choice",
       "text": {
-        "ja": "おたがいに、飛車の前の歩が伸びました。まだどちらも守っていません。次の一手は、どちらがよいでしょう。",
+        "ja": "おたがいに飛車の前の歩が伸びました。まだどちらも守っていません。次の一手はどちらがよいでしょう。",
         "en": "Both sides have pushed their rook pawns, and neither has defended yet. Which move is better?"
       },
       "sfen": "lnsgkgsnl/1r5b1/p1ppppppp/9/1p5P1/9/PPPPPPP1P/1B5R1/LNSGKGSNL b - 1",

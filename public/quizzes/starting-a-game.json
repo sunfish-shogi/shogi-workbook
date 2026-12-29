@@ -12,7 +12,7 @@
       "id": "d5a1d004",
       "type": "choice",
       "text": {
-        "ja": "対局の準備は、駒を箱から盤の上に出すことから始まります。ふつう、駒を出すのは誰でしょう。",
+        "ja": "対局の準備は駒を箱から盤の上に出すことから始まります。ふつう、駒を出すのは誰でしょう。",
         "en": "Preparation begins by taking the pieces out of their box and onto the board. Who normally does this?"
       },
       "choices": [
@@ -31,7 +31,7 @@
       ],
       "answer": 0,
       "explanation": {
-        "ja": "正解は「目上の人」です。相手は、駒が出されるのを静かに待ちます。友だちどうしなら、あまり気にしなくてもかまいません。",
+        "ja": "正解は「目上の人」です。相手は駒が出されるのを静かに待ちます。友だちどうしなら、あまり気にしなくてもかまいません。",
         "en": "The senior player, while the other waits quietly. Between friends, you need not worry about it."
       }
     },
@@ -81,7 +81,7 @@
       ],
       "answer": 2,
       "explanation": {
-        "ja": "正解は玉（王）です。いちばん大切な駒を、手前の段の真ん中に置きます。並べる順番は自由ですが、伝統的な順番も知っておきましょう。",
+        "ja": "正解は玉（王）です。いちばん大切な駒を手前の段の真ん中に置きます。並べる順番は自由ですが、伝統的な順番も知っておきましょう。",
         "en": "The king, in the middle of the row closest to you. You may use any order, but the traditional one is good to know."
       }
     },
@@ -89,7 +89,7 @@
       "id": "28537fc1",
       "type": "move",
       "text": {
-        "ja": "玉の次は金です。左、右の順に、玉の両隣へ置きます。左は置いたので、右の金を置きましょう。",
+        "ja": "玉の次は金です。左、右の順に玉の両隣へ置きます。左は置いたので、右の金を置きましょう。",
         "en": "Next come the golds, on both sides of the king: left first, then right. The left one is in place, so put down the right one."
       },
       "sfen": "4kg3/9/9/9/9/9/9/9/3GK4 b G 1",
@@ -97,7 +97,7 @@
         "G*4i"
       ],
       "explanation": {
-        "ja": "正解は、玉のすぐ右の4九です。このあとも、銀、桂馬、香車の順に、左右1枚ずつ外側へ並べます。",
+        "ja": "正解は玉のすぐ右の4九です。このあとも銀、桂馬、香車の順に左右1枚ずつ外側へ並べます。",
         "en": "It goes on 4-9, just to the right of the king. Silvers, knights, and lances follow, working outward in pairs."
       }
     },
@@ -136,7 +136,7 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「その相手」です。「と」のほうが多いので、振った人は後手になります。使った歩は、元の場所に戻しましょう。",
+        "ja": "正解は「その相手」です。「と」のほうが多いので、振った人は後手になります。使った歩は元の場所に戻しましょう。",
         "en": "The other player, because there are more と. Put the pawns back in place afterward."
       }
     },
@@ -163,7 +163,7 @@
       ],
       "answer": 0,
       "explanation": {
-        "ja": "正解は「お願いします」です。姿勢を正して、おたがいに礼をしてから始めます。",
+        "ja": "正解は「お願いします」です。姿勢を正しておたがいに礼をしてから始めます。",
         "en": "\"Onegai shimasu.\" Sit up straight and bow to each other before the first move."
       }
     },
@@ -171,7 +171,7 @@
       "id": "cfbbd7d1",
       "type": "move",
       "text": {
-        "ja": "いよいよ初手です。角の道を開ける7六歩か、飛車の前を進める2六歩、好きなほうを指しましょう。",
+        "ja": "いよいよ初手です。角の道を開ける7六歩か飛車の前を進める2六歩、好きなほうを指しましょう。",
         "en": "Time for the first move. Play pawn to 7-6 to open the bishop's diagonal, or pawn to 2-6 to advance in front of the rook. Your choice!"
       },
       "sfen": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1",
@@ -180,7 +180,7 @@
         "2g2f"
       ],
       "explanation": {
-        "ja": "どちらもよく指される初手です。飛車と角を働かせることが、対局の始めの目標です。",
+        "ja": "どちらもよく指される初手です。飛車と角を働かせることが対局の始めの目標です。",
         "en": "Both are popular first moves: 7-6 and 2-6. Your first goal is to get your rook and bishop working."
       }
     }

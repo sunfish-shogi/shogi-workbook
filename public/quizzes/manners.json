@@ -85,7 +85,7 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「駒台に並べる」です。持ち駒は、相手からもよく見えるようにします。隠してはいけません。",
+        "ja": "正解は「駒台に並べる」です。持ち駒は相手からもよく見えるようにします。隠してはいけません。",
         "en": "On your piece stand. Your opponent must always be able to see your captured pieces. Never hide them."
       }
     },
@@ -112,7 +112,7 @@
       ],
       "answer": 0,
       "explanation": {
-        "ja": "正解は「静かに待つ」です。相手の番も、次の手を考える大切な時間です。",
+        "ja": "正解は「静かに待つ」です。相手の番も次の手を考える大切な時間です。",
         "en": "Wait quietly. Your opponent's turn is also a good time to think about your next move."
       }
     },
@@ -139,7 +139,7 @@
       ],
       "answer": 2,
       "explanation": {
-        "ja": "正解は「調べてはいけない」です。対局は、自分の力だけで指します。調べるのは終わってからにしましょう。",
+        "ja": "正解は「調べてはいけない」です。対局は自分の力だけで指します。調べるのは終わってからにしましょう。",
         "en": "Never. You must play with your own ability. Look things up after the game."
       }
     },
@@ -147,7 +147,7 @@
       "id": "8c50a8c3",
       "type": "choice",
       "text": {
-        "ja": "友だちの対局を見ていて、よい手を見つけました。どうするのがよいでしょう。",
+        "ja": "友だちの対局を見ていてよい手を見つけました。どうするのがよいでしょう。",
         "en": "You are watching a friend's game and spot a great move. What should you do?"
       },
       "choices": [
@@ -174,7 +174,7 @@
       "id": "3762df70",
       "type": "choice",
       "text": {
-        "ja": "時計を使う対局では、1手指すたびにボタンを押します。どの手で押すのがよいでしょう。",
+        "ja": "時計を使う対局では1手指すたびにボタンを押します。どの手で押すのがよいでしょう。",
         "en": "In a timed game, you press a clock button after every move. Which hand should you use?"
       },
       "choices": [

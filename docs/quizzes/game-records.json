@@ -28,7 +28,7 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は後手です。「△3四歩」は「後手が、3四へ、歩を動かした」という意味です。",
+        "ja": "正解は後手です。「△3四歩」は「後手が3四へ歩を動かした」という意味です。",
         "en": "White. △3四歩 means: White, to 3-4, pawn."
       }
     },
@@ -44,7 +44,7 @@
         "3i4h"
       ],
       "explanation": {
-        "ja": "正解は、右の銀を4八へ動かす手です。金も4八へ動けますが、それは「▲4八金」と書きます。",
+        "ja": "正解は右の銀を4八へ動かす手です。金も4八へ動けますが、それは「▲4八金」と書きます。",
         "en": "Move the silver on the right to 4-8. The gold can go there too, but that would be written ▲4八金."
       }
     },
@@ -86,7 +86,7 @@
         "3e2d"
       ],
       "explanation": {
-        "ja": "正解は、2四の歩を3五の銀で取る手です。飛車で取る手は「▲同飛」と書きます。",
+        "ja": "正解は2四の歩を3五の銀で取る手です。飛車で取る手は「▲同飛」と書きます。",
         "en": "Capture the pawn on 2-4 with the silver from 3-5. Taking with the rook would be ▲同飛."
       }
     },
@@ -94,7 +94,7 @@
       "id": "07829ca1",
       "type": "move",
       "text": {
-        "ja": "成る手には、最後に「成（なる）」を付けます。▲2三歩成",
+        "ja": "成る手には最後に「成（なる）」を付けます。▲2三歩成",
         "en": "成 (naru) at the end means \"promote\". Play ▲2三歩成 (pawn to 2-3, promoting)."
       },
       "sfen": "4k4/9/9/7P1/9/9/9/7R1/4K4 b - 1",
@@ -102,7 +102,7 @@
         "2d2c+"
       ],
       "explanation": {
-        "ja": "正解は、2四の歩を2三へ進めて成る手です。",
+        "ja": "正解は2四の歩を2三へ進めて成る手です。",
         "en": "Move the pawn from 2-4 to 2-3 and promote it."
       }
     },
@@ -118,7 +118,7 @@
         "4c5b"
       ],
       "explanation": {
-        "ja": "正解は、4三の銀を成らずに5二へ動かす手です。銀の斜め後ろの動きを残したいときなどに、成らない手を選びます。",
+        "ja": "正解は4三の銀を成らずに5二へ動かす手です。銀の斜め後ろの動きを残したいときなどに、成らない手を選びます。",
         "en": "Move the silver from 4-3 to 5-2 without promoting. You might do this to keep its diagonal backward moves."
       }
     },
@@ -134,7 +134,7 @@
         "G*5h"
       ],
       "explanation": {
-        "ja": "正解は、駒台の金を5八に打つ手です。4九の金を動かす手は、ただの「▲5八金」です。",
+        "ja": "正解は駒台の金を5八に打つ手です。4九の金を動かす手はただの「▲5八金」です。",
         "en": "Drop the gold from your stand on 5-8. Moving the gold from 4-9 would be just ▲5八金."
       }
     },
@@ -150,7 +150,7 @@
         "4i5h"
       ],
       "explanation": {
-        "ja": "正解は、右にいる4九の金を5八へ動かす手です。これで棋譜の基本が読めるようになりました。",
+        "ja": "正解は右にいる4九の金を5八へ動かす手です。これで棋譜の基本が読めるようになりました。",
         "en": "Move the gold on the right, from 4-9, to 5-8. You can now read a basic game record!"
       }
     }

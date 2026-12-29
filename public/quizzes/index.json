@@ -287,6 +287,71 @@
           }
         }
       ]
+    },
+    {
+      "id": "forks",
+      "title": {
+        "ja": "両取りで駒得する",
+        "en": "Winning Material with Forks"
+      },
+      "sections": [
+        {
+          "id": "knight-forks",
+          "title": {
+            "ja": "桂馬の両取り",
+            "en": "Knight Forks"
+          }
+        },
+        {
+          "id": "silver-forks",
+          "title": {
+            "ja": "銀の両取り",
+            "en": "Silver Forks"
+          }
+        },
+        {
+          "id": "gold-forks",
+          "title": {
+            "ja": "金の両取り",
+            "en": "Gold Forks"
+          }
+        },
+        {
+          "id": "bishop-forks",
+          "title": {
+            "ja": "角の両取り",
+            "en": "Bishop Forks"
+          }
+        },
+        {
+          "id": "rook-forks",
+          "title": {
+            "ja": "飛車の両取り",
+            "en": "Rook Forks"
+          }
+        },
+        {
+          "id": "promoted-forks",
+          "title": {
+            "ja": "成った駒の両取り",
+            "en": "Forks by Promoted Pieces"
+          }
+        },
+        {
+          "id": "fork-defense",
+          "title": {
+            "ja": "両取りを防ぐ",
+            "en": "Defending Against Forks"
+          }
+        },
+        {
+          "id": "forks-review",
+          "title": {
+            "ja": "総まとめ",
+            "en": "Forks Review"
+          }
+        }
+      ]
     }
   ]
 }

@@ -12,7 +12,7 @@
       "id": "8f8f993b",
       "type": "move",
       "text": {
-        "ja": "金（きん）は、前の3方向と、真横、真後ろに1マス動けます。金で取れる相手の駒を取りましょう。",
+        "ja": "金（きん）は前の3方向と真横、真後ろに1マス動けます。金で取れる相手の駒を取りましょう。",
         "en": "A gold moves one square in any of the three forward directions, sideways, or straight back. Capture the piece it can reach."
       },
       "sfen": "9/9/9/9/9/3rG4/5s3/9/9 b - 1",
@@ -20,7 +20,7 @@
         "5f6f"
       ],
       "explanation": {
-        "ja": "正解は、真横の飛車を取る手です。金は斜め後ろには動けません。",
+        "ja": "正解は真横の飛車を取る手です。金は斜め後ろには動けません。",
         "en": "Take the rook beside it. A gold cannot move diagonally backward."
       }
     },
@@ -48,7 +48,7 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は、左斜め後ろの銀です。金の弱点は斜め後ろ、と覚えましょう。",
+        "ja": "正解は左斜め後ろの銀です。金の弱点は斜め後ろと覚えましょう。",
         "en": "The silver, diagonally behind. The two squares diagonally behind are a gold's weak points."
       }
     },
@@ -56,7 +56,7 @@
       "id": "a9513b22",
       "type": "move",
       "text": {
-        "ja": "銀（ぎん）は、前の3方向と、斜め後ろの2方向に1マス動けます。銀で取れる相手の駒を取りましょう。",
+        "ja": "銀（ぎん）は前の3方向と斜め後ろの2方向に1マス動けます。銀で取れる相手の駒を取りましょう。",
         "en": "A silver moves one square in any of the three forward directions or diagonally backward. Capture the piece it can reach."
       },
       "sfen": "9/9/9/9/9/4Sg3/5b3/9/9 b - 1",
@@ -64,7 +64,7 @@
         "5f4g"
       ],
       "explanation": {
-        "ja": "正解は、斜め後ろの角を取る手です。銀は、真横と真後ろには動けません。",
+        "ja": "正解は斜め後ろの角を取る手です。銀は真横と真後ろには動けません。",
         "en": "Take the bishop diagonally behind it. A silver cannot move sideways or straight back."
       }
     },
@@ -80,7 +80,7 @@
         "4d5e"
       ],
       "explanation": {
-        "ja": "正解は銀です。角は、金と銀のどちらから見ても斜め後ろにいます。そこへ動けるのは銀だけです。",
+        "ja": "正解は銀です。角は金と銀のどちらから見ても斜め後ろにいます。そこへ動けるのは銀だけです。",
         "en": "The silver. The bishop is diagonally behind both pieces, and only a silver can move there."
       }
     },
@@ -88,7 +88,7 @@
       "id": "1ffbe376",
       "type": "move",
       "text": {
-        "ja": "桂馬（けいま）は、2マス前の、左右どちらか1マス隣に跳びます。桂馬で相手の銀を取りましょう。",
+        "ja": "桂馬（けいま）は2マス前の左右どちらか1マス隣に跳びます。桂馬で相手の銀を取りましょう。",
         "en": "A knight jumps two squares forward and one square to the left or right. Capture the silver (銀) with it."
       },
       "sfen": "9/9/9/9/3p1s3/4P4/4N4/9/9 b - 1",
@@ -96,7 +96,7 @@
         "5g4e"
       ],
       "explanation": {
-        "ja": "正解は、右前に跳んで銀を取る手です。すぐ前に歩がいますが、桂馬は飛び越えて進めます。",
+        "ja": "正解は右前に跳んで銀を取る手です。すぐ前に歩がいますが、桂馬は飛び越えて進めます。",
         "en": "Jump ahead to the right. The knight simply hops over the pawn in front of it."
       }
     },
@@ -155,7 +155,7 @@
       ],
       "answer": 2,
       "explanation": {
-        "ja": "正解は桂馬です。飛車は、金から見て斜め後ろ、銀から見て真横にいるので、どちらも取れません。",
+        "ja": "正解は桂馬です。飛車は金から見て斜め後ろ、銀から見て真横にいるのでどちらも取れません。",
         "en": "The knight. The rook is diagonally behind the gold and right beside the silver, so neither can take it."
       }
     }

@@ -12,7 +12,7 @@
       "id": "7ea6a528",
       "type": "move",
       "text": {
-        "ja": "奥の三段は相手の陣地（敵陣）です。ここに入った駒は、裏返して強くできます。これを「成る（なる）」といいます。歩を進めて成りましょう。",
+        "ja": "奥の三段は相手の陣地（敵陣）です。ここに入った駒は裏返して強くできます。これを「成る（なる）」といいます。歩を進めて成りましょう。",
         "en": "The farthest three ranks are your opponent's territory. A piece that enters it can be flipped over and promoted. Move the pawn forward and promote it."
       },
       "sfen": "9/9/9/7P1/9/9/9/9/9 b - 1",
@@ -28,7 +28,7 @@
       "id": "9674865e",
       "type": "choice",
       "text": {
-        "ja": "歩が成ると「と金（ときん）」になります。と金は、どの駒と同じ動きをするでしょう。",
+        "ja": "歩が成ると「と金（ときん）」になります。と金はどの駒と同じ動きをするでしょう。",
         "en": "A promoted pawn (と) is called a tokin. Which piece does it move like?"
       },
       "sfen": "9/9/9/9/4+P4/9/9/9/9 b - 1",
@@ -52,7 +52,7 @@
       ],
       "answer": 2,
       "explanation": {
-        "ja": "正解は金です。香車・桂馬・銀も、成ると金と同じ動きになります。",
+        "ja": "正解は金です。香車・桂馬・銀も成ると金と同じ動きになります。",
         "en": "The gold. Lances, knights, and silvers also move like a gold after promoting."
       }
     },
@@ -60,7 +60,7 @@
       "id": "4e491f1a",
       "type": "move",
       "text": {
-        "ja": "飛車が成ると「竜（りゅう）」になり、縦横に加えて、斜めにも1マス動けます。竜で相手の金を取りましょう。",
+        "ja": "飛車が成ると「竜（りゅう）」になり、縦横に加えて斜めにも1マス動けます。竜で相手の金を取りましょう。",
         "en": "A promoted rook is called a dragon. It can also move one square diagonally. Capture the gold (金) with it."
       },
       "sfen": "9/9/9/3g5/4+R2p1/9/9/9/9 b - 1",
@@ -68,7 +68,7 @@
         "5e6d"
       ],
       "explanation": {
-        "ja": "正解は、左斜め前の6四にいる金を取る手です。",
+        "ja": "正解は左斜め前の6四にいる金を取る手です。",
         "en": "The gold is on 6-4, diagonally ahead to the left."
       }
     },
@@ -76,7 +76,7 @@
       "id": "149a5fe2",
       "type": "move",
       "text": {
-        "ja": "角が成ると「馬（うま）」になり、斜めに加えて、縦横にも1マス動けます。馬で取れる相手の駒を取りましょう。",
+        "ja": "角が成ると「馬（うま）」になり、斜めに加えて縦横にも1マス動けます。馬で取れる相手の駒を取りましょう。",
         "en": "A promoted bishop is called a horse. It can also move one square straight or sideways. Capture the piece it can reach."
       },
       "sfen": "9/9/4s4/9/4+Bg3/9/3p5/9/9 b - 1",
@@ -84,7 +84,7 @@
         "5e4e"
       ],
       "explanation": {
-        "ja": "正解は、すぐ右の4五にいる金を取る手です。縦横は1マスだけなので、5三の銀には届きません。",
+        "ja": "正解はすぐ右の4五にいる金を取る手です。縦横は1マスだけなので、5三の銀には届きません。",
         "en": "Take the gold on 4-5, right beside it. The silver on 5-3 is two squares away, so it is out of reach."
       }
     },
@@ -115,7 +115,7 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は金です。金と玉は成れません。ほかの駒は、すべて成れます。",
+        "ja": "正解は金です。金と玉は成れません。ほかの駒はすべて成れます。",
         "en": "The gold. Golds and kings never promote. All other pieces can."
       }
     },
@@ -123,7 +123,7 @@
       "id": "a9dff12e",
       "type": "move",
       "text": {
-        "ja": "敵陣にいる駒は、敵陣の中で動くときや、敵陣から出るときにも成れます。5三の銀で角を取りながら成りましょう。",
+        "ja": "敵陣にいる駒は敵陣の中で動くときや、敵陣から出るときにも成れます。5三の銀で角を取りながら成りましょう。",
         "en": "A piece already inside the opponent's territory can also promote when it moves within it or leaves it. Capture the bishop with your silver and promote."
       },
       "sfen": "9/9/4S4/5b3/9/9/9/9/9 b - 1",
@@ -131,7 +131,7 @@
         "5c4d+"
       ],
       "explanation": {
-        "ja": "正解は、4四の角を取って成る手です。敵陣から出る手ですが、成ることができます。成った銀は、金と同じ動きになります。",
+        "ja": "正解は4四の角を取って成る手です。敵陣から出る手ですが、成ることができます。成った銀は金と同じ動きになります。",
         "en": "Take the bishop on 4-4 and promote. The silver leaves the territory, but it can still promote. It now moves like a gold."
       }
     },
@@ -139,7 +139,7 @@
       "id": "74effff3",
       "type": "choice",
       "text": {
-        "ja": "成るかどうかは、ふつう自分で選べます。では、歩をいちばん奥の5一へ進めるときはどうでしょう。",
+        "ja": "成るかどうかはふつう自分で選べます。では歩をいちばん奥の5一へ進めるときはどうでしょう。",
         "en": "Promotion is usually optional. But what about a pawn moving to the last rank, on 5-1?"
       },
       "sfen": "9/4P4/9/9/9/9/9/9/9 b - 1",
