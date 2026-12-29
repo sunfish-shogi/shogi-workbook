@@ -15,7 +15,7 @@
         "ja": "玉の頭に打つ金が「頭金」です。歩に支えてもらって、1手で詰ましましょう。",
         "en": "A gold dropped right in front of the king is called \"atama-kin\". Use the pawn’s support to checkmate in one move."
       },
-      "sfen": "5g1kl/9/5pnPp/9/9/9/9/9/9 b G 1",
+      "sfen": "5g1kl/9/7Pp/9/9/9/9/9/9 b G 1",
       "answers": [
         "G*2b"
       ],

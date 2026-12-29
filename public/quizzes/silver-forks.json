@@ -19,7 +19,7 @@
         "ja": "銀を相手の駒の裏側に打つ両取りを「割り打ちの銀」と呼びます。飛車と金の両取りをかけましょう。",
         "en": "Dropping a silver behind two enemy pieces makes a fork. Fork the rook and the gold."
       },
-      "sfen": "ln5nl/1r1g2gk1/ppps1sppp/3ppp3/9/9/9/9/9 b S 1",
+      "sfen": "ln5nl/1r1g2gk1/p2spsbpp/2pp1pp2/1p7/9/9/9/9 b S 1",
       "answers": [
         "S*7a"
       ],
@@ -35,7 +35,7 @@
         "ja": "相手は四間飛車です。銀を打って、飛車と金の両取りをかけましょう。",
         "en": "White’s rook is on the fourth file. Drop the silver to fork the rook and the gold."
       },
-      "sfen": "lns4nl/1k1g1r1b1/ppppspppp/4p4/9/9/9/9/9 b S 1",
+      "sfen": "kng4nl/ls1g1r3/pp1ps1bpp/2p1ppp2/9/9/9/9/9 b S 1",
       "answers": [
         "S*5a"
       ],
@@ -51,7 +51,7 @@
         "ja": "金2枚も割り打ちの目標です。両取りをかけ、相手が金を寄せたら、残った金を取りましょう。",
         "en": "Two golds are also a target. Fork them, and when White moves one next to the other, take the one left behind."
       },
-      "sfen": "lnk4nl/2s1g1g2/ppppppppp/9/9/9/9/9/9 b S 1",
+      "sfen": "7nl/4g1gk1/3p2spp/4ppp2/9/9/9/9/9 b S 1",
       "steps": [
         {
           "answers": [

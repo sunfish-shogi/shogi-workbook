@@ -19,7 +19,7 @@
         "ja": "1枚の駒で2枚を同時に狙うのが「両取り」です。桂馬の両取りは「ふんどしの桂」とも呼ばれます。飛車と金を狙いましょう。",
         "en": "Attacking two pieces with one is called a fork. A knight does it well. Fork the rook and the gold."
       },
-      "sfen": "ln2k1snl/1r1g1g3/pp1pppppp/9/2p6/9/9/9/9 b N 1",
+      "sfen": "l4k1nl/1r1g2g2/p2p1sbpp/3sppp2/1pp6/9/9/9/9 b N 1",
       "answers": [
         "N*7d"
       ],
@@ -35,7 +35,7 @@
         "ja": "狙うのは、下の段にいる駒だけではありません。桂馬を打って、銀と角の両取りをかけましょう。",
         "en": "Pieces that have moved up can be forked too. Drop the knight to fork the silver and the bishop."
       },
-      "sfen": "ln1g1k1nl/1r4g2/ppppspbpp/4p1p2/9/9/9/9/9 b N 1",
+      "sfen": "lr3k1nl/3g2gs1/p2pspbpp/2p1p1p2/1p7/9/9/9/9 b N 1",
       "answers": [
         "N*4e"
       ],
@@ -51,13 +51,13 @@
         "ja": "王手をかけながら駒を狙うと、さらに強力です。桂馬で王手と金取りをかけ、玉が逃げたら金を取りましょう。",
         "en": "A fork is even stronger with check. Check and attack the gold with your knight, then take the gold when the king moves."
       },
-      "sfen": "lnsg2snl/1r2k1g2/pppp2ppp/4p4/5p3/9/9/9/9 b N 1",
+      "sfen": "lr6l/2g1k1g2/2nsp1ns1/p1pp2ppp/1p3p3/9/9/9/9 b N 1",
       "steps": [
         {
           "answers": [
             "N*4d"
           ],
-          "reply": "5b6b"
+          "reply": "5b4b"
         },
         {
           "answers": [
@@ -77,7 +77,7 @@
         "ja": "持ち駒がなくても、両取りはかけられます。盤の上の桂馬で、銀と金を狙いましょう。",
         "en": "You can fork without a piece in hand. Use the knight on the board to attack the silver and the gold."
       },
-      "sfen": "ln3ksnl/1r4gb1/p1spgpppp/1pp1p4/9/2P1P1P2/PPNP1P1PP/1BG2S1R1/L1S1KG1NL b - 1",
+      "sfen": "ln3kbnl/1r4g2/2spg1sp1/2p2pp1p/pp2P2P1/2PPS1P1P/PPNS1P3/2G4R1/L1BK1G1NL b p 1",
       "answers": [
         "7g6e"
       ],
