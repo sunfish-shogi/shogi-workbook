@@ -28,7 +28,7 @@
       ],
       "answer": 0,
       "explanation": {
-        "ja": "正解は「詰んでいる」です。金は歩に守られているので、玉で取れません。左右と斜めにも金が利いていて、逃げられません。",
+        "ja": "正解は「詰んでいる」です。金は歩に支えられているので、玉で取れません。左右と斜めにも金が利いていて、逃げられません。",
         "en": "Checkmate. The pawn protects the gold, so the king cannot take it, and the gold covers every escape square."
       }
     },
@@ -52,7 +52,7 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「詰んでいない」です。歩が離れていて金を守れないので、金は玉に取られてしまいます。",
+        "ja": "正解は「詰んでいない」です。歩が離れていて金を支えられないので、金は玉に取られてしまいます。",
         "en": "Not checkmate. The pawn no longer protects the gold, so the king can simply take it."
       }
     },
@@ -100,7 +100,7 @@
       "id": "162f041c",
       "type": "move",
       "text": {
-        "ja": "歩がなくても、ほかの駒が守っていれば大丈夫です。持ち駒の金で、1手で詰ましましょう。",
+        "ja": "歩がなくても、ほかの駒が支えていれば大丈夫です。持ち駒の金で、1手で詰ましましょう。",
         "en": "Any piece can protect the gold, not just a pawn. Drop it to give checkmate in one move."
       },
       "sfen": "8k/9/7B1/9/9/9/9/9/9 b G 1",
@@ -108,7 +108,7 @@
         "G*1b"
       ],
       "explanation": {
-        "ja": "正解は1二です。2三の角が1二の金を守っています。2二に打つと、守りがないので玉に取られます。",
+        "ja": "正解は1二です。2三の角が1二の金を支えています。2二に打つと、支えがないので玉に取られます。",
         "en": "Drop it on 1-2, where the bishop on 2-3 protects it. On 2-2 it would be unprotected."
       }
     },
@@ -147,7 +147,7 @@
         "4h4b+"
       ],
       "explanation": {
-        "ja": "正解は、飛車を4二に進めて成る手です。5三の銀が竜を守っています。成らずに進むと、斜めの玉に届きません。",
+        "ja": "正解は、飛車を4二に進めて成る手です。5三の銀が竜を支えています。成らずに進むと、斜めの玉に届きません。",
         "en": "Move the rook to 4-2 and promote. The silver on 5-3 protects the dragon. Unpromoted, the rook cannot attack diagonally."
       }
     }

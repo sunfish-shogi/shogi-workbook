@@ -20,7 +20,7 @@
         "G*2b"
       ],
       "explanation": {
-        "ja": "正解は2二です。3三の銀が守っている場所へ、頭金を打ちます。",
+        "ja": "正解は2二です。3三の銀が支えている場所へ、頭金を打ちます。",
         "en": "Drop it on 2-2, protected by the silver on 3-3: a gold at the head of the king."
       }
     },
@@ -44,7 +44,7 @@
       "id": "625ef255",
       "type": "move",
       "text": {
-        "ja": "飛車で詰ましましょう。桂馬が守っているのはどこでしょう。",
+        "ja": "飛車で詰ましましょう。桂馬が支えになるのはどこでしょう。",
         "en": "Give checkmate with the rook. Which square does your knight protect?"
       },
       "sfen": "8k/9/6N2/9/9/9/9/7R1/9 b - 1",
@@ -52,7 +52,7 @@
         "2h2a+"
       ],
       "explanation": {
-        "ja": "正解は、飛車を2一に進めて成る手です。3三の桂馬が2一の竜を守っています。",
+        "ja": "正解は、飛車を2一に進めて成る手です。3三の桂馬が2一の竜を支えています。",
         "en": "Move the rook to 2-1 and promote. The knight on 3-3 protects the dragon."
       }
     },
@@ -68,7 +68,7 @@
         "5e2b+"
       ],
       "explanation": {
-        "ja": "正解は、角を2二に進めて成る手です。2三の香車が守っていて、馬が玉の逃げ道をすべてふさぎます。",
+        "ja": "正解は、角を2二に進めて成る手です。2三の香車が馬を支え、その馬が玉の逃げ道をすべてふさぎます。",
         "en": "Move the bishop to 2-2 and promote. The lance on 2-3 protects the horse, which covers every escape square."
       }
     },
@@ -84,7 +84,7 @@
         "G*5b"
       ],
       "explanation": {
-        "ja": "正解は、5二に金を打つ手です。4一の銀が、斜め後ろの5二を守っています。銀を打つと、玉は6二へ逃げられます。",
+        "ja": "正解は、5二に金を打つ手です。4一の銀が、斜め後ろの5二に打った金を支えています。銀を打つと、玉は6二へ逃げられます。",
         "en": "Drop the gold on 5-2. The silver on 4-1 protects it from behind. If you drop the silver instead, the king escapes to 6-2."
       }
     },
@@ -100,7 +100,7 @@
         "4c3b+"
       ],
       "explanation": {
-        "ja": "正解は、銀を3二に進めて成る手です。銀が動くと角の道が開き、5四の角が3二を守ります。成ると金の動きになり、逃げ道をふさげます。",
+        "ja": "正解は、銀を3二に進めて成る手です。銀が動くと角の道が開き、5四の角が3二の成銀を支えます。成ると金の動きになり、逃げ道をふさげます。",
         "en": "Move the silver to 3-2 and promote. This opens the line for the bishop on 5-4, which protects it. Promoted, it covers the escape squares like a gold."
       }
     },
@@ -116,7 +116,7 @@
         "8b3b"
       ],
       "explanation": {
-        "ja": "正解は、3二の金を竜で取る手です。4三の銀が竜を守っているので、玉は竜を取れません。",
+        "ja": "正解は、3二の金を竜で取る手です。4三の銀が竜を支えているので、玉は竜を取れません。",
         "en": "Take the gold on 3-2 with the dragon. The silver on 4-3 protects it, so the king cannot capture it."
       }
     },

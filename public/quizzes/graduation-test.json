@@ -193,7 +193,7 @@
         "G*4b"
       ],
       "explanation": {
-        "ja": "正解は、4二に金を打つ手です。4四の香車が金を守っています。右側は、相手自身の駒がふさいでいます。",
+        "ja": "正解は、4二に金を打つ手です。4四の香車が金を支えています。右側は、相手自身の駒がふさいでいます。",
         "en": "Drop the gold on 4-2. The lance on 4-4 protects it, and the king's own pieces block the other side."
       }
     },
@@ -219,7 +219,7 @@
         }
       ],
       "explanation": {
-        "ja": "正解は、3二に金を打ち、1二に逃げた玉に対して2二に金を打つ手順です。先に打った金が、次の金を守ります。",
+        "ja": "正解は、3二に金を打ち、1二に逃げた玉に対して2二に金を打つ手順です。先に打った金が、次の金を支えます。",
         "en": "Drop a gold on 3-2. After the king escapes to 1-2, drop the other on 2-2. The first gold protects the second."
       }
     }
