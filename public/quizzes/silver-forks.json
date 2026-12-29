@@ -24,8 +24,8 @@
         "S*7a"
       ],
       "explanation": {
-        "ja": "正解は7一です。斜め後ろの8二と6二を同時に狙っています。飛車は斜めに、金は斜め後ろに動けないので打った銀を取れません。",
-        "en": "7-1, attacking 8-2 and 6-2 diagonally behind it. A rook does not move diagonally and a gold cannot move diagonally backward, so neither can take the silver."
+        "ja": "正解は7一です。斜め後ろの8二と6二を同時に狙っています。飛車も金も斜め後ろには動けないので打った銀を取れません。",
+        "en": "7-1, attacking 8-2 and 6-2 diagonally behind it. Neither a rook nor a gold can move diagonally backward, so the silver is safe."
       }
     },
     {
@@ -67,8 +67,8 @@
         }
       ],
       "explanation": {
-        "ja": "正解は4一に打ってから3二の金を取る手順です。玉に取り返されますが、銀と金の交換なら駒得です。",
-        "en": "Drop on 4-1, then take the gold on 3-2. The king will recapture, but trading a silver for a gold is a gain."
+        "ja": "正解は4一に打ってから3二の金を取る手順です。取り返されても銀と金の交換なら駒得です。",
+        "en": "Drop on 4-1, then take the gold on 3-2. Even if you are recaptured, trading a silver for a gold is a gain."
       }
     },
     {

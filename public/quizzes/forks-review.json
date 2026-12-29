@@ -114,8 +114,8 @@
         }
       ],
       "explanation": {
-        "ja": "正解は6四に打ってから4二の飛車を取る手順です。5二の金に取り返されても角と飛車の交換なら駒得です。両取りを見つける目が身につきました。",
-        "en": "Drop on 6-4, then take the rook on 4-2. Even if the gold on 5-2 recaptures, trading a bishop for a rook is a gain. You can now spot forks on your own."
+        "ja": "正解は6四に打ってから4二の飛車を取る手順です。取り返されても角と飛車の交換なら駒得です。両取りを見つける目が身につきました。",
+        "en": "Drop on 6-4, then take the rook on 4-2. Even if you are recaptured, trading a bishop for a rook is a gain. You can now spot forks on your own."
       }
     }
   ]

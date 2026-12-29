@@ -66,8 +66,8 @@
         }
       ],
       "explanation": {
-        "ja": "正解は4四に打ってから3二の金を取る手順です。玉に取り返されても、桂馬と金の交換なら駒得です。桂馬は駒を飛び越えるので王手を合駒で防ぐことはできません。",
-        "en": "Drop on 4-4, then take the gold on 3-2. Even if the king recaptures, trading a knight for a gold is a gain. A knight jumps, so its check cannot be blocked."
+        "ja": "正解は4四に打ってから3二の金を取る手順です。取り返されても桂馬と金の交換なら駒得です。桂馬は駒を飛び越えるので王手を合駒で防ぐことはできません。",
+        "en": "Drop on 4-4, then take the gold on 3-2. Even if you are recaptured, trading a knight for a gold is a gain. A knight jumps, so its check cannot be blocked."
       }
     },
     {

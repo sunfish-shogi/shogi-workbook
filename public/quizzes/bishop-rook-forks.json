@@ -82,8 +82,8 @@
         "B*7b"
       ],
       "explanation": {
-        "ja": "正解は7二です。8一の飛車と6三の金を狙っています。飛車は斜めに、金は斜め後ろに動けないので打った角を取れません。",
-        "en": "7-2, attacking the rook on 8-1 and the gold on 6-3. A rook cannot move diagonally and a gold cannot move diagonally backward, so neither can take the bishop."
+        "ja": "正解は7二です。8一の飛車と6三の金を狙っています。飛車も金も打った角を取れません。",
+        "en": "7-2, attacking the rook on 8-1 and the gold on 6-3. Neither of them can take the bishop."
       }
     },
     {
