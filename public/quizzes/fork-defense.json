@@ -16,12 +16,12 @@
       "id": "c048a814",
       "type": "move",
       "text": {
-        "ja": "2五の歩に飛車を取られそうです。相手の持ち駒は銀です。両取りをかけられない場所へ、飛車を逃がしましょう。",
+        "ja": "相手が角の利きを活かして2六歩と飛車取りをかけてきました。相手の持ち駒は銀です。両取りをかけられない場所へ飛車を逃がしましょう。",
         "en": "The pawn on 2-5 threatens your rook, and White has a silver in hand. Move the rook to a square where it cannot be forked."
       },
-      "sfen": "9/9/9/7s1/7p1/2P1PPPRP/PPSP5/2G2G3/LN1KS2NL b s 1",
+      "sfen": "9/9/5p3/5bp2/4p4/2P2PPpP/PPSPP1NR1/2GK1G3/LN6L b SPs 1",
       "answers": [
-        "2f2g"
+        "2g2i"
       ],
       "explanation": {
         "ja": "正解は2七です。2八まで引くと4八の金と横に並び、3九に割り打ちの銀を打たれてしまいます。逃げる時は逃げた先の形も確かめましょう。",
@@ -35,25 +35,26 @@
         "ja": "4七の銀は金でも銀でも取れます。相手の持ち駒は銀です。次に両取りをかけられないように取りましょう。",
         "en": "Your gold or your silver can take the silver on 4-7. White has another silver in hand. Capture so that you cannot be forked next."
       },
-      "sfen": "9/9/9/9/9/2P1P1P2/PPSP1s1PP/2G1SG1R1/LN1K3NL b s 1",
+      "sfen": "9/9/9/9/7P1/2P1S1P2/PPN1P+pN1P/2GK1G1R1/L7L b SPs 1",
       "answers": [
         "4h4g"
       ],
       "explanation": {
-        "ja": "正解は4八の金で取る手です。5八の銀で取ると4八の金と2八の飛車が残り、3九に割り打ちの銀を打たれてしまいます。",
-        "en": "Take with the gold from 4-8. If you take with the silver from 5-8, the gold on 4-8 and the rook on 2-8 stay in place, and White forks them with a silver on 3-9."
+        "ja": "正解は4八の金で取る手です。5六の銀で取ると4八の金と2八の飛車が残り、3九に割り打ちの銀を打たれてしまいます。",
+        "en": "Take with the gold from 4-8. If you take with the silver from 5-6, the gold on 4-8 and the rook on 2-8 stay in place, and White forks them with a silver on 3-9."
       }
     },
     {
       "id": "c3eed420",
       "type": "move",
       "text": {
-        "ja": "5七の香車に王手をかけられています。相手の持ち駒は角です。両取りをかけられないように、玉を逃がしましょう。",
+        "ja": "相手が8八に歩と飛車取りをかけてきました。両取りを狙われない位置に飛車を逃げましょう",
         "en": "The lance on 5-7 is giving check, and White has a bishop in hand. Move your king so that you cannot be forked."
       },
-      "sfen": "9/9/9/9/9/2P1P1P2/PPSPlP1PP/2G2GSR1/LN2K2NL b b 1",
+      "sfen": "9/9/9/9/9/1PP1P3P/P1NP1PPP1/1p1G2SK1/LR3G1NL b BSbs 1",
       "answers": [
-        "5i4i"
+        "8i5i",
+        "8i7i"
       ],
       "explanation": {
         "ja": "正解は4九です。ほかの場所へ逃げると、3九に角を打たれて飛車と金の両取りになります。4九の玉は3九に利いて角を打たせません。",
@@ -67,7 +68,7 @@
         "ja": "4四の角に、飛車と8八の銀を狙われています。飛車を逃がしながら、銀も守りましょう。",
         "en": "The bishop on 4-4 attacks your rook and the silver on 8-8. Save the rook and protect the silver at the same time."
       },
-      "sfen": "9/9/9/5b3/7P1/2P1P2R1/PP1P1PP1P/1S7/LN1GKGSNL b - 1",
+      "sfen": "9/9/9/5b3/7P1/2P4R1/PP1PPPP1P/1S7/LN1GKGSNL b - 1",
       "answers": [
         "2f2h"
       ],
