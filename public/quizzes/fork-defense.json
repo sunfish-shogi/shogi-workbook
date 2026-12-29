@@ -16,24 +16,24 @@
       "id": "c048a814",
       "type": "move",
       "text": {
-        "ja": "相手が角の利きを活かして2六歩と飛車取りをかけてきました。相手の持ち駒は銀です。両取りをかけられない場所へ飛車を逃がしましょう。",
-        "en": "The pawn on 2-5 threatens your rook, and White has a silver in hand. Move the rook to a square where it cannot be forked."
+        "ja": "相手が角の利きを生かして2六歩と飛車取りをかけてきました。相手の持ち駒は銀です。両取りをかけられない場所へ飛車を逃がしましょう。",
+        "en": "White’s pawn on 2-6 attacks your rook, and White has a silver in hand. Move the rook where it cannot be forked."
       },
       "sfen": "9/9/5p3/5bp2/4p4/2P2PPpP/PPSPP1NR1/2GK1G3/LN6L b SPs 1",
       "answers": [
         "2g2i"
       ],
       "explanation": {
-        "ja": "正解は2七です。2八まで引くと4八の金と横に並び、3九に割り打ちの銀を打たれてしまいます。逃げる時は逃げた先の形も確かめましょう。",
-        "en": "2-7. If you retreat to 2-8, the rook lines up with the gold on 4-8 and White forks them with a silver on 3-9. Check the shape you will have after you retreat."
+        "ja": "正解は2九です。2八に引くと3九に割り打ちの銀を打たれて飛車と金の両取りになります。1七に逃げても2八に銀を打たれて飛車と桂馬の両取りです。逃げる時は逃げた先の形も確かめましょう。",
+        "en": "2-9. On 2-8, a silver dropped on 3-9 forks the rook and the gold. On 1-7, a silver on 2-8 forks the rook and the knight."
       }
     },
     {
       "id": "c49fa803",
       "type": "move",
       "text": {
-        "ja": "4七の銀は金でも銀でも取れます。相手の持ち駒は銀です。次に両取りをかけられないように取りましょう。",
-        "en": "Your gold or your silver can take the silver on 4-7. White has another silver in hand. Capture so that you cannot be forked next."
+        "ja": "4七のと金は金でも銀でも取れます。相手の持ち駒は銀です。次に両取りをかけられないように取りましょう。",
+        "en": "Your gold or your silver can take the promoted pawn on 4-7. White has a silver in hand. Capture so that you cannot be forked next."
       },
       "sfen": "9/9/9/9/7P1/2P1S1P2/PPN1P+pN1P/2GK1G1R1/L7L b SPs 1",
       "answers": [
@@ -48,8 +48,8 @@
       "id": "c3eed420",
       "type": "move",
       "text": {
-        "ja": "相手が8八に歩と飛車取りをかけてきました。両取りを狙われない位置に飛車を逃げましょう",
-        "en": "The lance on 5-7 is giving check, and White has a bishop in hand. Move your king so that you cannot be forked."
+        "ja": "相手が8八歩と飛車取りをかけてきました。相手の持ち駒は角と銀です。両取りを狙われない場所へ飛車を逃がしましょう。",
+        "en": "White’s pawn on 8-8 attacks your rook. White has a bishop and a silver in hand. Move the rook where it cannot be forked."
       },
       "sfen": "9/9/9/9/9/1PP1P3P/P1NP1PPP1/1p1G2SK1/LR3G1NL b BSbs 1",
       "answers": [
@@ -57,8 +57,8 @@
         "8i7i"
       ],
       "explanation": {
-        "ja": "正解は4九です。ほかの場所へ逃げると、3九に角を打たれて飛車と金の両取りになります。4九の玉は3九に利いて角を打たせません。",
-        "en": "4-9. If the king goes elsewhere, White drops the bishop on 3-9 and forks your rook and gold. On 4-9 the king guards 3-9 and prevents that."
+        "ja": "正解は7九か5九です。8八の歩を取ると7九に銀を打たれて飛車と金の両取りになります。6九に逃げると8七に角を打たれて飛車と7六の歩を同時に狙われます。",
+        "en": "7-9 or 5-9. On 8-8, a silver dropped on 7-9 forks the rook and the gold. On 6-9, a bishop on 8-7 attacks the rook and the 7-6 pawn."
       }
     },
     {
