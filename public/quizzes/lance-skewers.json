@@ -29,13 +29,13 @@
       }
     },
     {
-      "id": "427115be",
+      "id": "5d80a0a4",
       "type": "move",
       "text": {
         "ja": "今度は、銀と金が縦に並んでいます。どこから香車で狙えばよいでしょう。",
         "en": "Now a silver and a gold are lined up. From which square should your lance attack them?"
       },
-      "sfen": "ln1g1k1nl/1r1g5/ppp1ppspp/3s2p2/9/9/PP1PPPP1P/9/9 b L 1",
+      "sfen": "ln3k1nl/1r1g2g2/ppp1ppspp/3s2p2/9/9/PP1PPPP1P/9/9 b L 1",
       "answers": [
         "L*6f"
       ],

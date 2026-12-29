@@ -9,23 +9,23 @@
     "en": "A knight attacks two squares at once."
   },
   "passing": {
-    "minCorrect": 4
+    "minCorrect": 3
   },
   "questions": [
     {
-      "id": "5c11db12",
+      "id": "6fbcc03d",
       "type": "move",
       "text": {
-        "ja": "桂馬の両取りは「ふんどしの桂」と呼ばれます。桂馬を打って、金2枚を狙いましょう。",
-        "en": "A knight fork is a classic tactic. Drop the knight to attack both golds."
+        "ja": "1枚の駒で2枚を同時に狙うのが「両取り」です。桂馬の両取りは「ふんどしの桂」とも呼ばれます。飛車と金を狙いましょう。",
+        "en": "Attacking two pieces with one is called a fork. A knight does it well. Fork the rook and the gold."
       },
-      "sfen": "lns1k1snl/1r1g1g1b1/pppp1pppp/9/9/9/9/9/9 b N 1",
+      "sfen": "ln2k1snl/1r1g1g3/pp1pppppp/9/2p6/9/9/9/9 b N 1",
       "answers": [
-        "N*5d"
+        "N*7d"
       ],
       "explanation": {
-        "ja": "正解は5四です。6二と4二の金を同時に狙っています。5筋に歩がないので、打った桂馬は取られません。",
-        "en": "5-4, attacking the golds on 6-2 and 4-2. With no pawn on the fifth file, your knight cannot be captured."
+        "ja": "正解は7四です。相手は1手で1枚しか逃げられないので、8二の飛車か6二の金を取れます。7筋の歩が7五まで進んでいるので、打った桂馬は取られません。",
+        "en": "7-4. White can save only one piece per move, so you will take the rook on 8-2 or the gold on 6-2. White’s pawn on the seventh file has already advanced to 7-5, so the knight is safe."
       }
     },
     {
@@ -40,32 +40,16 @@
         "N*4e"
       ],
       "explanation": {
-        "ja": "正解は4五です。5三の銀と3三の角を同時に狙っています。1マス空けて並んだ駒を見たら、桂馬の両取りを考えましょう。",
+        "ja": "正解は4五です。5三の銀と3三の角を同時に狙っています。1マス空けて横に並んだ駒を見たら、桂馬の両取りを考えましょう。",
         "en": "4-5, attacking the silver on 5-3 and the bishop on 3-3. When two pieces stand one square apart on the same rank, look for a knight fork."
-      }
-    },
-    {
-      "id": "4c5a23f7",
-      "type": "move",
-      "text": {
-        "ja": "王手をかけながら駒を狙うと、さらに強力です。桂馬を打って、王手と金取りを同時にかけましょう。",
-        "en": "A fork is even stronger with check. Drop the knight to give check and attack the gold."
-      },
-      "sfen": "lns1g1snl/1r2g1k2/ppppp1ppp/9/9/9/9/9/9 b N 1",
-      "answers": [
-        "N*4d"
-      ],
-      "explanation": {
-        "ja": "正解は4四です。相手は王手を防ぐしかないので、次に5二の金を取れます。",
-        "en": "4-4. White must answer the check, so you can take the gold on 5-2 next."
       }
     },
     {
       "id": "a2b673b5",
       "type": "sequence",
       "text": {
-        "ja": "桂馬で王手と金取りをかけ、玉が逃げたら金を取りましょう。",
-        "en": "Give check and attack the gold with your knight. When the king moves, take the gold."
+        "ja": "王手をかけながら駒を狙うと、さらに強力です。桂馬で王手と金取りをかけ、玉が逃げたら金を取りましょう。",
+        "en": "A fork is even stronger with check. Check and attack the gold with your knight, then take the gold when the king moves."
       },
       "sfen": "lnsg2snl/1r2k1g2/pppp2ppp/4p4/5p3/9/9/9/9 b N 1",
       "steps": [
@@ -87,19 +71,19 @@
       }
     },
     {
-      "id": "7fe0c907",
+      "id": "ee65d814",
       "type": "move",
       "text": {
         "ja": "持ち駒がなくても、両取りはかけられます。盤の上の桂馬で、銀と金を狙いましょう。",
         "en": "You can fork without a piece in hand. Use the knight on the board to attack the silver and the gold."
       },
-      "sfen": "lnsgk2nl/1r5b1/ppppspgpp/4p1p2/7P1/2PPP1P2/PPB2PN1P/3SG2R1/LN1GK1S1L b - 1",
+      "sfen": "ln3ksnl/1r4gb1/p1spgpppp/1pp1p4/9/2P1P1P2/PPNP1P1PP/1BG2S1R1/L1S1KG1NL b - 1",
       "answers": [
-        "3g4e"
+        "7g6e"
       ],
       "explanation": {
-        "ja": "正解は、桂馬を4五に跳ねる手です。5三の銀と3三の金を狙っています。跳ねた先で歩に取られないことも確かめましょう。",
-        "en": "Jump to 4-5, attacking the silver on 5-3 and the gold on 3-3. Always check that no pawn can capture your knight there."
+        "ja": "正解は、桂馬を6五に跳ねる手です。7三の銀と5三の金を狙っています。跳ねた先で取られないことも確かめましょう。",
+        "en": "Jump to 6-5, attacking the silver on 7-3 and the gold on 5-3. Always check that your knight cannot be captured there."
       }
     }
   ]

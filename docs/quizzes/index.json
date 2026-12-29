@@ -296,13 +296,6 @@
       },
       "sections": [
         {
-          "id": "fork-basics",
-          "title": {
-            "ja": "両取りの基本",
-            "en": "Fork Basics"
-          }
-        },
-        {
           "id": "knight-forks",
           "title": {
             "ja": "桂馬の両取り",
@@ -312,8 +305,15 @@
         {
           "id": "silver-forks",
           "title": {
-            "ja": "銀の両取り",
-            "en": "Silver Forks"
+            "ja": "割り打ちの銀",
+            "en": "Silver Forks from Behind"
+          }
+        },
+        {
+          "id": "gold-silver-forks",
+          "title": {
+            "ja": "金と銀の両取り",
+            "en": "Gold and Silver Forks"
           }
         },
         {

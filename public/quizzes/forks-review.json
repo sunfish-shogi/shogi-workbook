@@ -61,19 +61,19 @@
       }
     },
     {
-      "id": "9aeef63a",
+      "id": "1bf00c06",
       "type": "move",
       "text": {
-        "ja": "持ち駒は銀と桂馬です。どちらかを打って、銀と金の両取りをかけましょう。",
-        "en": "You have a silver and a knight in hand. Drop one of them to fork the silver and the gold."
+        "ja": "持ち駒は金と銀です。どちらかを打って、角と銀の両取りをかけましょう。",
+        "en": "You have a gold and a silver in hand. Drop one of them to fork the bishop and the silver."
       },
-      "sfen": "ln3gknl/1r7/p1s1gpppp/1pp1p4/9/9/9/9/9 b SN 1",
+      "sfen": "ln1g3nl/1ks2s1b1/pppp1p1pp/4p1p2/9/9/9/9/9 b SG 1",
       "answers": [
-        "N*6e"
+        "G*3b"
       ],
       "explanation": {
-        "ja": "正解は6五桂です。7三の銀と5三の金を狙っています。どの駒で両取りをかけられるかは、相手の駒の並び方で決まります。",
-        "en": "Knight to 6-5, attacking the silver on 7-3 and the gold on 5-3. How White’s pieces are lined up tells you which piece can fork them."
+        "ja": "正解は3二金です。両横の4二の銀と2二の角を狙っています。角も銀も横に動けないので、金を取れません。",
+        "en": "Gold to 3-2, attacking the silver on 4-2 and the bishop on 2-2 on either side. Neither can move sideways, so the gold is safe."
       }
     },
     {
