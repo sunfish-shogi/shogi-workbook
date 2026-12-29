@@ -1,0 +1,80 @@
+{
+  "id": "promoted-forks",
+  "title": {
+    "ja": "成った駒の両取り",
+    "en": "Forks by Promoted Pieces"
+  },
+  "description": {
+    "ja": "と金・馬・竜は利きが多く、両取りをかけやすい駒です。",
+    "en": "Promoted pieces cover many squares, so they fork easily."
+  },
+  "passing": {
+    "minCorrect": 3
+  },
+  "questions": [
+    {
+      "id": "7073f74a",
+      "type": "move",
+      "text": {
+        "ja": "歩も成れば両取りをかけられます。盤の上の歩で角と桂馬を狙いましょう。",
+        "en": "Even a pawn can fork once it promotes. Use the pawn on the board to attack the bishop and the knight."
+      },
+      "sfen": "l3k2nl/3g1b3/p1n2sPgp/4ps1p1/1rpp1Np2/1pP1S2RP/P1BPP4/1PS1G4/LNKG4L b P2p 1",
+      "answers": [
+        "3c3b+"
+      ],
+      "explanation": {
+        "ja": "正解は3三の歩を3二へ進めて成る手です。横の4二の角と斜め前の2一の桂馬を狙っています。",
+        "en": "Promote the pawn from 3-3 to 3-2. It attacks the bishop on 4-2 sideways and the knight on 2-1 diagonally."
+      }
+    },
+    {
+      "id": "172396d2",
+      "type": "move",
+      "text": {
+        "ja": "と金で駒を取りながら、飛車と銀の両取りをかけましょう。",
+        "en": "Capture a piece with the promoted pawn and fork the rook and the silver."
+      },
+      "sfen": "l4r3/1kg1sg1+R1/1pn3+P1l/p1pp4p/5pp2/PPP1p3P/1S1P1P+b1N/LGG6/KN6L b Nb2s3p 1",
+      "answers": [
+        "3c4b"
+      ],
+      "explanation": {
+        "ja": "正解は4二の金を取る手です。すぐ前の4一の飛車と横の5二の銀を狙っています。飛車で取られても2二の竜で取り返せます。",
+        "en": "Take the gold on 4-2. It attacks the rook on 4-1 in front and the silver on 5-2 sideways. If the rook takes, your dragon on 2-2 takes it back."
+      }
+    },
+    {
+      "id": "9d7b5aa5",
+      "type": "move",
+      "text": {
+        "ja": "馬は斜めに遠くまで利きます。馬を動かして金と銀の両取りをかけましょう。",
+        "en": "A horse still attacks far along the diagonals. Move it to fork the gold and the silver."
+      },
+      "sfen": "l5knl/5gr2/p1n1+B1bsp/2gp5/1pp2s3/2SPP4/PP1G1P2P/2G2S3/LNK3RNL b 6Pp 1",
+      "answers": [
+        "5c6c"
+      ],
+      "explanation": {
+        "ja": "正解は6三です。7四の金と4五の銀を斜めの利きで狙っています。",
+        "en": "6-3, attacking the gold on 7-4 and the silver on 4-5 along the diagonals."
+      }
+    },
+    {
+      "id": "03b71f2f",
+      "type": "move",
+      "text": {
+        "ja": "竜を動かして王手をかけながら、相手の馬も狙いましょう。",
+        "en": "Move the dragon to give check and attack White’s horse at the same time."
+      },
+      "sfen": "l2g2kn1/1r5p1/p1np1s3/1Pp2p3/4+b1p1l/2P4+R1/P1NP1P3/4P4/LS1K1G1N1 b 2SL2Pb2g4p 1",
+      "answers": [
+        "2f3e"
+      ],
+      "explanation": {
+        "ja": "正解は3五の歩を取る手です。縦で3一の玉に王手をかけ、横で5五の馬を狙っています。",
+        "en": "Take the pawn on 3-5. The dragon checks the king on 3-1 along the file and attacks the horse on 5-5 along the rank."
+      }
+    }
+  ]
+}

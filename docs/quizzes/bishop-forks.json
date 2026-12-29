@@ -1,15 +1,15 @@
 {
-  "id": "bishop-rook-forks",
+  "id": "bishop-forks",
   "title": {
-    "ja": "角と飛車の両取り",
-    "en": "Bishop and Rook Forks"
+    "ja": "角の両取り",
+    "en": "Bishop Forks"
   },
   "description": {
-    "ja": "離れた2枚を同時に狙いましょう。",
-    "en": "Attack two distant pieces at once."
+    "ja": "角は遠く離れた2枚を斜めの利きで狙えます。",
+    "en": "A bishop attacks distant pieces along the diagonals."
   },
   "passing": {
-    "minCorrect": 4
+    "minCorrect": 5
   },
   "questions": [
     {
@@ -87,19 +87,51 @@
       }
     },
     {
-      "id": "c376d890",
+      "id": "1555b3cb",
       "type": "move",
       "text": {
-        "ja": "飛車は縦と横で両取りをかけます。飛車を打って王手と銀取りを同時にかけましょう。",
-        "en": "A rook forks along a file and a rank. Drop it to give check and attack the silver."
+        "ja": "ここからは実戦の局面です。角を打って飛車と金の両取りをかけましょう。",
+        "en": "From here on, the positions come from real games. Drop the bishop to fork the rook and the gold."
       },
-      "sfen": "lnsg3nl/4k1g2/pppp1pb1p/6s2/9/9/9/9/9 b R 1",
+      "sfen": "lnsg4l/1k4pg1/ppp1rpn1p/3ps1R2/9/2P1pPP2/PP1P2N1P/2K1GS3/LNSG4L b BPb2p 1",
       "answers": [
-        "R*5d"
+        "B*3a"
       ],
       "explanation": {
-        "ja": "正解は5四です。縦で5二の玉に王手をかけ、横で3四の銀を狙っています。守られていない駒は両取りの目標になります。",
-        "en": "5-4. It checks the king on 5-2 along the file and attacks the silver on 3-4 along the rank. Undefended pieces are good targets for a fork."
+        "ja": "正解は3一です。5三の飛車と2二の金を狙っています。敵陣の奥は相手の駒の利きが少なく、角の打ち場所になりやすい所です。",
+        "en": "3-1, attacking the rook on 5-3 and the gold on 2-2. Squares deep in White’s camp are often poorly guarded, so they make good spots for a bishop."
+      }
+    },
+    {
+      "id": "33e596bb",
+      "type": "move",
+      "text": {
+        "ja": "もう一度飛車と金を狙います。角を打って両取りをかけましょう。",
+        "en": "Aim at a rook and a gold once more. Drop the bishop to fork them."
+      },
+      "sfen": "l5knl/1r1+P1sg2/5p1p1/3g2p1p/ppps3P1/2P2PP1P/PPS1P1N2/1KG1G2R1/LN6L b BPbsnp 1",
+      "answers": [
+        "B*7c"
+      ],
+      "explanation": {
+        "ja": "正解は7三です。8二の飛車と6四の金を狙っています。飛車も金も打った角を取れません。",
+        "en": "7-3, attacking the rook on 8-2 and the gold on 6-4. Neither of them can take the bishop."
+      }
+    },
+    {
+      "id": "0ea41d77",
+      "type": "move",
+      "text": {
+        "ja": "最後は王手飛車取りです。角を打つ場所を探しましょう。",
+        "en": "Last, fork the king and the rook. Find the square for your bishop."
+      },
+      "sfen": "ln2k2nl/6gp1/p2pgs2p/6pP1/2s4R1/1rpP1SP2/P3PP2P/2GS1G3/LN2K3L b B3Pbn2p 1",
+      "answers": [
+        "B*9e"
+      ],
+      "explanation": {
+        "ja": "正解は9五です。8六の飛車を狙いながら5一の玉に王手をかけています。盤の端から打つ王手飛車は見落としやすいので覚えておきましょう。",
+        "en": "9-5, attacking the rook on 8-6 and checking the king on 5-1. Forks from the edge of the board are easy to miss, so remember this one."
       }
     }
   ]

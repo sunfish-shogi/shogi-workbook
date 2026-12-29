@@ -1,15 +1,15 @@
 {
   "id": "silver-forks",
   "title": {
-    "ja": "割り打ちの銀",
-    "en": "Silver Forks from Behind"
+    "ja": "銀の両取り",
+    "en": "Silver Forks"
   },
   "description": {
-    "ja": "銀は斜め後ろの利きで両取りをかけます。",
-    "en": "A silver forks with its diagonal backward attacks."
+    "ja": "割り打ちの銀を中心に銀の両取りを覚えましょう。",
+    "en": "Learn silver forks, starting with the drop from behind."
   },
   "passing": {
-    "minCorrect": 3
+    "minCorrect": 5
   },
   "questions": [
     {
@@ -85,6 +85,54 @@
       "explanation": {
         "ja": "正解は4一です。5二の飛車と3二の金を狙っています。飛車がどの筋にいても割り打ちの形は同じです。",
         "en": "4-1, attacking the rook on 5-2 and the gold on 3-2. The shape of the fork is the same whichever file the rook is on."
+      }
+    },
+    {
+      "id": "d8b9db98",
+      "type": "move",
+      "text": {
+        "ja": "ここからは実戦の局面です。銀を打って飛車と金の両取りをかけましょう。",
+        "en": "From here on, the positions come from real games. Drop the silver to fork the rook and a gold."
+      },
+      "sfen": "ln5nl/2r1ggkb1/p2p1p1p1/1p2p1p1p/2P1sP3/3B4P/PP1P2PP1/4R1SK1/LN1G1G1NL b SPsp 1",
+      "answers": [
+        "S*6a"
+      ],
+      "explanation": {
+        "ja": "正解は6一です。7二の飛車と5二の金を狙っています。駒の多い局面でも、1マス空けて並んだ飛車と金を探しましょう。",
+        "en": "6-1, attacking the rook on 7-2 and the gold on 5-2. Even on a crowded board, look for a rook and a gold with one square between them."
+      }
+    },
+    {
+      "id": "f9f2dea1",
+      "type": "move",
+      "text": {
+        "ja": "銀は斜め前にも利きます。飛車と角の両取りをかけましょう。",
+        "en": "A silver also attacks forward. Fork the rook and the bishop."
+      },
+      "sfen": "ln4knl/9/p2s1g1pp/2pprbp2/1p7/2P3PP1/PPG1P3P/2S1GR3/LNKG3NL b S2Pbs2p 1",
+      "answers": [
+        "S*4e"
+      ],
+      "explanation": {
+        "ja": "正解は4五です。斜め前の5四の飛車とすぐ前の4四の角を狙っています。4八の飛車が銀を支えています。",
+        "en": "4-5, attacking the rook on 5-4 and the bishop on 4-4. Your rook on 4-8 backs up the silver."
+      }
+    },
+    {
+      "id": "5ac390f8",
+      "type": "move",
+      "text": {
+        "ja": "2三の歩を生かしましょう。銀を打って角と香車の両取りをかけてください。",
+        "en": "Use your pawn on 2-3. Drop the silver to fork the bishop and the lance."
+      },
+      "sfen": "ln4bnl/2gkr4/pp1p1g1Pp/2psppp2/7N1/2P3P2/PP1PPP2P/1BGSK1GR1/LN6L b Ssp 1",
+      "answers": [
+        "S*2b"
+      ],
+      "explanation": {
+        "ja": "正解は2二です。3一の角と1一の香車だけでなく2一の桂馬も狙っています。角で銀を取られても2三の歩で取り返せます。",
+        "en": "2-2, attacking the bishop on 3-1, the lance on 1-1 and even the knight on 2-1. If the bishop takes the silver, your pawn on 2-3 takes it back."
       }
     }
   ]

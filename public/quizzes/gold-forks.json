@@ -1,0 +1,80 @@
+{
+  "id": "gold-forks",
+  "title": {
+    "ja": "金の両取り",
+    "en": "Gold Forks"
+  },
+  "description": {
+    "ja": "金は前と横だけでなく真後ろにも利きます。",
+    "en": "A gold attacks forward, sideways and straight back."
+  },
+  "passing": {
+    "minCorrect": 3
+  },
+  "questions": [
+    {
+      "id": "ba48ceb9",
+      "type": "move",
+      "text": {
+        "ja": "金を打って飛車と銀の両取りをかけましょう。",
+        "en": "Drop the gold to fork the rook and the silver."
+      },
+      "sfen": "ln5nl/1p4rk1/p1pP3pp/1R1pPsPb1/2B2p3/2PSS1p2/PPN2P2L/2G3G2/L2K5 b GPgsn2p 1",
+      "answers": [
+        "G*4c"
+      ],
+      "explanation": {
+        "ja": "正解は4三です。斜め前の3二の飛車と真後ろの4四の銀を狙っています。飛車は斜めに、銀は真後ろに動けないのでどちらも金を取れません。",
+        "en": "4-3, attacking the rook on 3-2 diagonally and the silver on 4-4 straight behind. A rook cannot move diagonally and a silver cannot move straight back, so neither can take the gold."
+      }
+    },
+    {
+      "id": "d188e8d6",
+      "type": "move",
+      "text": {
+        "ja": "今度は飛車と角です。金を打って両取りをかけましょう。",
+        "en": "Now the rook and the bishop. Drop the gold to fork them."
+      },
+      "sfen": "ln5nl/2r1g1k2/p6pp/1b1ppsp2/5p3/3SP1PP1/PPPP1SN1P/2G2G3/LN2K2RL b GPbs2p 1",
+      "answers": [
+        "G*8c"
+      ],
+      "explanation": {
+        "ja": "正解は8三です。斜め前の7二の飛車と真後ろの8四の角を狙っています。飛車は斜めに、角は縦に動けないのでどちらも金を取れません。",
+        "en": "8-3, attacking the rook on 7-2 diagonally and the bishop on 8-4 straight behind. A rook cannot move diagonally and a bishop cannot move straight, so neither can take the gold."
+      }
+    },
+    {
+      "id": "60393ad3",
+      "type": "move",
+      "text": {
+        "ja": "相手の飛車と銀が攻めてきました。金を打って両取りをかけましょう。",
+        "en": "White’s rook and silver are attacking. Drop the gold to fork them."
+      },
+      "sfen": "l6nl/4k2+N1/3gpp2P/p1pp3pp/1r3Ps1L/P1s1S1+b2/1P2P1N2/2GG5/LNK3R2 b BG2Ps4p 1",
+      "answers": [
+        "G*8f"
+      ],
+      "explanation": {
+        "ja": "正解は8六です。すぐ前の8五の飛車と横の7六の銀を狙っています。飛車で金を取られても8七の歩で取り返せます。",
+        "en": "8-6, attacking the rook on 8-5 in front and the silver on 7-6 sideways. If the rook takes the gold, your pawn on 8-7 takes it back."
+      }
+    },
+    {
+      "id": "9cd1fd4d",
+      "type": "move",
+      "text": {
+        "ja": "金で王手をかけながら角も狙いましょう。",
+        "en": "Drop the gold to give check and attack the bishop at the same time."
+      },
+      "sfen": "ln2b3l/1rk6/p2p+N2pp/2p1N4/1p1sP4/2P2+bpS1/PP1P1g1PP/1RGS5/L2K4L b GPgsn3p 1",
+      "answers": [
+        "G*6b"
+      ],
+      "explanation": {
+        "ja": "正解は6二です。横の7二の玉に王手をかけ、斜め前の5一の角を狙っています。5四の桂馬と5三の成桂が金を支えているので玉は取れません。",
+        "en": "6-2, checking the king on 7-2 and attacking the bishop on 5-1. The knight on 5-4 and the promoted knight on 5-3 back up the gold, so the king cannot take it."
+      }
+    }
+  ]
+}
