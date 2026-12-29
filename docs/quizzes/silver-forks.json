@@ -32,8 +32,8 @@
       "id": "dd793ea8",
       "type": "move",
       "text": {
-        "ja": "今度は、飛車と金の位置が変わりました。割り打ちの銀で、両取りをかけましょう。",
-        "en": "Now the rook and the gold stand on different squares. Fork them with your silver."
+        "ja": "相手は四間飛車です。銀を打って、飛車と金の両取りをかけましょう。",
+        "en": "White’s rook is on the fourth file. Drop the silver to fork the rook and the gold."
       },
       "sfen": "lns4nl/1k1g1r1b1/ppppspppp/4p4/9/9/9/9/9 b S 1",
       "answers": [
@@ -75,8 +75,8 @@
       "id": "f671fa33",
       "type": "move",
       "text": {
-        "ja": "まとめの問題です。相手の駒の並びをよく見て、割り打ちの銀をかけましょう。",
-        "en": "Review: look carefully at how White’s pieces are lined up, and make the silver fork."
+        "ja": "相手は向かい飛車です。銀を打って、飛車と金の両取りをかけましょう。",
+        "en": "White’s rook is on the second file. Drop the silver to fork the rook and the gold."
       },
       "sfen": "lnsg3nl/1k3g1r1/pppps1bpp/4ppp2/9/9/9/9/9 b S 1",
       "answers": [
