@@ -35,7 +35,7 @@
       ],
       "answer": 2,
       "explanation": {
-        "ja": "正解は飛車です。目安は、飛車・角がいちばん高く、次に金・銀、その次に桂馬・香車、最後が歩です。",
+        "ja": "正解は飛車です。目安は飛車・角がいちばん高く、次に金・銀、その次に桂馬・香車、最後が歩です。",
         "en": "The rook. As a guide: rook and bishop first, then gold and silver, then knight and lance, and finally the pawn."
       }
     },
@@ -51,7 +51,7 @@
         "5e4e"
       ],
       "explanation": {
-        "ja": "正解は、4五の飛車を取る手です。価値の高い駒を手に入れて「駒得（こまどく）」を目指しましょう。",
+        "ja": "正解は4五の飛車を取る手です。価値の高い駒を手に入れて「駒得（こまどく）」を目指しましょう。",
         "en": "Take the rook on 4-5. Gaining valuable pieces puts you ahead."
       }
     },
@@ -67,7 +67,7 @@
         "5h8h"
       ],
       "explanation": {
-        "ja": "正解は、8八の銀を取る手です。5四の銀を取ると、5三の歩に飛車を取られてしまいます。",
+        "ja": "正解は8八の銀を取る手です。5四の銀を取ると、5三の歩に飛車を取られてしまいます。",
         "en": "Take the silver on 8-8. If you take the one on 5-4, the pawn on 5-3 captures your rook."
       }
     },
@@ -75,7 +75,7 @@
       "id": "cf86d14f",
       "type": "move",
       "text": {
-        "ja": "5五の角は、歩でも飛車でも取れます。取り返されても損が少ないほうの駒で取りましょう。",
+        "ja": "5五の角は歩でも飛車でも取れます。取り返されても損が少ないほうの駒で取りましょう。",
         "en": "Both your pawn and your rook can take the bishop on 5-5. Use the one you would lose less by if it is recaptured."
       },
       "sfen": "9/9/9/4p4/4b2R1/4P4/9/9/9 b - 1",
@@ -83,7 +83,7 @@
         "5f5e"
       ],
       "explanation": {
-        "ja": "正解は、5六の歩で取る手です。取り返されても、失うのは歩だけです。",
+        "ja": "正解は5六の歩で取る手です。取り返されても失うのは歩だけです。",
         "en": "Take it with the pawn from 5-6. Even if it is recaptured, you lose only a pawn."
       }
     },
@@ -91,7 +91,7 @@
       "id": "3915eab7",
       "type": "move",
       "text": {
-        "ja": "1枚の駒で2枚を同時に狙うのが「両取り（りょうどり）」です。桂馬を打って、金と飛車を両方狙いましょう。",
+        "ja": "1枚の駒で2枚を同時に狙うのが「両取り（りょうどり）」です。桂馬を打って金と飛車を両方狙いましょう。",
         "en": "Attacking two pieces at once is called a fork. Drop the knight to attack both the gold and the rook."
       },
       "sfen": "9/9/3g1r3/9/9/9/9/9/9 b N 1",
@@ -123,7 +123,7 @@
       "id": "8eae257f",
       "type": "move",
       "text": {
-        "ja": "最後は大技です。角を打って、王手をかけながら飛車も狙いましょう。",
+        "ja": "最後は大技です。角を打って王手をかけながら飛車も狙いましょう。",
         "en": "A big one to finish: drop the bishop to give check and attack the rook at the same time."
       },
       "sfen": "4k4/1r7/9/9/9/9/9/9/4K4 b B 1",

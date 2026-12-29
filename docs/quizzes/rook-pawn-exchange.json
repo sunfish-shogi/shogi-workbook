@@ -12,7 +12,7 @@
       "id": "c58815c5",
       "type": "move",
       "text": {
-        "ja": "おたがいに、金で角の頭を守りました。2筋の歩をぶつけて、歩の交換をしかけましょう。",
+        "ja": "おたがいに金で角の頭を守りました。2筋の歩をぶつけて歩の交換をしかけましょう。",
         "en": "Both sides have guarded with a gold. Push your pawn on the 2-file to offer a trade."
       },
       "sfen": "lnsgk1snl/1r4gb1/p1ppppppp/9/1p5P1/9/PPPPPPP1P/1BG4R1/LNS1KGSNL b - 1",
@@ -20,7 +20,7 @@
         "2e2d"
       ],
       "explanation": {
-        "ja": "正解は2四です。破れなくても、歩を交換すれば、好きなところに打てる歩が手に入ります。",
+        "ja": "正解は2四です。破れなくても歩を交換すれば、好きなところに打てる歩が手に入ります。",
         "en": "2-4. Even if you cannot break through yet, the trade gives you a pawn you can drop wherever you need it."
       }
     },
@@ -36,7 +36,7 @@
         "2h2d"
       ],
       "explanation": {
-        "ja": "飛車で取り返して、歩が1枚ずつの交換になりました。飛車が、前へ大きく出てきました。",
+        "ja": "飛車で取り返して歩が1枚ずつの交換になりました。飛車が前へ大きく出てきました。",
         "en": "Your rook takes back, so each side has captured one pawn. The rook has come far forward."
       }
     },
@@ -44,7 +44,7 @@
       "id": "65a54ce9",
       "type": "move",
       "text": {
-        "ja": "相手が2三に歩を打って、飛車を追い返しにきました。飛車を安全なマスへ引きましょう。",
+        "ja": "相手が2三に歩を打って飛車を追い返しにきました。飛車を安全なマスへ引きましょう。",
         "en": "White dropped a pawn on 2-3 to chase your rook away. Pull the rook back to a safe square."
       },
       "sfen": "lnsgk1snl/1r4gb1/p1ppppppp/7R1/1p7/9/PPPPPPP1P/1BG6/LNS1KGSNL b P 1",
@@ -55,7 +55,7 @@
         "2d2e"
       ],
       "explanation": {
-        "ja": "2筋をまっすぐ下がれば正解です。ふつうは2八か2六へ引きます。どちらに引くかは、そのあとの作戦で決めます。",
+        "ja": "2筋をまっすぐ下がれば正解です。ふつうは2八か2六へ引きます。どちらに引くかはそのあとの作戦で決めます。",
         "en": "Any retreat straight down the 2-file is correct. Usually it goes to 2-8 or 2-6, depending on your plan."
       }
     },
@@ -90,7 +90,7 @@
         }
       ],
       "explanation": {
-        "ja": "この流れは、実戦でもよく出てきます。手に入れた歩は、次の攻めに使いましょう。",
+        "ja": "この流れは実戦でもよく出てきます。手に入れた歩は次の攻めに使いましょう。",
         "en": "You will see this sequence often in real games. Use the pawn you gained in your next attack."
       }
     }

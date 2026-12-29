@@ -9,14 +9,14 @@
     "en": "Attack two distant pieces at once."
   },
   "passing": {
-    "minCorrect": 3
+    "minCorrect": 4
   },
   "questions": [
     {
       "id": "4198ca64",
       "type": "move",
       "text": {
-        "ja": "角は、遠く離れた2枚を狙えます。角を打って、王手飛車取りをかけましょう。",
+        "ja": "角は遠く離れた2枚を狙えます。角を打って王手飛車取りをかけましょう。",
         "en": "A bishop can attack two distant pieces. Drop it to give check and attack the rook."
       },
       "sfen": "ln1g1g1nl/1r4sk1/pp1ppp1pp/2p3p2/9/9/9/9/9 b B 1",
@@ -24,7 +24,7 @@
         "B*5e"
       ],
       "explanation": {
-        "ja": "正解は5五です。2二の玉と8二の飛車を同時に狙っています。7筋と3筋の歩が進んで、角の通り道ができていました。",
+        "ja": "正解は5五です。2二の玉と8二の飛車を同時に狙っています。7筋と3筋の歩が進んで角の通り道ができていました。",
         "en": "5-5, attacking the king on 2-2 and the rook on 8-2. The pawns on the seventh and third files had advanced, opening both diagonals."
       }
     },
@@ -32,7 +32,7 @@
       "id": "304f08e9",
       "type": "move",
       "text": {
-        "ja": "飛車が前に出ている時も、王手飛車取りのチャンスです。角を打つ場所を探しましょう。",
+        "ja": "飛車が前に出ている時も王手飛車取りのチャンスです。角を打つ場所を探しましょう。",
         "en": "A rook that has moved forward can be caught too. Find the bishop drop that gives check and attacks the rook."
       },
       "sfen": "ln1g1gsnl/5k3/p1pp1pppp/1r2p4/9/9/9/9/9 b B 1",
@@ -66,15 +66,31 @@
         }
       ],
       "explanation": {
-        "ja": "正解は、6四に打ってから8二の飛車を取る手順です。王手は必ず防がなければならないので、飛車を逃がす余裕がありません。",
+        "ja": "正解は6四に打ってから8二の飛車を取る手順です。王手は必ず防がなければならないので、飛車を逃がす余裕がありません。",
         "en": "Drop on 6-4, then take the rook on 8-2. White must answer the check and has no time to save the rook."
+      }
+    },
+    {
+      "id": "ee30b979",
+      "type": "move",
+      "text": {
+        "ja": "角は遠くから狙うばかりではありません。敵陣には絶好の打ち場所があります。飛車と金の両取りをかけましょう。",
+        "en": "A bishop does not have to attack from a distance. There is a perfect square inside White’s camp. Fork the rook and the gold."
+      },
+      "sfen": "lr5nl/5kg2/2ngp2p1/p1pp1sp1p/1p3N1P1/P1PP2P1P/1PS1P4/2GK1G3/LN5RL b BPb2sp 1",
+      "answers": [
+        "B*7b"
+      ],
+      "explanation": {
+        "ja": "正解は7二です。8一の飛車と6三の金を狙っています。飛車は斜めに、金は斜め後ろに動けないので打った角を取れません。",
+        "en": "7-2, attacking the rook on 8-1 and the gold on 6-3. A rook cannot move diagonally and a gold cannot move diagonally backward, so neither can take the bishop."
       }
     },
     {
       "id": "c376d890",
       "type": "move",
       "text": {
-        "ja": "飛車は、縦と横で両取りをかけます。飛車を打って、王手と銀取りを同時にかけましょう。",
+        "ja": "飛車は縦と横で両取りをかけます。飛車を打って王手と銀取りを同時にかけましょう。",
         "en": "A rook forks along a file and a rank. Drop it to give check and attack the silver."
       },
       "sfen": "lnsg3nl/4k1g2/pppp1pb1p/6s2/9/9/9/9/9 b R 1",
@@ -82,7 +98,7 @@
         "R*5d"
       ],
       "explanation": {
-        "ja": "正解は5四です。縦で5二の玉に王手をかけ、横で3四の銀を狙っています。守られていない駒は、両取りの目標になります。",
+        "ja": "正解は5四です。縦で5二の玉に王手をかけ、横で3四の銀を狙っています。守られていない駒は両取りの目標になります。",
         "en": "5-4. It checks the king on 5-2 along the file and attacks the silver on 3-4 along the rank. Undefended pieces are good targets for a fork."
       }
     }

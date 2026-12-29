@@ -87,7 +87,7 @@
       "id": "e5df6502",
       "type": "choice",
       "text": {
-        "ja": "では、2マス前に跳ぶ桂馬はどうでしょう。持ち駒の桂馬を打てるのは何段目でしょう。",
+        "ja": "では2マス前に跳ぶ桂馬はどうでしょう。持ち駒の桂馬を打てるのは何段目でしょう。",
         "en": "What about the knight, which jumps two squares forward? On which of these ranks can you drop one?"
       },
       "choices": [
@@ -106,7 +106,7 @@
       ],
       "answer": 2,
       "explanation": {
-        "ja": "正解は三段目です。一段目と二段目では、次に跳ぶ場所が盤の外になってしまいます。",
+        "ja": "正解は三段目です。一段目と二段目では次に跳ぶ場所が盤の外になってしまいます。",
         "en": "Rank 3. From rank 1 or 2, its next jump would land off the board."
       }
     },
@@ -147,7 +147,7 @@
         "1c1b+"
       ],
       "explanation": {
-        "ja": "正解は、1三の歩を1二へ進める手です。禁止されているのは、持ち駒の歩を打って詰ますことだけです。",
+        "ja": "正解は1三の歩を1二へ進める手です。禁止されているのは持ち駒の歩を打って詰ますことだけです。",
         "en": "Move the pawn from 1-3 to 1-2. Only dropping a pawn for checkmate is forbidden."
       }
     },
@@ -171,7 +171,7 @@
       ],
       "answer": 0,
       "explanation": {
-        "ja": "正解は「打ってよい」です。歩を打つ王手は反則ではありません。いけないのは、それで詰むときだけです。",
+        "ja": "正解は「打ってよい」です。歩を打つ王手は反則ではありません。いけないのはそれで詰むときだけです。",
         "en": "Yes. Giving check with a dropped pawn is fine. It is only a foul when it is checkmate."
       }
     }

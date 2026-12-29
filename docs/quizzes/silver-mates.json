@@ -28,7 +28,7 @@
       "id": "1dcedd9a",
       "type": "move",
       "text": {
-        "ja": "桂馬の利きを生かして、1手で詰ましましょう。",
+        "ja": "桂馬の利きを生かして1手で詰ましましょう。",
         "en": "Use your knight’s reach to checkmate in one move."
       },
       "sfen": "lnsg5/k8/p1pp5/9/N8/9/9/9/9 b S 1",
@@ -60,7 +60,7 @@
       "id": "9c13ebad",
       "type": "move",
       "text": {
-        "ja": "銀は斜め後ろにも利きます。その利きを生かして、1手で詰ましましょう。",
+        "ja": "銀は斜め後ろにも利きます。その利きを生かして1手で詰ましましょう。",
         "en": "A silver also attacks diagonally backward. Use that to checkmate in one move."
       },
       "sfen": "4+R3l/7sk/4pp1pp/6p2/9/9/9/9/9 b S 1",
@@ -76,7 +76,7 @@
       "id": "a5c2e8c8",
       "type": "move",
       "text": {
-        "ja": "盤の上の銀を動かして、1手で詰ましましょう。成るかどうかも考えてください。",
+        "ja": "盤の上の銀を動かして1手で詰ましましょう。成るかどうかも考えてください。",
         "en": "Move the silver on the board and checkmate in one move. Think about whether to promote."
       },
       "sfen": "6snl/4Sskb1/4Npppp/9/9/9/9/9/9 b - 1",

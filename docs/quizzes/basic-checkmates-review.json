@@ -28,7 +28,7 @@
       "id": "f6a3bb93",
       "type": "move",
       "text": {
-        "ja": "飛車の利きが、相手の陣地まで通っています。1手で詰ましましょう。",
+        "ja": "飛車の利きが相手の陣地まで通っています。1手で詰ましましょう。",
         "en": "Your rook reaches all the way into White’s camp. Checkmate in one move."
       },
       "sfen": "ln3gsnl/1sk6/ppp1ppppp/4b4/9/9/9/3R5/9 b G 1",
@@ -44,7 +44,7 @@
       "id": "30ea1dd8",
       "type": "move",
       "text": {
-        "ja": "持ち駒は金と銀です。どちらかを打って、1手で詰ましましょう。",
+        "ja": "持ち駒は金と銀です。どちらかを打って1手で詰ましましょう。",
         "en": "You have a gold and a silver in hand. Drop one of them to checkmate in one move."
       },
       "sfen": "l3+R4/ks7/pp1pp4/2p6/9/9/9/9/9 b GS 1",
@@ -68,7 +68,7 @@
         "4d4c+"
       ],
       "explanation": {
-        "ja": "正解は、4四の歩を4三へ進めて成る手です。「と金」は金と同じ動きなので、頭金と同じ詰みになります。4八の飛車が支えています。",
+        "ja": "正解は4四の歩を4三へ進めて成る手です。「と金」は金と同じ動きなので、頭金と同じ詰みになります。4八の飛車が支えています。",
         "en": "Push the pawn from 4-4 to 4-3 and promote. It moves like a gold, so this is the same as a gold in front of the king. The rook on 4-8 supports it."
       }
     },
@@ -76,7 +76,7 @@
       "id": "dad96ea9",
       "type": "move",
       "text": {
-        "ja": "竜と玉の間には、相手の金がいます。1手で詰ましましょう。",
+        "ja": "竜と玉の間には相手の金がいます。1手で詰ましましょう。",
         "en": "White’s gold stands between your dragon and the king. Checkmate in one move."
       },
       "sfen": "lk7/1g1s5/1+Rpp5/p8/9/9/9/9/9 b G 1",
@@ -84,7 +84,7 @@
         "G*7b"
       ],
       "explanation": {
-        "ja": "正解は7二です。「一間竜」の形で、竜が金を支えています。8二の金は、動くと玉が竜に取られるので、7二の金を取れません。",
+        "ja": "正解は7二です。「一間竜」の形で、竜が金を支えています。8二の金は動くと玉が竜に取られるので、7二の金を取れません。",
         "en": "7-2. This is the dragon one square away. The dragon supports your gold, and White’s gold on 8-2 cannot take it without exposing the king."
       }
     },
@@ -92,7 +92,7 @@
       "id": "5cbe7545",
       "type": "move",
       "text": {
-        "ja": "最後の問題です。竜の利きを生かして、1手で詰ましましょう。",
+        "ja": "最後の問題です。竜の利きを生かして1手で詰ましましょう。",
         "en": "The last question. Use your dragon’s reach to checkmate in one move."
       },
       "sfen": "4+R4/lkg6/ppp1p4/9/9/9/9/9/9 b G 1",

@@ -100,7 +100,7 @@
       "id": "d0d0f36f",
       "type": "move",
       "text": {
-        "ja": "相手が、2三の歩を金で取りました。飛車で攻めこみましょう。",
+        "ja": "相手が2三の歩を金で取りました。飛車で攻めこみましょう。",
         "en": "White took the pawn on 2-3 with the gold. Break in with your rook."
       },
       "sfen": "ln2k1snl/1r1sg2b1/pppppppgp/7R1/9/9/PPPPPPP1P/1B7/LNSGKGSNL b 2p 1",
@@ -116,7 +116,7 @@
       "id": "da60274b",
       "type": "choice",
       "text": {
-        "ja": "今度は、相手が早めに金を3二へ上がりました。飛車1枚の攻めで、2三を破れるでしょうか。",
+        "ja": "今度は相手が早めに金を3二へ上がりました。飛車1枚の攻めで2三を破れるでしょうか。",
         "en": "This time White moved the gold to 3-2 early. Can your rook break through on 2-3 alone?"
       },
       "sfen": "lnsgk1snl/1r4gb1/p1ppppppp/1p7/7P1/9/PPPPPPP1P/1B5R1/LNSGKGSNL b - 1",
@@ -132,7 +132,7 @@
       ],
       "answer": 1,
       "explanation": {
-        "ja": "正解は「破れない」です。金が2三を守っていて、攻め1枚に受け1枚です。早めに金を1つ上がるだけで、角の頭は固くなります。",
+        "ja": "正解は「破れない」です。金が2三を守っていて攻め1枚に受け1枚です。早めに金を1つ上がるだけで、角の頭は固くなります。",
         "en": "No. The gold protects 2-3: one attacker against one defender. One early gold move makes the bishop’s head solid."
       }
     }

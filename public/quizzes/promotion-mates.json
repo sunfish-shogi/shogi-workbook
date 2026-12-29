@@ -12,7 +12,7 @@
       "id": "39d317d0",
       "type": "move",
       "text": {
-        "ja": "歩・香・桂・銀は、成ると金と同じ動きになります。盤の上の駒を成って、1手で詰ましましょう。",
+        "ja": "歩・香・桂・銀は成ると金と同じ動きになります。盤の上の駒を成って1手で詰ましましょう。",
         "en": "Pawns, lances, knights and silvers all move like a gold once promoted. Promote a piece on the board and checkmate in one move."
       },
       "sfen": "lnkg5/3s5/pPpppp3/1L7/9/9/9/9/9 b - 1",
@@ -20,7 +20,7 @@
         "8c8b+"
       ],
       "explanation": {
-        "ja": "正解は、8三の歩を8二へ進めて成る手です。「と金」が玉の斜め前から王手し、8四の香車が支えています。",
+        "ja": "正解は8三の歩を8二へ進めて成る手です。「と金」が玉の斜め前から王手し、8四の香車が支えています。",
         "en": "Push the pawn from 8-3 to 8-2 and promote. It gives check from an angle, supported by the lance on 8-4."
       }
     },
@@ -28,7 +28,7 @@
       "id": "e8f3886c",
       "type": "move",
       "text": {
-        "ja": "棒銀の銀が、玉の近くまで進んできました。1手で詰ましましょう。",
+        "ja": "棒銀の銀が玉の近くまで進んできました。1手で詰ましましょう。",
         "en": "Your climbing silver has come close to the king. Checkmate in one move."
       },
       "sfen": "5gsnl/7k1/4pp2p/6pS1/9/9/9/7R1/9 b - 1",
@@ -44,7 +44,7 @@
       "id": "ab03ced0",
       "type": "move",
       "text": {
-        "ja": "桂馬も、成れば金の動きです。1手で詰ましましょう。",
+        "ja": "桂馬も成れば金の動きです。1手で詰ましましょう。",
         "en": "A knight also moves like a gold once promoted. Checkmate in one move."
       },
       "sfen": "lnsgk2nl/9/ppppSp1pp/6N2/9/9/9/9/9 b - 1",
@@ -52,7 +52,7 @@
         "3d4b+"
       ],
       "explanation": {
-        "ja": "正解は4二桂成です。5三の銀は、成桂を支えながら、6二への逃げ道もふさいでいます。",
+        "ja": "正解は4二桂成です。5三の銀は成桂を支えながら、6二への逃げ道もふさいでいます。",
         "en": "4-2, promoting the knight. The silver on 5-3 both supports it and covers the escape square 6-2."
       }
     },
@@ -84,7 +84,7 @@
         "6c6b+"
       ],
       "explanation": {
-        "ja": "正解は、6三の歩を6二へ進めて成る手です。5三の銀は、と金を支え、4二への逃げ道もふさいでいます。銀を6二に成ると、4二へ逃げられます。",
+        "ja": "正解は6三の歩を6二へ進めて成る手です。5三の銀はと金を支え、4二への逃げ道もふさいでいます。銀を6二に成ると、4二へ逃げられます。",
         "en": "Push the pawn from 6-3 to 6-2 and promote. The silver on 5-3 supports it and covers 4-2. If the silver promotes on 6-2 instead, the king escapes to 4-2."
       }
     }

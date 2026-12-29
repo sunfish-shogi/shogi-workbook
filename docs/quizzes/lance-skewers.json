@@ -5,7 +5,7 @@
     "en": "Lance Skewers"
   },
   "description": {
-    "ja": "香車は、縦に並んだ駒をまとめて狙えます。",
+    "ja": "香車は縦に並んだ駒をまとめて狙えます。",
     "en": "A lance attacks pieces lined up on a file."
   },
   "passing": {
@@ -16,7 +16,7 @@
       "id": "e0e0e5a8",
       "type": "move",
       "text": {
-        "ja": "縦に並んだ駒を香車で狙う手を「田楽刺し」と呼びます。香車を打って、角とその後ろの銀を狙いましょう。",
+        "ja": "縦に並んだ駒を香車で狙う手を「田楽刺し」と呼びます。香車を打って角とその後ろの銀を狙いましょう。",
         "en": "Attacking pieces lined up on a file with a lance is called a skewer. Drop the lance to attack the bishop and the silver behind it."
       },
       "sfen": "ln1gk1snl/1r2g4/pppp1p1pp/4s1b2/9/4P1P2/PPPP1P2P/9/9 b L 1",
@@ -32,7 +32,7 @@
       "id": "5d80a0a4",
       "type": "move",
       "text": {
-        "ja": "今度は、銀と金が縦に並んでいます。どこから香車で狙えばよいでしょう。",
+        "ja": "今度は銀と金が縦に並んでいます。どこから香車で狙えばよいでしょう。",
         "en": "Now a silver and a gold are lined up. From which square should your lance attack them?"
       },
       "sfen": "ln3k1nl/1r1g2g2/ppp1ppspp/3s2p2/9/9/PP1PPPP1P/9/9 b L 1",
@@ -48,7 +48,7 @@
       "id": "2d4fa34c",
       "type": "move",
       "text": {
-        "ja": "飛車の後ろに玉がいます。香車を打って、飛車を逃げられなくしましょう。",
+        "ja": "飛車の後ろに玉がいます。香車を打って飛車を逃げられなくしましょう。",
         "en": "The king is behind the rook. Drop the lance so that the rook cannot escape."
       },
       "sfen": "lnsgkgsnl/7b1/pppp1pppp/4r4/9/4P4/PPPP1PPPP/9/9 b L 1",
@@ -56,7 +56,7 @@
         "L*5e"
       ],
       "explanation": {
-        "ja": "正解は5五です。飛車が横に逃げると、玉を取られてしまいます。飛車で香車を取っても、5六の歩で取り返せます。",
+        "ja": "正解は5五です。飛車が横に逃げると、玉を取られてしまいます。飛車で香車を取っても5六の歩で取り返せます。",
         "en": "5-5. If the rook steps aside, the king is exposed to capture. If the rook takes the lance, your pawn on 5-6 takes it back."
       }
     },
@@ -83,7 +83,7 @@
         }
       ],
       "explanation": {
-        "ja": "正解は、6五に打ってから6二の飛車を取る手順です。香車1枚で飛車を取れました。価値の低い駒で高い駒を狙うほど、得が大きくなります。",
+        "ja": "正解は6五に打ってから6二の飛車を取る手順です。香車1枚で飛車を取れました。価値の低い駒で高い駒を狙うほど、得が大きくなります。",
         "en": "Drop on 6-5, then take the rook on 6-2. You won a rook with a single lance. The cheaper the attacker, the bigger the gain."
       }
     }

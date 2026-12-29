@@ -20,7 +20,7 @@
         "2h5h"
       ],
       "explanation": {
-        "ja": "正解は、飛車を5八に動かす手です。玉と同じ筋に入り、間に駒がないので王手になります。",
+        "ja": "正解は飛車を5八に動かす手です。玉と同じ筋に入り、間に駒がないので王手になります。",
         "en": "Move the rook to 5-8. It is then on the same file as the king with nothing in between."
       }
     },
@@ -28,7 +28,7 @@
       "id": "c8921c85",
       "type": "move",
       "text": {
-        "ja": "今度は、角を動かして王手をかけましょう。",
+        "ja": "今度は角を動かして王手をかけましょう。",
         "en": "Now give check with your bishop."
       },
       "sfen": "4k4/9/9/9/9/9/9/1B7/4K4 b - 1",
@@ -81,7 +81,7 @@
         "2h2f"
       ],
       "explanation": {
-        "ja": "正解は、飛車を2六に進めて角を取る手です。王手を防ぐと同時に、強い駒が手に入ります。",
+        "ja": "正解は飛車を2六に進めて角を取る手です。王手を防ぐと同時に、強い駒が手に入ります。",
         "en": "Move the rook to 2-6 and take the bishop. You stop the check and win a strong piece."
       }
     },
@@ -89,7 +89,7 @@
       "id": "fd54d8a2",
       "type": "move",
       "text": {
-        "ja": "最後は「間に駒を入れる」。持ち駒の歩を打って、飛車の王手を防ぎましょう。",
+        "ja": "最後は「間に駒を入れる」。持ち駒の歩を打って飛車の王手を防ぎましょう。",
         "en": "The third way is to block. Drop your pawn between the rook and your king."
       },
       "sfen": "4k4/9/4r4/9/9/9/9/9/4K4 b P 1",
@@ -109,7 +109,7 @@
       "id": "ffc2ffcc",
       "type": "choice",
       "text": {
-        "ja": "桂馬に王手をかけられました。この王手を防げないのは、どの方法でしょう。",
+        "ja": "桂馬に王手をかけられました。この王手を防げないのはどの方法でしょう。",
         "en": "A knight is giving check. Which way of stopping check does NOT work here?"
       },
       "sfen": "4k4/9/9/9/9/9/5n3/5G3/4K4 b P 1",
@@ -129,7 +129,7 @@
       ],
       "answer": 2,
       "explanation": {
-        "ja": "正解は「間に駒を入れる」です。桂馬は駒を飛び越えるので、ふさげません。ここでは、逃げるか、4八の金で桂馬を取って防ぎます。",
+        "ja": "正解は「間に駒を入れる」です。桂馬は駒を飛び越えるので、ふさげません。ここでは逃げるか、4八の金で桂馬を取って防ぎます。",
         "en": "Blocking. A knight jumps over pieces, so it cannot be blocked. Run away, or take the knight with your gold on 4-8."
       }
     },
@@ -137,7 +137,7 @@
       "id": "1798379c",
       "type": "choice",
       "text": {
-        "ja": "王手をかけるときは、「王手！」と言わなければいけないのでしょうか。",
+        "ja": "王手をかけるときは「王手！」と言わなければいけないのでしょうか。",
         "en": "Do you have to say \"Ōte!\" (check) when you give check?"
       },
       "choices": [
@@ -168,7 +168,7 @@
         "6g5h"
       ],
       "explanation": {
-        "ja": "正解は、6七の銀で5八の金を取る手です。金は歩に支えられているので玉では取れず、逃げる場所もありません。",
+        "ja": "正解は6七の銀で5八の金を取る手です。金は歩に支えられているので玉では取れず、逃げる場所もありません。",
         "en": "Take the gold on 5-8 with your silver from 6-7. A pawn protects the gold, so your king cannot take it, and there is nowhere to run."
       }
     }

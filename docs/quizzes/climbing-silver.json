@@ -12,7 +12,7 @@
       "id": "af44f964",
       "type": "sequence",
       "text": {
-        "ja": "歩の交換が終わりました。次は銀の出番です。3八、2七、2六、2五と進めて、飛車の応援に送りましょう。",
+        "ja": "歩の交換が終わりました。次は銀の出番です。3八、2七、2六、2五と進めて飛車の応援に送りましょう。",
         "en": "The pawn trade is over. Now send your silver to help the rook: 3-8, 2-7, 2-6, then 2-5."
       },
       "sfen": "ln1gk1snl/1r1s2gb1/p1ppppppp/9/1p7/9/PPPPPPP1P/1BG4R1/LNS1KGSNL b P 1",
@@ -46,7 +46,7 @@
         }
       ],
       "explanation": {
-        "ja": "銀を飛車の前まで進める攻めが「棒銀」です。攻めの駒が、飛車と銀の2枚になりました。",
+        "ja": "銀を飛車の前まで進める攻めが「棒銀」です。攻めの駒が飛車と銀の2枚になりました。",
         "en": "Bringing the silver up in front of the rook is called Climbing Silver. You now have two attackers, the rook and the silver."
       }
     },
@@ -54,7 +54,7 @@
       "id": "13030252",
       "type": "choice",
       "text": {
-        "ja": "銀が2五まで来ました。2筋を攻める次の一手は、どちらがよいでしょう。",
+        "ja": "銀が2五まで来ました。2筋を攻める次の一手はどちらがよいでしょう。",
         "en": "Your silver is on 2-5. Which move is the better way to attack on the 2-file?"
       },
       "sfen": "ln2k1snl/1r2g1gb1/p1p1ppppp/3ps4/1p5S1/9/PPPPPPP1P/1BG4R1/LNS1KG1NL b P 1",
@@ -96,7 +96,7 @@
         }
       ],
       "explanation": {
-        "ja": "相手の歩がいなくなり、銀が敵陣の目の前まで来ました。2三への攻めは、銀と飛車の2枚です。",
+        "ja": "相手の歩がいなくなり、銀が敵陣の目の前まで来ました。2三への攻めは銀と飛車の2枚です。",
         "en": "White’s pawn is gone and your silver is at the edge of White’s camp. The silver and rook both attack 2-3."
       }
     },
@@ -104,7 +104,7 @@
       "id": "c1082042",
       "type": "move",
       "text": {
-        "ja": "相手は歩を突いて、角の逃げ道を作りました。銀を2三へ進めて、敵陣に入りましょう。",
+        "ja": "相手は歩を突いて角の逃げ道を作りました。銀を2三へ進めて敵陣に入りましょう。",
         "en": "White pushed a pawn to give the bishop an exit. Enter White’s camp with your silver on 2-3."
       },
       "sfen": "ln2k1snl/1r2g1gb1/p1p1pp2p/3ps1pS1/1p7/9/PPPPPPP1P/1BG4R1/LNS1KG1NL b Pp 1",
@@ -121,7 +121,7 @@
       "id": "b7d9dc03",
       "type": "move",
       "text": {
-        "ja": "相手が、2三の銀を金で取りました。飛車で取り返して、突破しましょう。",
+        "ja": "相手が2三の銀を金で取りました。飛車で取り返して突破しましょう。",
         "en": "White took your silver on 2-3 with the gold. Take back with the rook and break through."
       },
       "sfen": "ln2k1snl/1r2g2b1/p1p1pp1gp/3ps1p2/1p7/9/PPPPPPP1P/1BG4R1/LNS1KG1NL b Psp 1",

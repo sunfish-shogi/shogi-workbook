@@ -5,34 +5,34 @@
     "en": "Forks Review"
   },
   "description": {
-    "ja": "学んだ両取りを、自分で見つけましょう。",
-    "en": "Find the forks you have learned on your own."
+    "ja": "いろいろな両取りを自分で見つけましょう。",
+    "en": "Find all kinds of forks on your own."
   },
   "passing": {
-    "minCorrect": 4
+    "minCorrect": 5
   },
   "questions": [
     {
-      "id": "d83a9588",
+      "id": "fd25c503",
       "type": "move",
       "text": {
-        "ja": "この章のまとめです。相手の駒の並び方に注目して、両取りをかけましょう。",
-        "en": "Time to review this course. Look at how White’s pieces are lined up, and make a fork."
+        "ja": "この章のまとめです。金は斜め前と横にも利きます。金を打って飛車と銀の両取りをかけましょう。",
+        "en": "Time to review this course. A gold attacks diagonally forward and sideways. Drop it to fork the rook and the silver."
       },
-      "sfen": "lnsg3nl/3kr1gb1/ppppspppp/4p4/9/9/9/9/9 b S 1",
+      "sfen": "ln1g3nl/1ks3rb1/pppps2pp/4p1p2/5p3/9/9/9/9 b G 1",
       "answers": [
-        "S*4a"
+        "G*4c"
       ],
       "explanation": {
-        "ja": "正解は4一です。割り打ちの銀で、5二の飛車と3二の金を狙っています。",
-        "en": "4-1. The silver attacks the rook on 5-2 and the gold on 3-2 from behind."
+        "ja": "正解は4三です。斜め前の3二の飛車と横の5三の銀を狙っています。飛車は斜めに、銀は横に動けないのでどちらも金を取れません。",
+        "en": "4-3, attacking the rook on 3-2 diagonally and the silver on 5-3 sideways. A rook cannot move diagonally and a silver cannot move sideways, so neither can take the gold."
       }
     },
     {
       "id": "037d4e5d",
       "type": "move",
       "text": {
-        "ja": "桂馬を打って、飛車と金の両取りをかけましょう。",
+        "ja": "桂馬を打って飛車と金の両取りをかけましょう。",
         "en": "Drop the knight to fork the rook and the gold."
       },
       "sfen": "ln1g1s1nl/1ks1g1rb1/ppppp1ppp/9/5p3/9/9/9/9 b N 1",
@@ -48,7 +48,7 @@
       "id": "87da08b3",
       "type": "move",
       "text": {
-        "ja": "香車を打って、銀と玉の串刺しを狙いましょう。",
+        "ja": "香車を打って銀と玉の串刺しを狙いましょう。",
         "en": "Drop the lance to skewer the silver and the king."
       },
       "sfen": "lnsgk1snl/1r4g2/pppp1p1pp/4s1p2/9/9/PPPPPPPPP/9/9 b L 1",
@@ -61,10 +61,26 @@
       }
     },
     {
+      "id": "a36c9616",
+      "type": "move",
+      "text": {
+        "ja": "相手の飛車と銀が前に出てきました。金を打って両取りをかけましょう。",
+        "en": "White’s rook and silver have come forward. Drop the gold to fork them."
+      },
+      "sfen": "ln1gk1snl/6gb1/p1pp1p1pp/1r2p1p2/3s5/2P6/9/9/9 b G 1",
+      "answers": [
+        "G*7e"
+      ],
+      "explanation": {
+        "ja": "正解は7五です。8四の飛車と6五の銀を狙っています。攻めに出てきた飛車と銀は金で押さえ込む目標になります。",
+        "en": "7-5, attacking the rook on 8-4 and the silver on 6-5. A rook and a silver that have come forward can be targets for a gold."
+      }
+    },
+    {
       "id": "1bf00c06",
       "type": "move",
       "text": {
-        "ja": "持ち駒は金と銀です。どちらかを打って、角と銀の両取りをかけましょう。",
+        "ja": "持ち駒は金と銀です。どちらかを打って角と銀の両取りをかけましょう。",
         "en": "You have a gold and a silver in hand. Drop one of them to fork the bishop and the silver."
       },
       "sfen": "ln1g3nl/1ks2s1b1/pppp1p1pp/4p1p2/9/9/9/9/9 b SG 1",
@@ -98,7 +114,7 @@
         }
       ],
       "explanation": {
-        "ja": "正解は、6四に打ってから4二の飛車を取る手順です。5二の金に取り返されても、角と飛車の交換なら駒得です。両取りを見つける目が身につきました。",
+        "ja": "正解は6四に打ってから4二の飛車を取る手順です。5二の金に取り返されても角と飛車の交換なら駒得です。両取りを見つける目が身につきました。",
         "en": "Drop on 6-4, then take the rook on 4-2. Even if the gold on 5-2 recaptures, trading a bishop for a rook is a gain. You can now spot forks on your own."
       }
     }

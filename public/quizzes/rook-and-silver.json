@@ -28,7 +28,7 @@
       ],
       "answer": 0,
       "explanation": {
-        "ja": "正解は「歩に取られる」です。2三の歩が、2四を見張っています。先に、この歩をどかす工夫が必要です。",
+        "ja": "正解は「歩に取られる」です。2三の歩が2四を見張っています。先にこの歩をどかす工夫が必要です。",
         "en": "The pawn takes it, because the pawn on 2-3 guards 2-4. You need a way to remove that pawn first."
       }
     },
@@ -44,7 +44,7 @@
         "P*2d"
       ],
       "explanation": {
-        "ja": "正解は2四です。相手が歩で取れば、じゃまな歩がどいて、銀が2四へ進めます。",
+        "ja": "正解は2四です。相手が歩で取ればじゃまな歩がどいて、銀が2四へ進めます。",
         "en": "2-4. If White’s pawn takes it, the obstacle is gone and your silver can advance to 2-4."
       }
     },
@@ -52,7 +52,7 @@
       "id": "935f4362",
       "type": "sequence",
       "text": {
-        "ja": "相手が歩を取りました。銀で取り返し、もう一度2三に歩を打たれても、そのまま突破しましょう。最後は飛車を成ります。",
+        "ja": "相手が歩を取りました。銀で取り返し、もう一度2三に歩を打たれてもそのまま突破しましょう。最後は飛車を成ります。",
         "en": "White took the pawn. Recapture with your silver, and even if White drops a new pawn on 2-3, break through. Finish by promoting the rook."
       },
       "sfen": "6snl/6gb1/6p1p/7p1/7S1/9/6P1P/7R1/9 b p 1",
@@ -77,7 +77,7 @@
         }
       ],
       "explanation": {
-        "ja": "2三は、攻めが銀と飛車の2枚、受けは金1枚。数で勝っているので、歩を打たれても破れます。",
+        "ja": "2三は攻めが銀と飛車の2枚、受けは金1枚。数で勝っているので、歩を打たれても破れます。",
         "en": "On 2-3 you have silver and rook against a lone gold. You outnumber the defense, so the new pawn cannot stop you."
       }
     },
@@ -109,7 +109,7 @@
       "id": "563b0d16",
       "type": "sequence",
       "text": {
-        "ja": "棒銀の総仕上げです。歩を2四に打つところから、飛車が2三で竜になるまで、通して指しましょう。",
+        "ja": "棒銀の総仕上げです。歩を2四に打つところから、飛車が2三で竜になるまで通して指しましょう。",
         "en": "Put it all together. Start with a pawn drop on 2-4 and play on until your rook promotes on 2-3."
       },
       "sfen": "lnsgk1snl/1r4gb1/p1ppppppp/9/1p5S1/9/PPPPPPP1P/1BG4R1/LNS1KG1NL b P 1",

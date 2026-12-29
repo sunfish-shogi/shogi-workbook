@@ -20,7 +20,7 @@
         "8h2b+"
       ],
       "explanation": {
-        "ja": "正解は、8八の角を2二まで進め、相手の角を取って成る手です。",
+        "ja": "正解は8八の角を2二まで進め、相手の角を取って成る手です。",
         "en": "Move your bishop from 8-8 to 2-2, capture the opponent's bishop, and promote."
       }
     },
@@ -64,7 +64,7 @@
         "3g3f"
       ],
       "explanation": {
-        "ja": "正解は、3七の歩を3六に進めて桂馬を取る手です。",
+        "ja": "正解は3七の歩を3六に進めて桂馬を取る手です。",
         "en": "Move the pawn from 3-7 to 3-6 and take the knight."
       }
     },
@@ -99,7 +99,7 @@
       "id": "01eb02db",
       "type": "move",
       "text": {
-        "ja": "桂馬を打って、王手をかけながら飛車も狙いましょう。",
+        "ja": "桂馬を打って王手をかけながら飛車も狙いましょう。",
         "en": "Drop the knight to give check and attack the rook at the same time."
       },
       "sfen": "9/3k1r3/9/9/9/9/9/9/4K4 b N 1",
@@ -150,7 +150,7 @@
         "5e2h"
       ],
       "explanation": {
-        "ja": "正解は、2八の銀を取る手です。8二の飛車は、7二の金に守られています。",
+        "ja": "正解は2八の銀を取る手です。8二の飛車は7二の金に守られています。",
         "en": "Take the silver on 2-8. The rook on 8-2 is protected by the gold on 7-2."
       }
     },
@@ -185,7 +185,7 @@
       "id": "27ced1c8",
       "type": "move",
       "text": {
-        "ja": "1手詰です。持ち駒の金か銀を打って、詰ましましょう。",
+        "ja": "1手詰です。持ち駒の金か銀を打って詰ましましょう。",
         "en": "Mate in one: drop either your gold or your silver to give checkmate."
       },
       "sfen": "6kgl/7s1/8p/5L3/9/9/9/9/9 b GS 1",
@@ -193,7 +193,7 @@
         "G*4b"
       ],
       "explanation": {
-        "ja": "正解は、4二に金を打つ手です。4四の香車が金を支えています。右側は、相手自身の駒がふさいでいます。",
+        "ja": "正解は4二に金を打つ手です。4四の香車が金を支えています。右側は相手自身の駒がふさいでいます。",
         "en": "Drop the gold on 4-2. The lance on 4-4 protects it, and the king's own pieces block the other side."
       }
     },
@@ -201,7 +201,7 @@
       "id": "f04a321c",
       "type": "sequence",
       "text": {
-        "ja": "最後の問題です。金を2枚続けて打って、相手の玉を詰ましましょう。",
+        "ja": "最後の問題です。金を2枚続けて打って相手の玉を詰ましましょう。",
         "en": "The final question! Drop your two golds, one after the other, to checkmate the king."
       },
       "sfen": "7nl/7k1/6Ppp/9/9/9/9/9/9 b 2G 1",
@@ -219,7 +219,7 @@
         }
       ],
       "explanation": {
-        "ja": "正解は、3二に金を打ち、1二に逃げた玉に対して2二に金を打つ手順です。先に打った金が、次の金を支えます。",
+        "ja": "正解は3二に金を打ち、1二に逃げた玉に対して2二に金を打つ手順です。先に打った金が次の金を支えます。",
         "en": "Drop a gold on 3-2. After the king escapes to 1-2, drop the other on 2-2. The first gold protects the second."
       }
     }

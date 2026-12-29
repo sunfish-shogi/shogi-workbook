@@ -12,7 +12,7 @@
       "id": "8c3ac724",
       "type": "choice",
       "text": {
-        "ja": "将棋は、どうすれば勝ちになるゲームでしょう。",
+        "ja": "将棋はどうすれば勝ちになるゲームでしょう。",
         "en": "How do you win a game of shogi?"
       },
       "choices": [
@@ -39,7 +39,7 @@
       "id": "bef75c44",
       "type": "choice",
       "text": {
-        "ja": "駒は、とがったほうが前です。上を向いているのが自分の駒、下を向いているのが相手の駒です。自分の駒は何枚あるでしょう。",
+        "ja": "駒はとがったほうが前です。上を向いているのが自分の駒、下を向いているのが相手の駒です。自分の駒は何枚あるでしょう。",
         "en": "The pointed end of a piece is its front. Your pieces point up and your opponent's point down. How many pieces are yours?"
       },
       "sfen": "4k4/9/4p4/9/9/9/4P4/5G3/4K4 b - 1",
@@ -67,7 +67,7 @@
       "id": "87f0fba2",
       "type": "move",
       "text": {
-        "ja": "歩（ふ）は、前に1マスだけ進めます。歩を選んでから、すぐ前のマスを選びましょう。",
+        "ja": "歩（ふ）は前に1マスだけ進めます。歩を選んでから、すぐ前のマスを選びましょう。",
         "en": "A pawn moves one square straight forward. Select the pawn, then select the square in front of it."
       },
       "sfen": "9/9/9/9/9/9/4P4/9/9 b - 1",
@@ -99,7 +99,7 @@
       "id": "0538b34c",
       "type": "move",
       "text": {
-        "ja": "玉は、まわりの8マスのどこへでも1マス動けます。玉で相手の歩を取りましょう。",
+        "ja": "玉はまわりの8マスのどこへでも1マス動けます。玉で相手の歩を取りましょう。",
         "en": "A king moves one square in any direction. Capture a pawn with your king."
       },
       "sfen": "9/9/9/3s5/5p3/2p1K4/9/9/9 b - 1",
@@ -107,7 +107,7 @@
         "5f4e"
       ],
       "explanation": {
-        "ja": "正解は、右斜め前の歩を取る手です。取られると負けになる、いちばん大切な駒です。「王」と書かれた駒も同じ役割です。",
+        "ja": "正解は右斜め前の歩を取る手です。取られると負けになるいちばん大切な駒です。「王」と書かれた駒も同じ役割です。",
         "en": "The pawn is diagonally ahead to the right. The king is your most important piece. The two kings are written 玉 and 王."
       }
     },
