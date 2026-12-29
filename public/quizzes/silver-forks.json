@@ -88,19 +88,19 @@
       }
     },
     {
-      "id": "d8b9db98",
+      "id": "117ea8b7",
       "type": "move",
       "text": {
         "ja": "ここからは実戦の局面です。銀を打って飛車と金の両取りをかけましょう。",
         "en": "From here on, the positions come from real games. Drop the silver to fork the rook and a gold."
       },
-      "sfen": "ln5nl/2r1ggkb1/p2p1p1p1/1p2p1p1p/2P1sP3/3B4P/PP1P2PP1/4R1SK1/LN1G1G1NL b SPsp 1",
+      "sfen": "l6nl/1kg1r4/1sng2bpp/ppp2pp2/7P1/PPPPpPP2/1SB2GN1P/L1G1R4/KN6L b SPsp 1",
       "answers": [
         "S*6a"
       ],
       "explanation": {
-        "ja": "正解は6一です。7二の飛車と5二の金を狙っています。駒の多い局面でも、1マス空けて並んだ飛車と金を探しましょう。",
-        "en": "6-1, attacking the rook on 7-2 and the gold on 5-2. Even on a crowded board, look for a rook and a gold with one square between them."
+        "ja": "正解は6一です。5二の飛車と7二の金を狙っています。駒の多い局面でも、1マス空けて並んだ飛車と金を探しましょう。",
+        "en": "6-1, attacking the rook on 5-2 and the gold on 7-2. Even on a crowded board, look for a rook and a gold with one square between them."
       }
     },
     {
@@ -120,19 +120,19 @@
       }
     },
     {
-      "id": "5ac390f8",
+      "id": "477bab67",
       "type": "move",
       "text": {
-        "ja": "2三の歩を生かしましょう。銀を打って角と香車の両取りをかけてください。",
-        "en": "Use your pawn on 2-3. Drop the silver to fork the bishop and the lance."
+        "ja": "2一の飛車を生かしましょう。銀を打って王手と金取りを同時にかけてください。",
+        "en": "Use your rook on 2-1. Drop the silver to check the king and attack the gold."
       },
-      "sfen": "ln4bnl/2gkr4/pp1p1g1Pp/2psppp2/7N1/2P3P2/PP1PPP2P/1BGSK1GR1/LN6L b Ssp 1",
+      "sfen": "l6Rl/1ksg2p2/2np2np1/ppp6/6PPp/P3PbS2/1P1P5/2KG3R1/LN5NL b GS4Pbgsp 1",
       "answers": [
-        "S*2b"
+        "S*7a"
       ],
       "explanation": {
-        "ja": "正解は2二です。3一の角と1一の香車だけでなく2一の桂馬も狙っています。角で銀を取られても2三の歩で取り返せます。",
-        "en": "2-2, attacking the bishop on 3-1, the lance on 1-1 and even the knight on 2-1. If the bishop takes the silver, your pawn on 2-3 takes it back."
+        "ja": "正解は7一です。8二の玉に王手をかけながら6二の金を狙っています。2一の飛車が銀を支えているので玉は取れません。",
+        "en": "7-1, checking the king on 8-2 and attacking the gold on 6-2. Your rook on 2-1 backs up the silver, so the king cannot take it."
       }
     }
   ]

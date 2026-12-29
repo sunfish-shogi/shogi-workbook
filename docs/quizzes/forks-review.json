@@ -29,19 +29,19 @@
       }
     },
     {
-      "id": "499d08d9",
+      "id": "e0452e96",
       "type": "move",
       "text": {
-        "ja": "王手をかけながら銀も狙いましょう。使うのは盤の上の駒です。",
-        "en": "Give check and attack the silver at the same time. Use a piece already on the board."
+        "ja": "王手をかけながら4二の金も狙いましょう。",
+        "en": "Give check and attack the gold on 4-2 at the same time."
       },
-      "sfen": "lnsgk4/6g2/ppppp2pp/9/4N+rP2/1PPS2bP1/P1KPPp2P/1S3L3/LNG2P2L b RNbgsp 1",
+      "sfen": "ln6l/1bsk1g3/3p4p/p1p2P3/1p1Npg1p1/P1P1P1p2/1PBP4P/2KG5/L1S4NL b RNPrg2s2p 1",
       "answers": [
-        "5e6c"
+        "N*5d"
       ],
       "explanation": {
-        "ja": "正解は5五の桂馬を6三へ跳ねる手です。5一の玉に王手をかけながら7一の銀を狙っています。",
-        "en": "Jump the knight from 5-5 to 6-3. It checks the king on 5-1 and attacks the silver on 7-1."
+        "ja": "正解は5四桂です。6二の玉に王手をかけながら4二の金を狙っています。桂馬の王手は合駒で防げないので、玉が逃げたら金を取れます。",
+        "en": "Knight to 5-4. It checks the king on 6-2 and attacks the gold on 4-2. A knight’s check cannot be blocked, so when the king moves away you take the gold."
       }
     },
     {
@@ -93,19 +93,19 @@
       }
     },
     {
-      "id": "4c5d1071",
+      "id": "3016dea4",
       "type": "move",
       "text": {
         "ja": "最後の問題です。王手飛車取りをかけましょう。",
         "en": "The last question. Fork the king and the rook."
       },
-      "sfen": "1r6l/4g1k2/2p4g1/p4Pppp/1PPP5/S1Sn3P1/1K6P/4+lp2R/1N5NL b B2SNPb2gl5p 1",
+      "sfen": "lr5nl/4k1g2/p1n1bpppp/1ppSp4/3P5/2PSPP3/PP6P/2K1G1g2/LN5NL b BG2Pr2sp 1",
       "answers": [
-        "B*5d"
+        "B*6c"
       ],
       "explanation": {
-        "ja": "正解は5四角です。3二の玉に王手をかけながら8一の飛車を狙っています。両取りを見つける目が身につきました。",
-        "en": "Bishop to 5-4. It checks the king on 3-2 and attacks the rook on 8-1. You can now spot forks on your own."
+        "ja": "正解は6三角です。5二の玉に王手をかけながら8一の飛車を狙っています。6四の銀が角を支えているので玉は取れません。",
+        "en": "Bishop to 6-3. It checks the king on 5-2 and attacks the rook on 8-1. Your silver on 6-4 backs up the bishop, so the king cannot take it."
       }
     }
   ]

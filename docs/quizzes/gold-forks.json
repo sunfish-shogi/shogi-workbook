@@ -29,19 +29,19 @@
       }
     },
     {
-      "id": "d188e8d6",
+      "id": "3638faac",
       "type": "move",
       "text": {
-        "ja": "今度は飛車と角です。金を打って両取りをかけましょう。",
-        "en": "Now the rook and the bishop. Drop the gold to fork them."
+        "ja": "今度は横に並んだ飛車と銀です。金を打って両取りをかけましょう。",
+        "en": "Now the rook and the silver stand on the same rank. Drop the gold to fork them."
       },
-      "sfen": "ln5nl/2r1g1k2/p6pp/1b1ppsp2/5p3/3SP1PP1/PPPP1SN1P/2G2G3/LN2K2RL b GPbs2p 1",
+      "sfen": "l5snl/4g1k2/2n2p1p1/pr1s2p1p/1pP6/P1S2P2P/1PN3PP1/L3G1SK1/1b3G1NL b BG3Pr2p 1",
       "answers": [
-        "G*8c"
+        "G*7d"
       ],
       "explanation": {
-        "ja": "正解は8三です。斜め前の7二の飛車と真後ろの8四の角を狙っています。飛車は斜めに、角は縦に動けないのでどちらも金を取れません。",
-        "en": "8-3, attacking the rook on 7-2 diagonally and the bishop on 8-4 straight behind. A rook cannot move diagonally and a bishop cannot move straight, so neither can take the gold."
+        "ja": "正解は7四です。両横の8四の飛車と6四の銀を狙っています。飛車で金を取られても7五の歩で取り返せます。",
+        "en": "7-4, attacking the rook on 8-4 and the silver on 6-4 on either side. If the rook takes the gold, your pawn on 7-5 takes it back."
       }
     },
     {
@@ -61,19 +61,19 @@
       }
     },
     {
-      "id": "9cd1fd4d",
+      "id": "8164f8c7",
       "type": "move",
       "text": {
-        "ja": "金で王手をかけながら角も狙いましょう。",
-        "en": "Drop the gold to give check and attack the bishop at the same time."
+        "ja": "最後は王手飛車取りです。金を打つ場所を探しましょう。",
+        "en": "Last, fork the king and the rook. Find the square for your gold."
       },
-      "sfen": "ln2b3l/1rk6/p2p+N2pp/2p1N4/1p1sP4/2P2+bpS1/PP1P1g1PP/1RGS5/L2K4L b GPgsn3p 1",
+      "sfen": "l4gs1l/3k5/p2p1sBp1/2r3p1p/3NPp1N1/1P6P/P2SpPPP1/1pG3SK1/L3G2NL b Grbn3p 1",
       "answers": [
-        "G*6b"
+        "G*7c"
       ],
       "explanation": {
-        "ja": "正解は6二です。横の7二の玉に王手をかけ、斜め前の5一の角を狙っています。5四の桂馬と5三の成桂が金を支えているので玉は取れません。",
-        "en": "6-2, checking the king on 7-2 and attacking the bishop on 5-1. The knight on 5-4 and the promoted knight on 5-3 back up the gold, so the king cannot take it."
+        "ja": "正解は7三です。斜め前の6二の玉に王手をかけ、真後ろの7四の飛車を狙っています。飛車で金を取られても6五の桂馬で取り返せます。",
+        "en": "7-3, checking the king on 6-2 diagonally and attacking the rook on 7-4 straight behind. If the rook takes the gold, your knight on 6-5 takes it back."
       }
     }
   ]

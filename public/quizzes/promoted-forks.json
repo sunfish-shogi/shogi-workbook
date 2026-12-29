@@ -5,7 +5,7 @@
     "en": "Forks by Promoted Pieces"
   },
   "description": {
-    "ja": "と金・馬・竜は利きが多く、両取りをかけやすい駒です。",
+    "ja": "と金や馬は利きが多く、両取りをかけやすい駒です。",
     "en": "Promoted pieces cover many squares, so they fork easily."
   },
   "passing": {
@@ -29,19 +29,19 @@
       }
     },
     {
-      "id": "116dab80",
+      "id": "aaa3bd56",
       "type": "move",
       "text": {
-        "ja": "銀は成ると利きが変わります。成って飛車と角の両取りをかけましょう。",
-        "en": "A silver attacks different squares once it promotes. Promote it to fork the rook and the bishop."
+        "ja": "と金は金と同じ動きです。と金を動かして角と金の両取りをかけましょう。",
+        "en": "A promoted pawn moves like a gold. Move it to fork the bishop and the gold."
       },
-      "sfen": "ln5nk/6rgl/7gp/p1p1pbSs1/1p1p2P1P/P3PBSp1/1PN2G3/5GSK1/L6NL b 3Pr3p 1",
+      "sfen": "lnS+B1g1nl/3+P1bk2/p5spp/5rg2/2pSp4/3p1Pp2/PPP4RP/1G2KSP2/LN6L b N2Pg2p 1",
       "answers": [
-        "3d4c+"
+        "6b5b"
       ],
       "explanation": {
-        "ja": "正解は3四の銀を4三へ成る手です。斜め前の3二の飛車と真後ろの4四の角を狙っています。成銀は金と同じ動きなので真後ろにも利きます。",
-        "en": "Promote the silver from 3-4 to 4-3. It attacks the rook on 3-2 diagonally and the bishop on 4-4 straight behind. A promoted silver moves like a gold, so it also covers the square behind it."
+        "ja": "正解は6二のと金を5二へ寄せる手です。横の4二の角と斜め前の4一の金を狙っています。金で取られても6一の馬で取り返せます。",
+        "en": "Move the promoted pawn from 6-2 to 5-2. It attacks the bishop on 4-2 sideways and the gold on 4-1 diagonally. If the gold takes it, your horse on 6-1 takes back."
       }
     },
     {
@@ -61,19 +61,19 @@
       }
     },
     {
-      "id": "03b71f2f",
+      "id": "9be5cd68",
       "type": "move",
       "text": {
-        "ja": "竜を動かして王手をかけながら、相手の馬も狙いましょう。",
-        "en": "Move the dragon to give check and attack White’s horse at the same time."
+        "ja": "馬を動かして王手をかけながら銀も狙いましょう。",
+        "en": "Move the horse to check the king and attack the silver at the same time."
       },
-      "sfen": "l2g2kn1/1r5p1/p1np1s3/1Pp2p3/4+b1p1l/2P4+R1/P1NP1P3/4P4/LS1K1G1N1 b 2SL2Pb2g4p 1",
+      "sfen": "l6nl/3s3g1/1k3+B1p1/pps1p3p/1n1p1p3/P2PPn2P/1P1S4R/1KGS1b+r2/LN6L b 2G4P2p 1",
       "answers": [
-        "2f3e"
+        "4c6a"
       ],
       "explanation": {
-        "ja": "正解は3五の歩を取る手です。縦で3一の玉に王手をかけ、横で5五の馬を狙っています。",
-        "en": "Take the pawn on 3-5. The dragon checks the king on 3-1 along the file and attacks the horse on 5-5 along the rank."
+        "ja": "正解は6一です。斜めの利きで8三の玉に王手をかけ、縦の利きで6二の銀を狙っています。",
+        "en": "6-1. The horse checks the king on 8-3 along the diagonal and attacks the silver on 6-2 right next to it."
       }
     }
   ]

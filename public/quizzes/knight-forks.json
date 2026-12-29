@@ -9,7 +9,7 @@
     "en": "A knight attacks two squares at once."
   },
   "passing": {
-    "minCorrect": 5
+    "minCorrect": 4
   },
   "questions": [
     {
@@ -87,27 +87,11 @@
       }
     },
     {
-      "id": "fe045b3d",
-      "type": "move",
-      "text": {
-        "ja": "ここからは実戦の局面です。桂馬を打って金2枚の両取りをかけましょう。",
-        "en": "From here on, the positions come from real games. Drop the knight to fork the two golds."
-      },
-      "sfen": "l3r2nl/3g1gk2/p4pspp/1psp1np2/4pB3/P5P1P/1P2PP1P1/3S1GKS1/L1G4NL b BNr3p 1",
-      "answers": [
-        "N*5d"
-      ],
-      "explanation": {
-        "ja": "正解は5四です。6二と4二の金を同時に狙っています。5筋の歩が5五まで進んでいるので打った桂馬は取られません。",
-        "en": "5-4, attacking the golds on 6-2 and 4-2. White’s pawn on the fifth file has already advanced to 5-5, so the knight is safe."
-      }
-    },
-    {
       "id": "c7841483",
       "type": "move",
       "text": {
-        "ja": "桂馬を打って金と銀の両取りをかけましょう。",
-        "en": "Drop the knight to fork a gold and a silver."
+        "ja": "ここからは実戦の局面です。桂馬を打って金と銀の両取りをかけましょう。",
+        "en": "From here on, the positions come from real games. Drop the knight to fork a gold and a silver."
       },
       "sfen": "lr6l/2k3p2/+b1nsgpspp/p1p6/1p1pp4/P1P2P3/1PSP1G2P/2KG2R2/LN6L b BGNPsn2p 1",
       "answers": [
