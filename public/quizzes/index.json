@@ -287,6 +287,64 @@
           }
         }
       ]
+    },
+    {
+      "id": "forks",
+      "title": {
+        "ja": "両取りで駒得する",
+        "en": "Winning Material with Forks"
+      },
+      "sections": [
+        {
+          "id": "fork-basics",
+          "title": {
+            "ja": "両取りの基本",
+            "en": "Fork Basics"
+          }
+        },
+        {
+          "id": "knight-forks",
+          "title": {
+            "ja": "桂馬の両取り",
+            "en": "Knight Forks"
+          }
+        },
+        {
+          "id": "silver-forks",
+          "title": {
+            "ja": "銀の両取り",
+            "en": "Silver Forks"
+          }
+        },
+        {
+          "id": "lance-skewers",
+          "title": {
+            "ja": "香車で串刺し",
+            "en": "Lance Skewers"
+          }
+        },
+        {
+          "id": "bishop-rook-forks",
+          "title": {
+            "ja": "角と飛車の両取り",
+            "en": "Bishop and Rook Forks"
+          }
+        },
+        {
+          "id": "fork-defense",
+          "title": {
+            "ja": "両取りを防ぐ",
+            "en": "Defending Against Forks"
+          }
+        },
+        {
+          "id": "forks-review",
+          "title": {
+            "ja": "総まとめ",
+            "en": "Forks Review"
+          }
+        }
+      ]
     }
   ]
 }

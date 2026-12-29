@@ -1,0 +1,107 @@
+{
+  "id": "silver-forks",
+  "title": {
+    "ja": "銀の両取り",
+    "en": "Silver Forks"
+  },
+  "description": {
+    "ja": "銀は、斜め後ろの利きで両取りをかけます。",
+    "en": "A silver forks with its diagonal backward attacks."
+  },
+  "passing": {
+    "minCorrect": 4
+  },
+  "questions": [
+    {
+      "id": "f46a5864",
+      "type": "move",
+      "text": {
+        "ja": "銀を相手の駒の裏側に打つ両取りを「割り打ちの銀」と呼びます。飛車と金の両取りをかけましょう。",
+        "en": "Dropping a silver behind two enemy pieces makes a fork. Fork the rook and the gold."
+      },
+      "sfen": "ln5nl/1r1g2gk1/ppps1sppp/3ppp3/9/9/9/9/9 b S 1",
+      "answers": [
+        "S*7a"
+      ],
+      "explanation": {
+        "ja": "正解は7一です。斜め後ろの8二と6二を同時に狙っています。飛車は真横と縦、金は斜め後ろに動けないので、打った銀を取れません。",
+        "en": "7-1, attacking 8-2 and 6-2 diagonally behind it. A rook does not move diagonally and a gold cannot move diagonally backward, so neither can take the silver."
+      }
+    },
+    {
+      "id": "dd793ea8",
+      "type": "move",
+      "text": {
+        "ja": "相手の飛車が4筋にいる場合です。銀を打って、飛車と金の両取りをかけましょう。",
+        "en": "Here White’s rook is on the fourth file. Drop the silver to fork the rook and the gold."
+      },
+      "sfen": "lns4nl/1k1g1r1b1/ppppspppp/4p4/9/9/9/9/9 b S 1",
+      "answers": [
+        "S*5a"
+      ],
+      "explanation": {
+        "ja": "正解は5一です。6二の金と4二の飛車の間に注目します。1マス空けて横に並んだ金と飛車は、割り打ちの目印です。",
+        "en": "5-1. Look at the gap between the gold on 6-2 and the rook on 4-2. A gold and a rook one square apart are a sign that this fork may work."
+      }
+    },
+    {
+      "id": "47b8dfda",
+      "type": "move",
+      "text": {
+        "ja": "金2枚の間にもすき間があります。割り打ちの銀で、金を2枚とも狙いましょう。",
+        "en": "There is a gap between the two golds. Attack both of them with your silver."
+      },
+      "sfen": "lnk4nl/2s1g1g2/ppppppppp/9/9/9/9/9/9 b S 1",
+      "answers": [
+        "S*4a"
+      ],
+      "explanation": {
+        "ja": "正解は4一です。5二と3二の金を狙っています。片方の金は取れるので、少なくとも銀と金の交換になります。",
+        "en": "4-1, attacking the golds on 5-2 and 3-2. You will win one of them, trading your silver for a gold at worst."
+      }
+    },
+    {
+      "id": "584cbdb6",
+      "type": "move",
+      "text": {
+        "ja": "割り打ちできるすき間が2つあります。打った銀が取られないほうを選びましょう。",
+        "en": "There are two gaps for a silver fork. Choose the one where your silver cannot be captured."
+      },
+      "sfen": "ln3ksnl/1r1g1g3/ppps1pppp/3pp4/9/9/9/9/9 b S 1",
+      "answers": [
+        "S*7a"
+      ],
+      "explanation": {
+        "ja": "正解は7一です。5一に打っても金を2枚狙えますが、4一の玉に取られてしまいます。両取りの前に、玉の位置も確かめましょう。",
+        "en": "7-1. On 5-1 the silver would attack both golds, but the king on 4-1 would capture it. Check where the king is before you fork."
+      }
+    },
+    {
+      "id": "2a493d0c",
+      "type": "sequence",
+      "text": {
+        "ja": "割り打ちの銀をかけ、飛車が逃げたら金を取りましょう。",
+        "en": "Make the silver fork. When the rook moves away, take the gold."
+      },
+      "sfen": "ln2ks1nl/1r1g2g2/pppps1ppp/4pp3/9/9/9/9/9 b S 1",
+      "steps": [
+        {
+          "answers": [
+            "S*7a"
+          ],
+          "reply": "8b7b"
+        },
+        {
+          "answers": [
+            "7a6b+",
+            "7a6b"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "正解は、7一に打ってから6二の金を取る手順です。飛車が金を守っているので取り返されますが、銀と金の交換なら駒得です。",
+        "en": "Drop on 7-1, then take the gold on 6-2. The rook guards it and will recapture, but trading a silver for a gold is still a gain."
+      }
+    }
+  ]
+}

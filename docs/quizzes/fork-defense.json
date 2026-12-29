@@ -1,0 +1,120 @@
+{
+  "id": "fork-defense",
+  "title": {
+    "ja": "両取りを防ぐ",
+    "en": "Defending Against Forks"
+  },
+  "description": {
+    "ja": "相手の持ち駒を見て、両取りに気づきましょう。",
+    "en": "Watch what your opponent holds and spot forks in advance."
+  },
+  "passing": {
+    "minCorrect": 3
+  },
+  "questions": [
+    {
+      "id": "a50082b8",
+      "type": "choice",
+      "text": {
+        "ja": "相手の持ち駒は桂馬です。どこに打たれると、飛車と金の両取りになるでしょう。",
+        "en": "White has a knight in hand. Where would it fork your rook and gold?"
+      },
+      "sfen": "9/9/9/9/6P2/9/PPPPPP1PP/2G1KG1R1/LNS3SNL w n 1",
+      "choices": [
+        {
+          "ja": "5六",
+          "en": "5-6"
+        },
+        {
+          "ja": "3六",
+          "en": "3-6"
+        },
+        {
+          "ja": "1六",
+          "en": "1-6"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は3六です。2八の飛車と4八の金が狙われます。3七に歩があれば、打たれた桂馬を取れました。歩を進めた後は、桂馬を打たれる場所に注意しましょう。",
+        "en": "3-6, attacking the rook on 2-8 and the gold on 4-8. A pawn on 3-7 could have captured the knight. After advancing a pawn, watch for knight drops."
+      }
+    },
+    {
+      "id": "37755cb8",
+      "type": "choice",
+      "text": {
+        "ja": "3六に桂馬を打たれ、飛車と金の両取りがかかりました。どちらを逃がしますか。",
+        "en": "White has dropped a knight on 3-6, forking your rook and gold. Which one should you save?"
+      },
+      "sfen": "9/9/9/9/6P2/6n2/PPPPPP1PP/2G1KG1R1/LNS3SNL b - 1",
+      "choices": [
+        {
+          "ja": "金",
+          "en": "Gold"
+        },
+        {
+          "ja": "飛車",
+          "en": "Rook"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ja": "正解は飛車です。両方は助からないので、価値の高い駒を逃がします。金は取られますが、5八の玉で桂馬を取り返せます。",
+        "en": "The rook. You cannot save both, so save the more valuable piece. You lose the gold, but your king on 5-8 can recapture the knight."
+      }
+    },
+    {
+      "id": "af89efc5",
+      "type": "choice",
+      "text": {
+        "ja": "相手の持ち駒は銀です。どこに打たれると、飛車と金の両取りになるでしょう。",
+        "en": "White has a silver in hand. Where would it fork your rook and gold?"
+      },
+      "sfen": "9/9/9/9/7P1/2P6/PPSPPPP1P/2G2G1R1/LN2KS1NL w s 1",
+      "choices": [
+        {
+          "ja": "3九",
+          "en": "3-9"
+        },
+        {
+          "ja": "6九",
+          "en": "6-9"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ja": "正解は3九です。2八の飛車と4八の金の間を割り打ちされます。6九に打たれても、5九の玉で取れます。金と飛車を1マス空けて並べる時は、割り打ちに注意しましょう。",
+        "en": "3-9, between the rook on 2-8 and the gold on 4-8. On 6-9, your king on 5-9 could capture the silver. Be careful when your gold and rook stand one square apart."
+      }
+    },
+    {
+      "id": "b881a9ac",
+      "type": "choice",
+      "text": {
+        "ja": "相手の持ち駒は角です。どこに打たれると、王手飛車取りになるでしょう。",
+        "en": "White has a bishop in hand. Where would it give check and attack your rook?"
+      },
+      "sfen": "9/9/9/9/9/2P3P2/PP1PPP1PP/1KG3SR1/LNSG3NL w b 1",
+      "choices": [
+        {
+          "ja": "4四",
+          "en": "4-4"
+        },
+        {
+          "ja": "6四",
+          "en": "6-4"
+        },
+        {
+          "ja": "5五",
+          "en": "5-5"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ja": "正解は5五です。8八の玉と2八の飛車が同時に狙われます。4四からは玉だけ、6四からは飛車だけです。角を持たれている時は、玉と飛車への斜めの線を確かめましょう。",
+        "en": "5-5, attacking both the king on 8-8 and the rook on 2-8. From 4-4 it attacks only the king, and from 6-4 only the rook. When White holds a bishop, check the diagonals to your king and rook."
+      }
+    }
+  ]
+}

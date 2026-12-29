@@ -1,0 +1,91 @@
+{
+  "id": "lance-skewers",
+  "title": {
+    "ja": "香車で串刺し",
+    "en": "Lance Skewers"
+  },
+  "description": {
+    "ja": "香車は、縦に並んだ駒をまとめて狙えます。",
+    "en": "A lance attacks pieces lined up on a file."
+  },
+  "passing": {
+    "minCorrect": 3
+  },
+  "questions": [
+    {
+      "id": "e0e0e5a8",
+      "type": "move",
+      "text": {
+        "ja": "縦に並んだ駒を香車で狙う手を「田楽刺し」と呼びます。香車を打って、角とその後ろの銀を狙いましょう。",
+        "en": "Attacking pieces lined up on a file with a lance is called a skewer. Drop the lance to attack the bishop and the silver behind it."
+      },
+      "sfen": "ln1gk1snl/1r2g4/pppp1p1pp/4s1b2/9/4P1P2/PPPP1P2P/9/9 b L 1",
+      "answers": [
+        "L*3e"
+      ],
+      "explanation": {
+        "ja": "正解は3五です。3四の角が逃げると、後ろにいる3一の銀を取れます。角は真下に動けないので、打った香車を取れません。",
+        "en": "3-5. If the bishop on 3-4 moves away, you take the silver on 3-1 behind it. A bishop cannot move straight down, so it cannot take your lance."
+      }
+    },
+    {
+      "id": "427115be",
+      "type": "move",
+      "text": {
+        "ja": "今度は、銀と金が縦に並んでいます。どこから香車で狙えばよいでしょう。",
+        "en": "Now a silver and a gold are lined up. From which square should your lance attack them?"
+      },
+      "sfen": "ln1g1k1nl/1r1g5/ppp1ppspp/3s2p2/9/9/PP1PPPP1P/9/9 b L 1",
+      "answers": [
+        "L*6f"
+      ],
+      "explanation": {
+        "ja": "正解は6六です。6五に打つと、6四の銀に取られてしまいます。香車は遠くまで利くので、離して打つのがコツです。",
+        "en": "6-6. On 6-5 the silver on 6-4 would capture your lance. A lance reaches far, so drop it from a distance."
+      }
+    },
+    {
+      "id": "2d4fa34c",
+      "type": "move",
+      "text": {
+        "ja": "飛車の後ろに玉がいます。香車を打って、飛車を逃げられなくしましょう。",
+        "en": "The king is behind the rook. Drop the lance so that the rook cannot escape."
+      },
+      "sfen": "lnsgkgsnl/7b1/pppp1pppp/4r4/9/4P4/PPPP1PPPP/9/9 b L 1",
+      "answers": [
+        "L*5e"
+      ],
+      "explanation": {
+        "ja": "正解は5五です。飛車が横に逃げると、玉を取られてしまいます。飛車で香車を取っても、5六の歩で取り返せます。",
+        "en": "5-5. If the rook steps aside, the king is exposed to capture. If the rook takes the lance, your pawn on 5-6 takes it back."
+      }
+    },
+    {
+      "id": "1eae9a1d",
+      "type": "sequence",
+      "text": {
+        "ja": "香車で角と飛車を狙い、角が逃げたら飛車を取りましょう。",
+        "en": "Skewer the bishop and the rook. When the bishop moves away, take the rook."
+      },
+      "sfen": "lns1kgsnl/3r2g2/ppp1ppppp/3b5/9/3P5/PPP1PPPPP/9/9 b L 1",
+      "steps": [
+        {
+          "answers": [
+            "L*6e"
+          ],
+          "reply": "6d5e"
+        },
+        {
+          "answers": [
+            "6e6b+",
+            "6e6b"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "正解は、6五に打ってから6二の飛車を取る手順です。香車1枚で飛車を取れました。価値の低い駒で高い駒を狙うほど、得が大きくなります。",
+        "en": "Drop on 6-5, then take the rook on 6-2. You won a rook with a single lance. The cheaper the attacker, the bigger the gain."
+      }
+    }
+  ]
+}

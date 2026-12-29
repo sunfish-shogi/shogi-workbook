@@ -1,0 +1,90 @@
+{
+  "id": "fork-basics",
+  "title": {
+    "ja": "両取りの基本",
+    "en": "Fork Basics"
+  },
+  "description": {
+    "ja": "1手で2枚を狙う考え方を覚えましょう。",
+    "en": "Learn the idea of attacking two pieces with one move."
+  },
+  "passing": {
+    "minCorrect": 3
+  },
+  "questions": [
+    {
+      "id": "a9a34532",
+      "type": "move",
+      "text": {
+        "ja": "桂馬で飛車と金の両取りをかけ、飛車が8四に逃げたところです。残ったほうの駒を取りましょう。",
+        "en": "Your knight forked the rook and the gold, and the rook has fled to 8-4. Capture the piece left behind."
+      },
+      "sfen": "ln2k1snl/3g1g3/p2pppppp/1rN6/1pp6/9/9/9/9 b - 1",
+      "answers": [
+        "7d6b+"
+      ],
+      "explanation": {
+        "ja": "正解は、6二の金を取る手です。相手は1手で1枚しか逃げられないので、もう1枚を取れます。取り返されても、桂馬と金の交換で駒得です。",
+        "en": "Take the gold on 6-2. White can save only one piece per move, so you capture the other. Even if you are recaptured, trading a knight for a gold is a gain."
+      }
+    },
+    {
+      "id": "6fbcc03d",
+      "type": "move",
+      "text": {
+        "ja": "桂馬を打って両取りをかけましょう。打った桂馬が取られない場所を選んでください。",
+        "en": "Drop the knight to make a fork. Choose a square where it cannot be captured."
+      },
+      "sfen": "ln2k1snl/1r1g1g3/pp1pppppp/9/2p6/9/9/9/9 b N 1",
+      "answers": [
+        "N*7d"
+      ],
+      "explanation": {
+        "ja": "正解は7四です。8二の飛車と6二の金を狙っています。5四に打っても金を2枚狙えますが、5三の歩に桂馬を取られてしまいます。",
+        "en": "7-4, attacking the rook on 8-2 and the gold on 6-2. On 5-4 the knight would attack both golds, but the pawn on 5-3 would capture it."
+      }
+    },
+    {
+      "id": "d9dc67c0",
+      "type": "sequence",
+      "text": {
+        "ja": "桂馬で金2枚の両取りをかけましょう。相手が片方を逃がしたら、もう片方を取ってください。",
+        "en": "Fork the two golds with your knight. When White saves one, capture the other."
+      },
+      "sfen": "lnsk2snl/1r2g1g2/ppppp1ppp/9/9/9/9/9/9 b N 1",
+      "steps": [
+        {
+          "answers": [
+            "N*4d"
+          ],
+          "reply": "5b4c"
+        },
+        {
+          "answers": [
+            "4d3b+"
+          ]
+        }
+      ],
+      "explanation": {
+        "ja": "正解は、4四に打ってから3二の金を取る手順です。打つ、逃げる、取る。この3手が両取りの基本の流れです。",
+        "en": "Drop on 4-4, then take the gold on 3-2. You drop, White saves one piece, you take the other: this is how a fork works."
+      }
+    },
+    {
+      "id": "be17d95d",
+      "type": "move",
+      "text": {
+        "ja": "持ち駒は銀と桂馬です。どちらかを打って、飛車と金の両取りをかけましょう。",
+        "en": "You have a silver and a knight in hand. Drop one of them to fork the rook and the gold."
+      },
+      "sfen": "ln5nl/1rsg2gk1/pppppsppp/5p3/9/9/9/9/9 b SN 1",
+      "answers": [
+        "S*7a"
+      ],
+      "explanation": {
+        "ja": "正解は7一銀です。斜め後ろの8二と6二を狙っています。7四に桂馬を打っても同じ2枚を狙えますが、7三の歩に取られてしまいます。",
+        "en": "Silver to 7-1, attacking 8-2 and 6-2 diagonally behind it. A knight on 7-4 would attack the same pieces, but the pawn on 7-3 would capture it."
+      }
+    }
+  ]
+}
