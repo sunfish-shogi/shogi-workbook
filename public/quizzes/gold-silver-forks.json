@@ -1,7 +1,7 @@
 {
   "id": "gold-silver-forks",
   "title": {
-    "ja": "金と銀の両取り",
+    "ja": "WIP",
     "en": "Gold and Silver Forks"
   },
   "description": {
@@ -16,7 +16,7 @@
       "id": "fd25c503",
       "type": "move",
       "text": {
-        "ja": "金は、斜め前と横にも利きます。金を打って、飛車と銀の両取りをかけましょう。",
+        "ja": "金は斜め前と横にも利きます。金を打って、飛車と銀の両取りをかけましょう。",
         "en": "A gold attacks diagonally forward and sideways. Drop it to fork the rook and the silver."
       },
       "sfen": "ln1g3nl/1ks3rb1/pppps2pp/4p1p2/5p3/9/9/9/9 b G 1",
@@ -35,7 +35,7 @@
         "ja": "今度は、飛車が前に出ている形です。金を打って、飛車と銀の両取りをかけましょう。",
         "en": "This time the rook has moved forward. Drop the gold to fork the rook and the silver."
       },
-      "sfen": "ln1gk1snl/6gb1/p1pp1pppp/1r2p4/3s5/2P6/PP1PPPPPP/9/9 b G 1",
+      "sfen": "ln1gk1snl/6gb1/p1pp1p1pp/1r2p1p2/3s5/2P6/9/9/9 b G 1",
       "answers": [
         "G*7e"
       ],
@@ -45,35 +45,19 @@
       }
     },
     {
-      "id": "d000fe7f",
-      "type": "move",
+      "id": "ee30b979",
       "text": {
-        "ja": "金は、真後ろにも利きます。金を打って、角と銀の両取りをかけましょう。",
-        "en": "A gold also attacks straight backward. Drop it to fork the bishop and the silver."
+        "ja": "角は遠くから狙うばかりではありません。敵陣には絶好のうち場所があります。",
+        "en": ""
       },
-      "sfen": "ln1gk2nl/1r3s3/ppppppbpp/6p2/9/9/9/9/9 b G 1",
+      "type": "move",
+      "sfen": "lr5nl/5kg2/2ngp2p1/p1pp1sp1p/1p3N1P1/P1PP2P1P/1PS1P4/2GK1G3/LN5RL b BPb2sp 1",
       "answers": [
-        "G*3b"
+        "B*7b"
       ],
       "explanation": {
-        "ja": "正解は3二です。真後ろの3三の角と、横の4二の銀を狙っています。角は縦に、銀は横に動けないので、どちらも金を取れません。",
-        "en": "3-2, attacking the bishop on 3-3 straight behind it and the silver on 4-2 beside it. Neither of them can take the gold."
-      }
-    },
-    {
-      "id": "5db7d1d5",
-      "type": "move",
-      "text": {
-        "ja": "銀は、前の利きでも両取りをかけられます。4筋の歩と飛車の力を借りて、角と金を狙いましょう。",
-        "en": "A silver can also fork with its forward attacks. With help from your pawn and rook on the fourth file, attack the bishop and the gold."
-      },
-      "sfen": "lns1k1snl/1r1g5/ppppg1bpp/4p1p2/5P3/4S4/PPPPP1PPP/5R3/9 b S 1",
-      "answers": [
-        "S*4d"
-      ],
-      "explanation": {
-        "ja": "正解は4四です。3三の角と5三の金を狙っています。銀を取られても、4五の歩で取り返せます。前から打つ両取りでは、味方の支えが大切です。",
-        "en": "4-4, attacking the bishop on 3-3 and the gold on 5-3. If the silver is captured, your pawn on 4-5 takes back. When you fork from the front, support matters."
+        "ja": "",
+        "en": ""
       }
     }
   ]

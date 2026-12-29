@@ -19,7 +19,7 @@
         "ja": "銀を相手の駒の裏側に打つ両取りを「割り打ちの銀」と呼びます。飛車と金の両取りをかけましょう。",
         "en": "Dropping a silver behind two enemy pieces makes a fork. Fork the rook and the gold."
       },
-      "sfen": "ln5nl/1r1g2gk1/p2spsbpp/2pp1pp2/1p7/9/9/9/9 b S 1",
+      "sfen": "ln5nl/1r1g2gk1/p3psbpp/2pp1pp2/1p7/9/9/9/9 b S 1",
       "answers": [
         "S*7a"
       ],
@@ -35,7 +35,7 @@
         "ja": "相手は四間飛車です。銀を打って、飛車と金の両取りをかけましょう。",
         "en": "White’s rook is on the fourth file. Drop the silver to fork the rook and the gold."
       },
-      "sfen": "kng4nl/ls1g1r3/pp1ps1bpp/2p1ppp2/9/9/9/9/9 b S 1",
+      "sfen": "kng4nl/ls1g1r3/pp1p2bpp/2p1ppp2/9/9/9/9/9 b S 1",
       "answers": [
         "S*5a"
       ],
@@ -57,12 +57,12 @@
           "answers": [
             "S*4a"
           ],
-          "reply": "3b4b"
+          "reply": "5b4b"
         },
         {
           "answers": [
-            "4a5b+",
-            "4a5b"
+            "4a3b+",
+            "4a3b"
           ]
         }
       ],
@@ -78,9 +78,9 @@
         "ja": "相手は向かい飛車です。銀を打って、飛車と金の両取りをかけましょう。",
         "en": "White’s rook is on the second file. Drop the silver to fork the rook and the gold."
       },
-      "sfen": "lnsg3nl/1k3g1r1/pppps1bpp/4ppp2/9/9/9/9/9 b S 1",
+      "sfen": "ln1g3nl/1ks1r1g2/pppp1pbpp/6p2/4p4/9/9/9/9 b S 1",
       "answers": [
-        "S*3a"
+        "S*4a"
       ],
       "explanation": {
         "ja": "正解は3一です。4二の金と2二の飛車を狙っています。飛車がどの筋にいても、割り打ちの形は同じです。",
