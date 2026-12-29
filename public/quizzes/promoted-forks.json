@@ -24,7 +24,7 @@
         "3c3b+"
       ],
       "explanation": {
-        "ja": "正解は3三の歩を3二へ進めて成る手です。横の4二の角と斜め前の2一の桂馬を狙っています。",
+        "ja": "正解は3三の歩を3二へ成る手です。横の4二の角と斜め前の2一の桂馬を狙っています。先手の角が4四の銀を狙っているため4三の銀で取り返すことはできません。",
         "en": "Promote the pawn from 3-3 to 3-2. It attacks the bishop on 4-2 sideways and the knight on 2-1 diagonally."
       }
     },

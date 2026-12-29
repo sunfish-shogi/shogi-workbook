@@ -35,7 +35,7 @@
         "ja": "飛車が前に出ている時も王手飛車取りのチャンスです。角を打つ場所を探しましょう。",
         "en": "A rook that has moved forward can be caught too. Find the bishop drop that gives check and attacks the rook."
       },
-      "sfen": "ln1g1gsnl/5k3/p1pp1pppp/1r2p4/9/9/9/9/9 b B 1",
+      "sfen": "ln1g1g1nl/5k1s1/p1pp1pppp/1r2p4/9/9/9/9/9 b B 1",
       "answers": [
         "B*7e"
       ],
@@ -51,7 +51,7 @@
         "ja": "角で王手飛車取りをかけ、玉が逃げたら飛車を取りましょう。",
         "en": "Give check and attack the rook with your bishop. When the king moves, take the rook."
       },
-      "sfen": "ln1g1gsnl/1r3k3/pp3pppp/9/2ppp4/9/9/9/9 b B 1",
+      "sfen": "ln3gsnl/1r1sgk3/pp3p1pp/2p1p1p2/9/9/9/9/9 b B 1",
       "steps": [
         {
           "answers": [
